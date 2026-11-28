@@ -73,14 +73,14 @@ The New York, A/B test and retail projects use real public data. Other projects 
 <!-- latest:start -->
 | Added | Project | Role | Built with |
 |---|---|---|---|
+| 28 Nov 2026 | [Launch Forecast & Business Case](https://github.com/Atharv1414/daily-projects/tree/main/launch-forecast-business-case) | Business Analyst | Python, NumPy, Excel model with live formulas |
+| 28 Nov 2026 | [UK & Ireland Commercial Performance Pack](https://github.com/Atharv1414/daily-projects/tree/main/commercial-performance-pack) | Business Analyst | Python, pandas, Excel |
+| 28 Nov 2026 | [NHS Epilepsy Prescribing Market Insights](https://github.com/Atharv1414/daily-projects/tree/main/nhs-epilepsy-market-insights) | Business Analyst | Python, SQL, pandas |
 | 28 Nov 2026 | [Planning Casework MCP Server and Agent](https://github.com/Atharv1414/daily-projects/tree/main/planning-casework-mcp) | Agentic AI Engineer | Python, MCP SDK, Claude tool use |
 | 28 Nov 2026 | [Equities Matching Engine](https://github.com/Atharv1414/daily-projects/tree/main/equities-matching-engine) | Software Engineer | C++20, CMake, GoogleTest |
 | 28 Nov 2026 | [Gym Class Booking API](https://github.com/Atharv1414/daily-projects/tree/main/gym-class-booking-api) | Software Engineer | Python, FastAPI, SQLAlchemy 2.0 + SQLite |
-| 27 Nov 2026 | [Energy Message Triage: LoRA on a Tiny Transformer](https://github.com/Atharv1414/daily-projects/tree/main/energy-triage-lora) | Machine Learning Engineer | Python, PyTorch, GPT-style model and BPE trained from scratch |
-| 27 Nov 2026 | [Kestrel & Lock: Narrowboat Holidays](https://github.com/Atharv1414/daily-projects/tree/main/narrowboat-hire) | Front-End Engineer | React 19, JavaScript, SCSS |
-| 27 Nov 2026 | [Streaming Feature-Flag Service](https://github.com/Atharv1414/daily-projects/tree/main/streaming-feature-flags) | Software Engineer | C# / .NET 10, ASP.NET Core minimal APIs, EF Core + SQLite |
 
-27 projects so far, covering 9 roles.
+30 projects so far, covering 9 roles.
 <!-- latest:end -->
 
 See all of them in [**daily-projects**](https://github.com/Atharv1414/daily-projects).
