@@ -73,14 +73,14 @@ The New York, A/B test and retail projects use real public data. Other projects 
 <!-- latest:start -->
 | Added | Project | Role | Built with |
 |---|---|---|---|
+| 29 Nov 2026 | [Property Listings Entity Resolution](https://github.com/Atharv1414/daily-projects/tree/main/property-listings-entity-resolution) | Data Engineer | Python, DuckDB, multi-format portal feeds |
+| 29 Nov 2026 | [Charity Donations & Gift Aid Database](https://github.com/Atharv1414/daily-projects/tree/main/charity-gift-aid-database) | Software Engineer | SQL / PostgreSQL 17, forced row-level security |
+| 29 Nov 2026 | [UK Payroll Engine](https://github.com/Atharv1414/daily-projects/tree/main/uk-payroll-engine) | Software Engineer | C# / .NET 10, ASP.NET Core minimal APIs, EF Core + SQLite |
 | 28 Nov 2026 | [Launch Forecast & Business Case](https://github.com/Atharv1414/daily-projects/tree/main/launch-forecast-business-case) | Business Analyst | Python, NumPy, Excel model with live formulas |
 | 28 Nov 2026 | [UK & Ireland Commercial Performance Pack](https://github.com/Atharv1414/daily-projects/tree/main/commercial-performance-pack) | Business Analyst | Python, pandas, Excel |
 | 28 Nov 2026 | [NHS Epilepsy Prescribing Market Insights](https://github.com/Atharv1414/daily-projects/tree/main/nhs-epilepsy-market-insights) | Business Analyst | Python, SQL, pandas |
-| 28 Nov 2026 | [Planning Casework MCP Server and Agent](https://github.com/Atharv1414/daily-projects/tree/main/planning-casework-mcp) | Agentic AI Engineer | Python, MCP SDK, Claude tool use |
-| 28 Nov 2026 | [Equities Matching Engine](https://github.com/Atharv1414/daily-projects/tree/main/equities-matching-engine) | Software Engineer | C++20, CMake, GoogleTest |
-| 28 Nov 2026 | [Gym Class Booking API](https://github.com/Atharv1414/daily-projects/tree/main/gym-class-booking-api) | Software Engineer | Python, FastAPI, SQLAlchemy 2.0 + SQLite |
 
-30 projects so far, covering 9 roles.
+33 projects so far, covering 9 roles.
 <!-- latest:end -->
 
 See all of them in [**daily-projects**](https://github.com/Atharv1414/daily-projects).
