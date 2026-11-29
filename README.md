@@ -99,7 +99,7 @@ See all of them in [**daily-projects**](https://github.com/Atharv1414/daily-proj
 - **Languages:** Python · SQL · JavaScript · HTML · SCSS · C# · C++ · Dart
 - **Websites:** React · Vite · Flask · FastAPI · ASP.NET Core
 - **Mobile:** Flutter
-- **Data:** pandas · NumPy · dbt · DuckDB · MySQL · MongoDB · SQLite · Plotly
+- **Data:** pandas · NumPy · dbt · DuckDB · PostgreSQL · MySQL · MongoDB · SQLite · Plotly
 - **AI:** AI agents · RAG · LLM fine-tuning · MLOps · scikit-learn · PyTorch · YOLOv8 · Claude · Azure AI Search
 - **Testing and delivery:** pytest · Vitest · Playwright · Docker · GitHub Actions
 - **Ways of working:** AI-assisted development with Claude Code
