@@ -73,14 +73,14 @@ The New York, A/B test and retail projects use real public data. Other projects 
 <!-- latest:start -->
 | Added | Project | Role | Built with |
 |---|---|---|---|
+| 30 Nov 2026 | [Freight Invoice Audit Agent](https://github.com/Atharv1414/daily-projects/tree/main/freight-invoice-audit-agent) | Agentic AI Engineer | Python, Claude tool use |
+| 30 Nov 2026 | [Wharrowdale Radio 97.1](https://github.com/Atharv1414/daily-projects/tree/main/wharrowdale-radio) | Front-End Engineer | React 19, JavaScript, SCSS |
+| 30 Nov 2026 | [Home Insurance Policy Event Store](https://github.com/Atharv1414/daily-projects/tree/main/home-insurance-event-store) | Software Engineer | C# / .NET 10, ASP.NET Core minimal APIs, SQLite event store |
 | 29 Nov 2026 | [SaaS Subscription Retention Analysis](https://github.com/Atharv1414/daily-projects/tree/main/saas-subscription-retention) | Data Analyst | Python, pandas, SciPy |
 | 29 Nov 2026 | [Property Listings Entity Resolution](https://github.com/Atharv1414/daily-projects/tree/main/property-listings-entity-resolution) | Data Engineer | Python, DuckDB, multi-format portal feeds |
 | 29 Nov 2026 | [Charity Donations & Gift Aid Database](https://github.com/Atharv1414/daily-projects/tree/main/charity-gift-aid-database) | Software Engineer | SQL / PostgreSQL 17, forced row-level security |
-| 29 Nov 2026 | [UK Payroll Engine](https://github.com/Atharv1414/daily-projects/tree/main/uk-payroll-engine) | Software Engineer | C# / .NET 10, ASP.NET Core minimal APIs, EF Core + SQLite |
-| 28 Nov 2026 | [Launch Forecast & Business Case](https://github.com/Atharv1414/daily-projects/tree/main/launch-forecast-business-case) | Business Analyst | Python, NumPy, Excel model with live formulas |
-| 28 Nov 2026 | [UK & Ireland Commercial Performance Pack](https://github.com/Atharv1414/daily-projects/tree/main/commercial-performance-pack) | Business Analyst | Python, pandas, Excel |
 
-34 projects so far, covering 9 roles.
+37 projects so far, covering 9 roles.
 <!-- latest:end -->
 
 See all of them in [**daily-projects**](https://github.com/Atharv1414/daily-projects).
