@@ -73,14 +73,14 @@ The New York, A/B test and retail projects use real public data. Other projects 
 <!-- latest:start -->
 | Added | Project | Role | Built with |
 |---|---|---|---|
+| 1 Dec 2026 | [A&E Admission Model: MLOps Lifecycle](https://github.com/Atharv1414/daily-projects/tree/main/ae-admission-mlops) | Machine Learning Engineer | Python, scikit-learn, Pydantic |
+| 1 Dec 2026 | [Football Match Event Analytics](https://github.com/Atharv1414/daily-projects/tree/main/football-match-analytics) | Data Analyst | SQL, xG macro, recursive CTEs |
+| 1 Dec 2026 | [Product Catalogue Cache](https://github.com/Atharv1414/daily-projects/tree/main/product-catalogue-cache) | Software Engineer | C++20, CMake, GoogleTest |
 | 30 Nov 2026 | [Tiered API Rate Limiter](https://github.com/Atharv1414/daily-projects/tree/main/tiered-api-rate-limiter) | Software Engineer | Python, FastAPI, SQLite |
 | 30 Nov 2026 | [Freight Invoice Audit Agent](https://github.com/Atharv1414/daily-projects/tree/main/freight-invoice-audit-agent) | Agentic AI Engineer | Python, Claude tool use |
 | 30 Nov 2026 | [Wharrowdale Radio 97.1](https://github.com/Atharv1414/daily-projects/tree/main/wharrowdale-radio) | Front-End Engineer | React 19, JavaScript, SCSS |
-| 30 Nov 2026 | [Home Insurance Policy Event Store](https://github.com/Atharv1414/daily-projects/tree/main/home-insurance-event-store) | Software Engineer | C# / .NET 10, ASP.NET Core minimal APIs, SQLite event store |
-| 29 Nov 2026 | [SaaS Subscription Retention Analysis](https://github.com/Atharv1414/daily-projects/tree/main/saas-subscription-retention) | Data Analyst | Python, pandas, SciPy |
-| 29 Nov 2026 | [Property Listings Entity Resolution](https://github.com/Atharv1414/daily-projects/tree/main/property-listings-entity-resolution) | Data Engineer | Python, DuckDB, multi-format portal feeds |
 
-38 projects so far, covering 9 roles.
+41 projects so far, covering 9 roles.
 <!-- latest:end -->
 
 See all of them in [**daily-projects**](https://github.com/Atharv1414/daily-projects).
