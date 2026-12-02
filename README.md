@@ -73,14 +73,14 @@ The New York, A/B test and retail projects use real public data. Other projects 
 <!-- latest:start -->
 | Added | Project | Role | Built with |
 |---|---|---|---|
+| 1 Dec 2026 | [GTA VI Launch Economics](https://github.com/Atharv1414/daily-projects/tree/main/gta6-launch-economics) | Business / Data Analyst | Python, SQL, Excel model with live formulas |
+| 1 Dec 2026 | [Cycle Hire Table Format](https://github.com/Atharv1414/daily-projects/tree/main/cycle-hire-table-format) | Data Engineer | Python, PyArrow/Parquet, DuckDB |
 | 1 Dec 2026 | [A&E Admission Model: MLOps Lifecycle](https://github.com/Atharv1414/daily-projects/tree/main/ae-admission-mlops) | Machine Learning Engineer | Python, scikit-learn, Pydantic |
 | 1 Dec 2026 | [Football Match Event Analytics](https://github.com/Atharv1414/daily-projects/tree/main/football-match-analytics) | Data Analyst | SQL, xG macro, recursive CTEs |
 | 1 Dec 2026 | [Product Catalogue Cache](https://github.com/Atharv1414/daily-projects/tree/main/product-catalogue-cache) | Software Engineer | C++20, CMake, GoogleTest |
 | 30 Nov 2026 | [Tiered API Rate Limiter](https://github.com/Atharv1414/daily-projects/tree/main/tiered-api-rate-limiter) | Software Engineer | Python, FastAPI, SQLite |
-| 30 Nov 2026 | [Freight Invoice Audit Agent](https://github.com/Atharv1414/daily-projects/tree/main/freight-invoice-audit-agent) | Agentic AI Engineer | Python, Claude tool use |
-| 30 Nov 2026 | [Wharrowdale Radio 97.1](https://github.com/Atharv1414/daily-projects/tree/main/wharrowdale-radio) | Front-End Engineer | React 19, JavaScript, SCSS |
 
-41 projects so far, covering 9 roles.
+43 projects so far, covering 10 roles.
 <!-- latest:end -->
 
 See all of them in [**daily-projects**](https://github.com/Atharv1414/daily-projects).
