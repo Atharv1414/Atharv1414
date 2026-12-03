@@ -73,14 +73,14 @@ The New York, A/B test and retail projects use real public data. Other projects 
 <!-- latest:start -->
 | Added | Project | Role | Built with |
 |---|---|---|---|
+| 3 Dec 2026 | [NHS Waiting List Recovery](https://github.com/Atharv1414/daily-projects/tree/main/nhs-waiting-list-recovery) | Business / Data Analyst · Agentic AI | Python, DuckDB SQL, real NHS England RTT data |
 | 3 Dec 2026 | [Workforce & Gender Pay Gap BI](https://github.com/Atharv1414/daily-projects/tree/main/workforce-pay-gap-bi) | BI Developer | Python, DuckDB SQL |
 | 3 Dec 2026 | [Wendlecombe Food Bank: Shelf, Referrals and Parcels](https://github.com/Atharv1414/daily-projects/tree/main/wendlecombe-food-bank) | Front-End Engineer | React 19, JavaScript, SCSS |
 | 3 Dec 2026 | [CDR Columnar Query Engine](https://github.com/Atharv1414/daily-projects/tree/main/cdr-columnar-engine) | Data Engineer | C++20, CMake, GoogleTest |
 | 2 Dec 2026 | [Homeware Customer Segmentation & Basket Analysis](https://github.com/Atharv1414/daily-projects/tree/main/homeware-customer-segmentation) | Data Analyst | Python, pandas, scikit-learn |
 | 1 Dec 2026 | [GTA VI Launch Economics](https://github.com/Atharv1414/daily-projects/tree/main/gta6-launch-economics) | Business / Data Analyst | Python, SQL, Excel model with live formulas |
-| 1 Dec 2026 | [Cycle Hire Table Format](https://github.com/Atharv1414/daily-projects/tree/main/cycle-hire-table-format) | Data Engineer | Python, PyArrow/Parquet, DuckDB |
 
-47 projects so far, covering 10 roles.
+48 projects so far, covering 11 roles.
 <!-- latest:end -->
 
 See all of them in [**daily-projects**](https://github.com/Atharv1414/daily-projects).
