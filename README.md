@@ -73,14 +73,14 @@ The New York, A/B test and retail projects use real public data. Other projects 
 <!-- latest:start -->
 | Added | Project | Role | Built with |
 |---|---|---|---|
+| 5 Dec 2026 | [Hotel Events Desk: Orchestrator-Workers Agents](https://github.com/Atharv1414/daily-projects/tree/main/events-proposal-agents) | Agentic AI Engineer | Python, Claude tool use |
+| 5 Dec 2026 | [Ashgrove Joinery: Worktop Designer](https://github.com/Atharv1414/daily-projects/tree/main/worktop-designer) | Front-End Engineer | React 19, JavaScript, SCSS |
+| 5 Dec 2026 | [Rail Journey Planner](https://github.com/Atharv1414/daily-projects/tree/main/rail-journey-planner) | Software Engineer | C++20, CMake, GoogleTest |
 | 4 Dec 2026 | [Point-in-Time Policy Wording RAG](https://github.com/Atharv1414/daily-projects/tree/main/policy-wording-rag) | Machine Learning Engineer | Python, NumPy, BM25 |
 | 4 Dec 2026 | [Harrowfield Lane: Self-Build Plots and Sun Study](https://github.com/Atharv1414/daily-projects/tree/main/harrowfield-self-build) | Front-End Engineer | React 19, JavaScript, SCSS |
 | 4 Dec 2026 | [APP Fraud Payment Screening](https://github.com/Atharv1414/daily-projects/tree/main/app-fraud-payment-screening) | Software Engineer | C# / .NET 10, ASP.NET Core minimal APIs, EF Core + SQLite |
-| 3 Dec 2026 | [NHS Waiting List Recovery](https://github.com/Atharv1414/daily-projects/tree/main/nhs-waiting-list-recovery) | Business / Data Analyst · Agentic AI | Python, DuckDB SQL, real NHS England RTT data |
-| 3 Dec 2026 | [Workforce & Gender Pay Gap BI](https://github.com/Atharv1414/daily-projects/tree/main/workforce-pay-gap-bi) | BI Developer | Python, DuckDB SQL |
-| 3 Dec 2026 | [Wendlecombe Food Bank: Shelf, Referrals and Parcels](https://github.com/Atharv1414/daily-projects/tree/main/wendlecombe-food-bank) | Front-End Engineer | React 19, JavaScript, SCSS |
 
-51 projects so far, covering 11 roles.
+54 projects so far, covering 11 roles.
 <!-- latest:end -->
 
 See all of them in [**daily-projects**](https://github.com/Atharv1414/daily-projects).
