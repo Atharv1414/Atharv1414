@@ -3,72 +3,114 @@
   <img src="assets/banner-light.svg" alt="Atharv Patil. Software, Data and AI Engineering." width="100%">
 </picture>
 
-I build software, data and AI projects that solve real business problems. Each project is tested, explains how it works, and is open about its limits.
+<p align="center">
+  <a href="https://atharv1414.github.io/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-atharv1414.github.io-1f5fa8?style=for-the-badge"></a>
+  <a href="#featured-work"><img alt="Live demos" src="https://img.shields.io/badge/Live_demos-5-1f5fa8?style=for-the-badge"></a>
+  <a href="https://github.com/Atharv1414/daily-projects"><img alt="All projects" src="https://img.shields.io/badge/All_projects-daily--projects-14202b?style=for-the-badge&logo=github"></a>
+  <a href="https://github.com/Atharv1414/daily-projects/actions/workflows/tests.yml"><img alt="tests" src="https://img.shields.io/github/actions/workflow/status/Atharv1414/daily-projects/tests.yml?branch=main&style=for-the-badge&label=tests"></a>
+</p>
 
-**Portfolio website: [atharv1414.github.io](https://atharv1414.github.io/)**. Case studies, a daily build log and a searchable list of every project.
+I turn business questions into working software, analysis and AI tools. I build a project every day, each one
+tested in CI, with a clear write-up of how it works, what it found and where its limits are.
 
-[![tests](https://github.com/Atharv1414/daily-projects/actions/workflows/tests.yml/badge.svg)](https://github.com/Atharv1414/daily-projects/actions/workflows/tests.yml)
+**What I can help with:** business and data analysis (business cases, options appraisal, forecasting,
+dashboards) · data engineering (SQL, dbt, DuckDB, pipelines) · AI agents with guardrails and evaluations ·
+web apps (React, FastAPI, ASP.NET Core).
 
-## Featured projects
+<a href="https://github.com/Atharv1414/daily-projects">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
+  <img src="assets/stats-light.svg" alt="Project statistics, updated daily" width="100%">
+</picture>
+</a>
 
-### Open-source tools
+## Featured work
+
+Click a picture to open the live demo, or the project name for the code.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://atharv1414.github.io/nhs-waiting-list-recovery/"><img src="https://atharv1414.github.io/shots/nhs.jpg" alt="NHS waiting list scenario planner reaching 70% by March 2027" width="100%"></a>
+<h3><a href="https://github.com/Atharv1414/daily-projects/tree/main/nhs-waiting-list-recovery">NHS Waiting List Recovery</a></h3>
+<sub>BUSINESS ANALYSIS · DATA ANALYSIS · AGENTIC AI</sub>
+<p>Will England reach 70% of patients waiting under 18 weeks by March 2027? A back-tested forecast from 30 months of NHS data says no (66.8%). A targeted package gets there for <b>£514m</b>, against £800m for buying activity alone. Includes a business case and an AI analyst whose every number is traced to the data.</p>
+<sub>Python · DuckDB SQL · Plotly · Claude tool use</sub> · <a href="https://atharv1414.github.io/nhs-waiting-list-recovery/"><b>Live dashboard</b></a>
+</td>
+<td width="50%" valign="top">
+<a href="https://atharv1414.github.io/gta6-launch-economics/"><img src="https://atharv1414.github.io/shots/gta6.jpg" alt="GTA VI dashboard splitting $3.79bn of day-one sales" width="100%"></a>
+<h3><a href="https://github.com/Atharv1414/daily-projects/tree/main/gta6-launch-economics">GTA VI Launch Economics</a></h3>
+<sub>BUSINESS ANALYSIS · DATA ANALYSIS</sub>
+<p>Who actually got GTA VI's $3.79bn of day-one sales? From SEC filings: <b>$2.39bn</b> to Take-Two. The public figures imply a quarter 33-78% above the company's own outlook, reported as a gap to explain, with ranked causes.</p>
+<sub>Python · SQL · DuckDB · Excel · Plotly</sub> · <a href="https://atharv1414.github.io/gta6-launch-economics/"><b>Live dashboard</b></a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://atharv1414.github.io/ai-support-desk/"><img src="https://atharv1414.github.io/shots/desk.jpg" alt="Open Desk inbox with a refund waiting for a person's decision" width="100%"></a>
+<h3><a href="https://github.com/Atharv1414/ai-support-desk">Open Desk</a></h3>
+<sub>AI ENGINEERING</sub>
+<p>An AI helper for customer support that finds answers, cites its sources and asks a person before refunding. Fine-tuning lifted ticket sorting from 6.7% to <b>63.3%</b>, and the release gate still refused it because the gain was not certain enough.</p>
+<sub>React · Python · MySQL · RAG · LoRA</sub> · <a href="https://atharv1414.github.io/ai-support-desk/"><b>Live demo</b></a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Atharv1414/rowdelta"><img src="https://atharv1414.github.io/shots/rowdelta.svg" alt="rowdelta terminal output showing added, removed and changed rows" width="100%"></a>
+<h3><a href="https://github.com/Atharv1414/rowdelta">rowdelta</a></h3>
+<sub>OPEN-SOURCE TOOL</sub>
+<p>Shows exactly what changed between two versions of a table: added, removed and changed rows, with old and new values. Compares <b>10 million rows in 7.3 s</b> on a laptop and ships as a CLI, a Python library and a GitHub Action.</p>
+<sub>Python · DuckDB · SQL · GitHub Actions</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://atharv1414.github.io/lantern-hall/"><img src="https://atharv1414.github.io/shots/lantern.jpg" alt="Lantern Hall seat map with three seats chosen" width="100%"></a>
+<h3><a href="https://github.com/Atharv1414/lantern-hall">Lantern Hall</a></h3>
+<sub>FULL-STACK WEBSITE</sub>
+<p>A theatre booking site where no seat can be sold twice: <b>0</b> double sales when 60 buyers race for 24 seats.</p>
+<sub>React · FastAPI · MongoDB</sub> · <a href="https://atharv1414.github.io/lantern-hall/"><b>Live demo</b></a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Atharv1414/nyc-congestion-pricing-impact"><img src="https://atharv1414.github.io/shots/nyc.png" alt="Charts of taxi speeds inside and outside New York's congestion zone" width="100%"></a>
+<h3><a href="https://github.com/Atharv1414/nyc-congestion-pricing-impact">NYC Congestion Pricing</a></h3>
+<sub>DATA ANALYSIS</sub>
+<p>Did New York's road charge speed up traffic? Across <b>128 million</b> real taxi trips, taxis in the zone were about 3.1% faster in 2025, but most of the gain had faded by December.</p>
+<sub>Python · SQL · DuckDB</sub>
+</td>
+</tr>
+</table>
+
+<details>
+<summary><b>More featured projects</b>: Withyreach Hotel, A/B test study, retail customer value, traffic lights and more</summary>
 
 | Project | What it does | Built with |
 |---|---|---|
-| [**rowdelta**](https://github.com/Atharv1414/rowdelta) | Shows exactly what changed between two versions of a table: added, removed and changed rows, and the old and new value of each changed column. Works on CSV, Parquet, JSON, SQLite or a file at a git revision, compares 10 million rows in about 7 seconds on a laptop, and comes with a GitHub Action for pull requests. | Python, DuckDB, SQL, GitHub Actions |
-
-### Websites and apps
-
-| Project | What it does | Built with |
-|---|---|---|
-| [**Withyreach Hotel**](https://github.com/Atharv1414/withyreach-hotel)<br>[See it live](https://atharv1414.github.io/withyreach-hotel/) | A website for a made-up hotel. Its colours change through the day to match the real position of the sun. | React, JavaScript, SCSS |
-| [**Lantern Hall**](https://github.com/Atharv1414/lantern-hall)<br>[See it live](https://atharv1414.github.io/lantern-hall/) | A theatre booking site. Visitors pick their seats, and no seat can be sold twice, even when many people book at once. | React, FastAPI, MongoDB |
-| [**Workout Buddy**](https://github.com/Atharv1414/workout_buddy) | A phone app that counts your exercise reps and scores your form. Video stays on the phone. | Flutter, Dart, ML Kit |
-
-### AI
-
-| Project | What it does | Built with |
-|---|---|---|
-| [**Open Desk**](https://github.com/Atharv1414/ai-support-desk)<br>[See it live](https://atharv1414.github.io/ai-support-desk/) | An AI helper for customer support. It finds answers, shows where they came from, and asks a person before giving a refund. | React, Python, MySQL, RAG, LoRA |
-| [**Azure Handbook RAG**](https://github.com/Atharv1414/azure-handbook-rag) | Answers questions about company documents and links each answer to its source. Built and tested, not yet run on live Azure. | Python, Azure AI Search, Azure AI Foundry |
-| [**Broadband Support Agent**](https://github.com/Atharv1414/daily-projects/tree/main/broadband-support-agent) | An AI agent for a broadband company. It follows set rules and needs a person's approval for important actions. | Python, Claude, Pydantic |
-| [**Traffic Light Optimisation**](https://github.com/Atharv1414/traffic-light-optimisation) | Counts cars on camera and adjusts the green lights. In simulation it cut delays by 12% to 93%. | Python, YOLOv8, OpenCV |
-
-### Data analysis
-
-| Project | What it does | Built with |
-|---|---|---|
-| [**NYC Congestion Pricing**](https://github.com/Atharv1414/nyc-congestion-pricing-impact) | Checks whether New York's new road charge made traffic faster, using 128 million real taxi trips. Compared with other parts of Manhattan, taxis in the zone were about 3.1% faster in 2025, but most of the gain had faded by the end of the year. | Python, SQL, DuckDB |
-| [**A/B Test Study**](https://github.com/Atharv1414/ab-test-meta-analysis) | Studies 32,487 real A/B tests. Winners looked 61% better in their own test but were only 27% better when checked again. | Python, statistics |
-| [**Retail Customer Value**](https://github.com/Atharv1414/retail-customer-value) | Predicts which customers will spend the most. The top-rated 20% made up 76% of these customers' spending over the next six months. | SQL, dbt, Python |
-
-### Data and software engineering
-
-| Project | What it does | Built with |
-|---|---|---|
-| [**Web Scraping Pipeline**](https://github.com/Atharv1414/daily-projects/tree/main/web-scraping-pipeline) | Collects data from websites, checks it and stores it. It keeps going when a page fails. A live run loaded 1,100 records in 52 seconds. | Python, MySQL |
-| [**Warehouse Stock API**](https://github.com/Atharv1414/warehouse-stock-reservation-api) | Reserves stock when many orders arrive together. A test with 3,000 reservations never sold more than was in stock. | C#, ASP.NET Core |
-| [**Factory Data Store**](https://github.com/Atharv1414/factory-telemetry-historian) | Stores readings from factory machines in about one sixth of the space, and recovers safely after a crash. | C++ |
-
-The New York, A/B test and retail projects use real public data. Other projects use made-up data unless they say otherwise.
-
-## Screenshots
-
-| [Withyreach Hotel](https://atharv1414.github.io/withyreach-hotel/) | [Lantern Hall](https://atharv1414.github.io/lantern-hall/) |
-|---|---|
-| [<img src="https://raw.githubusercontent.com/Atharv1414/withyreach-hotel/main/docs/home-dusk.png" alt="Hotel home page at dusk over a reedbed" width="400">](https://atharv1414.github.io/withyreach-hotel/) | [<img src="https://raw.githubusercontent.com/Atharv1414/lantern-hall/main/docs/seats.png" alt="Theatre seat map with three seats chosen" width="400">](https://atharv1414.github.io/lantern-hall/) |
-| Click the picture to open the website | Click the picture to open the demo website |
-
-**Traffic Light Optimisation:** both sides have the same simulated traffic. The left side uses fixed timings. The right side counts the cars and changes the lights to suit.
+| [**Withyreach Hotel**](https://github.com/Atharv1414/withyreach-hotel) · [live](https://atharv1414.github.io/withyreach-hotel/) | A hotel website whose colours follow the real position of the sun through the day. | React, JavaScript, SCSS |
+| [**A/B Test Study**](https://github.com/Atharv1414/ab-test-meta-analysis) | 32,487 real A/B tests: winners looked 61% better in their own test but were only 27% better when checked again. | Python, statistics |
+| [**Retail Customer Value**](https://github.com/Atharv1414/retail-customer-value) | Predicts which customers will spend most; the top-rated 20% made 76% of the next six months' spending. | SQL, dbt, Python |
+| [**Last-Mile Delivery BI**](https://github.com/Atharv1414/daily-projects/tree/main/last-mile-delivery-bi) | Showed that overloaded vans, not too few vans, made deliveries late (70% vs 86% on time). | Python, DuckDB, SQL, Plotly |
+| [**Traffic Light Optimisation**](https://github.com/Atharv1414/traffic-light-optimisation) | Counts cars on camera and adapts green lights; cut delays by 12% to 93% in simulation. | Python, YOLOv8, OpenCV |
+| [**Azure Handbook RAG**](https://github.com/Atharv1414/azure-handbook-rag) | Answers questions about company documents with a link to each source. | Python, Azure AI Search |
+| [**Broadband Support Agent**](https://github.com/Atharv1414/daily-projects/tree/main/broadband-support-agent) | An AI agent that follows set rules and needs approval for important actions. | Python, Claude, Pydantic |
+| [**Warehouse Stock API**](https://github.com/Atharv1414/warehouse-stock-reservation-api) | 3,000 concurrent reservations, never more sold than in stock. | C#, ASP.NET Core |
+| [**Factory Data Store**](https://github.com/Atharv1414/factory-telemetry-historian) | Stores machine readings in a sixth of the space and recovers safely after a crash. | C++ |
+| [**Workout Buddy**](https://github.com/Atharv1414/workout_buddy) | A phone app that counts reps and scores form; video stays on the phone. | Flutter, Dart, ML Kit |
 
 [![Two simulated junctions side by side. The adaptive one serves more vehicles and has a shorter queue.](https://raw.githubusercontent.com/Atharv1414/traffic-light-optimisation/main/docs/demo.gif)](https://github.com/Atharv1414/traffic-light-optimisation)
 
-| [Grocery Sales Dashboard](https://github.com/Atharv1414/daily-projects/tree/main/grocery-retail-bi-mart) | [Marketing Results](https://github.com/Atharv1414/daily-projects/tree/main/ecommerce-marketing-attribution) |
-|---|---|
-| <img src="https://raw.githubusercontent.com/Atharv1414/daily-projects/main/grocery-retail-bi-mart/docs/images/dashboard.png" alt="Trading dashboard with KPI cards and monthly sales against target" width="400"> | <img src="https://raw.githubusercontent.com/Atharv1414/daily-projects/main/ecommerce-marketing-attribution/docs/charts/roas_by_model.png" alt="Bar chart showing that return on ad spend by channel depends on the attribution model" width="400"> |
-| A sales dashboard where each person sees only the data they are allowed to | Compares six ways to work out which adverts led to sales |
+</details>
 
-## Latest projects
+## Daily builds
+
+A new project most days, each with tests that run on every push. The charts below update themselves.
+
+<a href="https://github.com/Atharv1414/daily-projects">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
+  <img src="assets/activity-light.svg" alt="Projects per day over the last 30 days, and projects by area" width="100%">
+</picture>
+</a>
+
+### Latest
 
 <!-- latest:start -->
 | Added | Project | Role | Built with |
@@ -83,23 +125,134 @@ The New York, A/B test and retail projects use real public data. Other projects 
 63 projects so far, covering 11 roles.
 <!-- latest:end -->
 
-See all of them in [**daily-projects**](https://github.com/Atharv1414/daily-projects).
+### Browse every project by area
 
-## More projects by role
+Click an area to open its list.
 
-- **Software engineer:** [Candid Blog](https://github.com/Atharv1414/daily-projects/tree/main/candid-blog) · [Expense Tracker](https://github.com/Atharv1414/daily-projects/tree/main/expense-tracker-cli) · [French Lingo](https://github.com/Atharv1414/daily-projects/tree/main/french-lingo)
-- **AI engineer:** [Hotel Revenue SQL Agent](https://github.com/Atharv1414/daily-projects/tree/main/hotel-revenue-sql-agent)
-- **Data engineer:** [Smart Meter Lakehouse](https://github.com/Atharv1414/daily-projects/tree/main/smart-meter-lakehouse) · [Streaming Quality Pipeline](https://github.com/Atharv1414/daily-projects/tree/main/streaming-qoe-pipeline)
-- **Data analyst:** [NHS Missed Appointments](https://github.com/Atharv1414/daily-projects/tree/main/nhs-outpatient-dna-analysis) · [Marketing Results](https://github.com/Atharv1414/daily-projects/tree/main/ecommerce-marketing-attribution)
-- **BI developer:** [Grocery Sales Dashboard](https://github.com/Atharv1414/daily-projects/tree/main/grocery-retail-bi-mart) · [Law Firm Profitability](https://github.com/Atharv1414/daily-projects/tree/main/law-firm-profitability-bi)
-- **Business analyst:** [Motor Claims Business Case](https://github.com/Atharv1414/daily-projects/tree/main/motor-claims-fnol-business-case) · [Damp and Mould Repairs](https://github.com/Atharv1414/daily-projects/tree/main/damp-mould-repairs-business-case)
+<!-- areas:start -->
+<details>
+<summary><b>Business analysis</b> · 7 projects</summary>
+
+| # | Project | Built with | Added |
+|---|---|---|---|
+| 048 | [NHS Waiting List Recovery](https://github.com/Atharv1414/daily-projects/tree/main/nhs-waiting-list-recovery) | Python, DuckDB SQL, real NHS England RTT data | 3 Dec 2026 |
+| 043 | [GTA VI Launch Economics](https://github.com/Atharv1414/daily-projects/tree/main/gta6-launch-economics) | Python, SQL, Excel model with live formulas | 1 Dec 2026 |
+| 030 | [Launch Forecast & Business Case](https://github.com/Atharv1414/daily-projects/tree/main/launch-forecast-business-case) | Python, NumPy, Excel model with live formulas | 28 Nov 2026 |
+| 029 | [UK & Ireland Commercial Performance Pack](https://github.com/Atharv1414/daily-projects/tree/main/commercial-performance-pack) | Python, pandas, Excel | 28 Nov 2026 |
+| 028 | [NHS Epilepsy Prescribing Market Insights](https://github.com/Atharv1414/daily-projects/tree/main/nhs-epilepsy-market-insights) | Python, SQL, pandas | 28 Nov 2026 |
+| 013 | [Damp & Mould Repairs Business Case](https://github.com/Atharv1414/daily-projects/tree/main/damp-mould-repairs-business-case) | Python, process mining + conformance checking | 24 Nov 2026 |
+| 007 | [Motor Claims Digital FNOL Business Case](https://github.com/Atharv1414/daily-projects/tree/main/motor-claims-fnol-business-case) | Python, difference-in-differences, NPV/IRR + Monte Carlo | 22 Nov 2026 |
+
+</details>
+<details>
+<summary><b>AI and machine learning</b> · 11 projects</summary>
+
+| # | Project | Built with | Added |
+|---|---|---|---|
+| 063 | [Motor Insurance Pricing: GLM vs Gradient Boosting](https://github.com/Atharv1414/daily-projects/tree/main/motor-insurance-pricing) | Python, scikit-learn, pandas | 8 Dec 2026 |
+| 060 | [Revision Coach Agent with Long-Term Memory](https://github.com/Atharv1414/daily-projects/tree/main/revision-memory-agent) | Python, Claude tool use, 8 validated tools | 7 Dec 2026 |
+| 054 | [Hotel Events Desk: Orchestrator-Workers Agents](https://github.com/Atharv1414/daily-projects/tree/main/events-proposal-agents) | Python, Claude tool use | 5 Dec 2026 |
+| 051 | [Point-in-Time Policy Wording RAG](https://github.com/Atharv1414/daily-projects/tree/main/policy-wording-rag) | Python, NumPy, BM25 | 4 Dec 2026 |
+| 041 | [A&E Admission Model: MLOps Lifecycle](https://github.com/Atharv1414/daily-projects/tree/main/ae-admission-mlops) | Python, scikit-learn, Pydantic | 1 Dec 2026 |
+| 037 | [Freight Invoice Audit Agent](https://github.com/Atharv1414/daily-projects/tree/main/freight-invoice-audit-agent) | Python, Claude tool use | 30 Nov 2026 |
+| 027 | [Planning Casework MCP Server and Agent](https://github.com/Atharv1414/daily-projects/tree/main/planning-casework-mcp) | Python, MCP SDK, Claude tool use | 28 Nov 2026 |
+| 024 | [Energy Message Triage: LoRA on a Tiny Transformer](https://github.com/Atharv1414/daily-projects/tree/main/energy-triage-lora) | Python, PyTorch, GPT-style model and BPE trained from scratch | 27 Nov 2026 |
+| 014 | [Azure Handbook RAG](https://github.com/Atharv1414/daily-projects/tree/main/azure-handbook-rag) | Python, Azure AI Search, Azure AI Foundry | 24 Nov 2026 |
+| 005 | [Broadband Support Agent](https://github.com/Atharv1414/daily-projects/tree/main/broadband-support-agent) | Python, Claude tool use, policy engine | 22 Nov 2026 |
+| 002 | [Hotel Revenue SQL Agent](https://github.com/Atharv1414/daily-projects/tree/main/hotel-revenue-sql-agent) | Python, Claude tool use, SQLite guardrails | 21 Nov 2026 |
+
+</details>
+<details>
+<summary><b>Data analysis</b> · 7 projects</summary>
+
+| # | Project | Built with | Added |
+|---|---|---|---|
+| 062 | [Airline Delay Propagation Analysis](https://github.com/Atharv1414/daily-projects/tree/main/airline-delay-propagation) | SQL, recursive delay tree and turnaround what-if replay | 8 Dec 2026 |
+| 044 | [Homeware Customer Segmentation & Basket Analysis](https://github.com/Atharv1414/daily-projects/tree/main/homeware-customer-segmentation) | Python, pandas, scikit-learn | 2 Dec 2026 |
+| 040 | [Football Match Event Analytics](https://github.com/Atharv1414/daily-projects/tree/main/football-match-analytics) | SQL, xG macro, recursive CTEs | 1 Dec 2026 |
+| 034 | [SaaS Subscription Retention Analysis](https://github.com/Atharv1414/daily-projects/tree/main/saas-subscription-retention) | Python, pandas, SciPy | 29 Nov 2026 |
+| 017 | [Fixed-Rate Mortgage Exits](https://github.com/Atharv1414/daily-projects/tree/main/fixed-rate-mortgage-exits) | Python, pandas, competing risks | 25 Nov 2026 |
+| 010 | [E-commerce Marketing Attribution](https://github.com/Atharv1414/daily-projects/tree/main/ecommerce-marketing-attribution) | SQL, sessionisation, ASOF identity stitching | 23 Nov 2026 |
+| 004 | [NHS Outpatient DNA Analysis](https://github.com/Atharv1414/daily-projects/tree/main/nhs-outpatient-dna-analysis) | Python, pandas, statsmodels | 21 Nov 2026 |
+
+</details>
+<details>
+<summary><b>Data engineering</b> · 7 projects</summary>
+
+| # | Project | Built with | Added |
+|---|---|---|---|
+| 057 | [Pharmacy CDC Replication Pipeline](https://github.com/Atharv1414/daily-projects/tree/main/pharmacy-cdc-pipeline) | Python, DuckDB, SQLite trigger-based change log | 6 Dec 2026 |
+| 045 | [CDR Columnar Query Engine](https://github.com/Atharv1414/daily-projects/tree/main/cdr-columnar-engine) | C++20, CMake, GoogleTest | 3 Dec 2026 |
+| 042 | [Cycle Hire Table Format](https://github.com/Atharv1414/daily-projects/tree/main/cycle-hire-table-format) | Python, PyArrow/Parquet, DuckDB | 1 Dec 2026 |
+| 033 | [Property Listings Entity Resolution](https://github.com/Atharv1414/daily-projects/tree/main/property-listings-entity-resolution) | Python, DuckDB, multi-format portal feeds | 29 Nov 2026 |
+| 011 | [Factory Telemetry Historian](https://github.com/Atharv1414/daily-projects/tree/main/factory-telemetry-historian) | C++20, CMake, GoogleTest | 24 Nov 2026 |
+| 009 | [Streaming QoE Pipeline](https://github.com/Atharv1414/daily-projects/tree/main/streaming-qoe-pipeline) | Python, event-time stream processing | 23 Nov 2026 |
+| 003 | [Smart Meter Lakehouse](https://github.com/Atharv1414/daily-projects/tree/main/smart-meter-lakehouse) | Python, DuckDB, PyArrow/Parquet | 21 Nov 2026 |
+
+</details>
+<details>
+<summary><b>BI and dashboards</b> · 5 projects</summary>
+
+| # | Project | Built with | Added |
+|---|---|---|---|
+| 047 | [Workforce & Gender Pay Gap BI](https://github.com/Atharv1414/daily-projects/tree/main/workforce-pay-gap-bi) | Python, DuckDB SQL | 3 Dec 2026 |
+| 021 | [Last-Mile Delivery BI](https://github.com/Atharv1414/daily-projects/tree/main/last-mile-delivery-bi) | Python, DuckDB star schema, SQL window functions + GROUPING SETS | 26 Nov 2026 |
+| 020 | [Multi-Academy Trust Attendance BI](https://github.com/Atharv1414/daily-projects/tree/main/trust-attendance-bi) | Python, DuckDB SQL, semantic layer with aggregate navigator | 26 Nov 2026 |
+| 012 | [Law Firm Profitability BI](https://github.com/Atharv1414/daily-projects/tree/main/law-firm-profitability-bi) | Python, DuckDB, price-volume-mix | 24 Nov 2026 |
+| 006 | [Grocery Retail BI Mart](https://github.com/Atharv1414/daily-projects/tree/main/grocery-retail-bi-mart) | Python, DuckDB star schema, semantic layer | 22 Nov 2026 |
+
+</details>
+<details>
+<summary><b>Front-end</b> · 8 projects</summary>
+
+| # | Project | Built with | Added |
+|---|---|---|---|
+| 059 | [Brackenmoor Credit Union: Fair Loans and Savings Jars](https://github.com/Atharv1414/daily-projects/tree/main/brackenmoor-credit-union) | React 19, JavaScript, SCSS | 7 Dec 2026 |
+| 053 | [Ashgrove Joinery: Worktop Designer](https://github.com/Atharv1414/daily-projects/tree/main/worktop-designer) | React 19, JavaScript, SCSS | 5 Dec 2026 |
+| 050 | [Harrowfield Lane: Self-Build Plots and Sun Study](https://github.com/Atharv1414/daily-projects/tree/main/harrowfield-self-build) | React 19, JavaScript, SCSS | 4 Dec 2026 |
+| 046 | [Wendlecombe Food Bank: Shelf, Referrals and Parcels](https://github.com/Atharv1414/daily-projects/tree/main/wendlecombe-food-bank) | React 19, JavaScript, SCSS | 3 Dec 2026 |
+| 036 | [Wharrowdale Radio 97.1](https://github.com/Atharv1414/daily-projects/tree/main/wharrowdale-radio) | React 19, JavaScript, SCSS | 30 Nov 2026 |
+| 023 | [Kestrel & Lock: Narrowboat Holidays](https://github.com/Atharv1414/daily-projects/tree/main/narrowboat-hire) | React 19, JavaScript, SCSS | 27 Nov 2026 |
+| 019 | [Hollinbeck Harriers: Fell Race Results](https://github.com/Atharv1414/daily-projects/tree/main/fell-race-results) | React 19, JavaScript, SCSS | 26 Nov 2026 |
+| 016 | [Thornwick Bells](https://github.com/Atharv1414/daily-projects/tree/main/thornwick-bells) | React 19, JavaScript, SCSS | 25 Nov 2026 |
+
+</details>
+<details>
+<summary><b>Software engineering</b> · 18 projects</summary>
+
+| # | Project | Built with | Added |
+|---|---|---|---|
+| 061 | [Parcel Van Route Optimiser](https://github.com/Atharv1414/daily-projects/tree/main/van-route-optimiser) | C++20, CMake, GoogleTest | 8 Dec 2026 |
+| 058 | [EV Smart-Charging Scheduler](https://github.com/Atharv1414/daily-projects/tree/main/ev-smart-charging) | C# / .NET 10, ASP.NET Core minimal APIs | 7 Dec 2026 |
+| 056 | [Recruitment ATS Database](https://github.com/Atharv1414/daily-projects/tree/main/recruitment-ats-database) | SQL / PostgreSQL 17 | 6 Dec 2026 |
+| 055 | [Mobile Usage Rating Engine](https://github.com/Atharv1414/daily-projects/tree/main/mobile-usage-rating-engine) | C# / .NET 10, ASP.NET Core minimal APIs | 6 Dec 2026 |
+| 052 | [Rail Journey Planner](https://github.com/Atharv1414/daily-projects/tree/main/rail-journey-planner) | C++20, CMake, GoogleTest | 5 Dec 2026 |
+| 049 | [APP Fraud Payment Screening](https://github.com/Atharv1414/daily-projects/tree/main/app-fraud-payment-screening) | C# / .NET 10, ASP.NET Core minimal APIs, EF Core + SQLite | 4 Dec 2026 |
+| 039 | [Product Catalogue Cache](https://github.com/Atharv1414/daily-projects/tree/main/product-catalogue-cache) | C++20, CMake, GoogleTest | 1 Dec 2026 |
+| 038 | [Tiered API Rate Limiter](https://github.com/Atharv1414/daily-projects/tree/main/tiered-api-rate-limiter) | Python, FastAPI, SQLite | 30 Nov 2026 |
+| 035 | [Home Insurance Policy Event Store](https://github.com/Atharv1414/daily-projects/tree/main/home-insurance-event-store) | C# / .NET 10, ASP.NET Core minimal APIs, SQLite event store | 30 Nov 2026 |
+| 032 | [Charity Donations & Gift Aid Database](https://github.com/Atharv1414/daily-projects/tree/main/charity-gift-aid-database) | SQL / PostgreSQL 17, forced row-level security | 29 Nov 2026 |
+| 031 | [UK Payroll Engine](https://github.com/Atharv1414/daily-projects/tree/main/uk-payroll-engine) | C# / .NET 10, ASP.NET Core minimal APIs, EF Core + SQLite | 29 Nov 2026 |
+| 026 | [Equities Matching Engine](https://github.com/Atharv1414/daily-projects/tree/main/equities-matching-engine) | C++20, CMake, GoogleTest | 28 Nov 2026 |
+| 025 | [Gym Class Booking API](https://github.com/Atharv1414/daily-projects/tree/main/gym-class-booking-api) | Python, FastAPI, SQLAlchemy 2.0 + SQLite | 28 Nov 2026 |
+| 022 | [Streaming Feature-Flag Service](https://github.com/Atharv1414/daily-projects/tree/main/streaming-feature-flags) | C# / .NET 10, ASP.NET Core minimal APIs, EF Core + SQLite | 27 Nov 2026 |
+| 018 | [Job Board Search Engine](https://github.com/Atharv1414/daily-projects/tree/main/job-board-search-engine) | C++20, CMake, GoogleTest | 26 Nov 2026 |
+| 015 | [Contactless Fare Engine](https://github.com/Atharv1414/daily-projects/tree/main/contactless-fare-engine) | C# / .NET 10, ASP.NET Core minimal APIs, EF Core + SQLite | 25 Nov 2026 |
+| 008 | [Warehouse Stock Reservation API](https://github.com/Atharv1414/daily-projects/tree/main/warehouse-stock-reservation-api) | C# / .NET 10, ASP.NET Core minimal APIs, EF Core + SQLite | 23 Nov 2026 |
+| 001 | [Expense Tracker](https://github.com/Atharv1414/daily-projects/tree/main/expense-tracker-cli) | Python, SQLite, pytest + Hypothesis | 20 Nov 2026 |
+
+</details>
+<!-- areas:end -->
 
 ## Skills
 
-- **Languages:** Python · SQL · JavaScript · HTML · SCSS · C# · C++ · Dart
-- **Websites:** React · Vite · Flask · FastAPI · ASP.NET Core
-- **Mobile:** Flutter
-- **Data:** pandas · NumPy · dbt · DuckDB · PostgreSQL · MySQL · MongoDB · SQLite · Plotly
-- **AI:** AI agents · RAG · LLM fine-tuning · MLOps · scikit-learn · PyTorch · YOLOv8 · Claude · Azure AI Search
-- **Testing and delivery:** pytest · Vitest · Playwright · Docker · GitHub Actions
-- **Ways of working:** AI-assisted development with Claude Code
+| | |
+|---|---|
+| **Analysis** | Business cases, options appraisal (MCDA), requirements and user stories, forecasting, A/B testing, statistics |
+| **Languages** | Python · SQL · JavaScript · C# · C++ · Dart · HTML · SCSS |
+| **Data** | pandas · NumPy · dbt · DuckDB · PostgreSQL · MySQL · MongoDB · SQLite · Plotly · Excel |
+| **AI** | AI agents with tool use · RAG · evaluations and guardrails · LLM fine-tuning · MLOps · scikit-learn · PyTorch · YOLOv8 · Claude · Azure AI Search |
+| **Web and apps** | React · Vite · FastAPI · Flask · ASP.NET Core · Flutter |
+| **Delivery** | pytest · Vitest · Playwright · Docker · GitHub Actions · AI-assisted development with Claude Code |
+
+<sub>Projects use real public data where they say so, and made-up data otherwise. This page refreshes itself every day from <a href="https://github.com/Atharv1414/daily-projects">daily-projects</a>.</sub>

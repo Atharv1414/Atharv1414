@@ -69,3 +69,42 @@ def test_a_broken_link_changes_nothing(tmp_path, monkeypatch):
 
 def test_the_real_readme_has_the_markers():
     u.replace((ROOT / "README.md").read_text(), "x")
+
+
+def test_roles_fall_into_areas():
+    assert u.area("Business / Data Analyst · Agentic AI") == "Business analysis"
+    assert u.area("Agentic AI Engineer") == u.area("Machine Learning Engineer") == "AI and machine learning"
+    assert u.area("BI Developer") == "BI and dashboards"
+    assert u.area("Data Analyst") == "Data analysis" and u.area("Data Engineer") == "Data engineering"
+    assert u.area("Software Engineer") == "Software engineering" and u.area("Astronaut") == u.OTHER
+
+
+def test_areas_are_collapsible_and_complete():
+    out = u.render_areas(u.parse(TABLE))
+    assert out.count("<details>") == out.count("</details>") == 2
+    assert "<b>AI and machine learning</b> · 1 project" in out and "| 002 | [Hotel Agent]" in out
+
+
+def test_stats_and_images():
+    rows = u.parse(TABLE)
+    s = u.stats(rows)
+    assert (s["projects"], s["days"], s["week"]) == (2, 2, 2)
+    files = u.images(rows)
+    assert sorted(files) == ["assets/activity-dark.svg", "assets/activity-light.svg",
+                             "assets/stats-dark.svg", "assets/stats-light.svg"]
+    import xml.etree.ElementTree as ET
+    for text in files.values():
+        ET.fromstring(text)  # well-formed
+    assert "2 projects" in files["assets/stats-light.svg"]
+
+
+def test_main_writes_areas_and_images(tmp_path, monkeypatch):
+    readme = tmp_path / "README.md"
+    a0, a1 = u.marker("areas")
+    readme.write_text(f"{u.START}\n{u.END}\n{a0}\n{a1}\n")
+    monkeypatch.setattr(u, "fetch", lambda _: TABLE)
+    monkeypatch.setattr(u, "works", lambda url: True)
+    assert u.main(readme) == 0
+    assert "<details>" in readme.read_text() and (tmp_path / "assets" / "stats-dark.svg").exists()
+    before = readme.read_text()
+    assert u.main(readme) == 0 and readme.read_text() == before
