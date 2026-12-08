@@ -88,7 +88,7 @@ def test_areas_are_collapsible_and_complete():
 def test_stats_and_images():
     rows = u.parse(TABLE)
     s = u.stats(rows)
-    assert (s["projects"], s["days"], s["week"]) == (2, 2, 2)
+    assert (s["projects"], s["languages"], s["week"]) == (2, 2, 2)
     files = u.images(rows)
     assert sorted(files) == ["assets/activity-dark.svg", "assets/activity-light.svg",
                              "assets/stats-dark.svg", "assets/stats-light.svg"]
@@ -108,3 +108,15 @@ def test_main_writes_areas_and_images(tmp_path, monkeypatch):
     assert "<details>" in readme.read_text() and (tmp_path / "assets" / "stats-dark.svg").exists()
     before = readme.read_text()
     assert u.main(readme) == 0 and readme.read_text() == before
+
+
+def test_languages_are_read_from_the_stack():
+    assert u.languages("C# / .NET 10, EF Core + SQLite") == ["SQL", "C#"]
+    assert u.languages("React 19, JavaScript, SCSS") == ["JavaScript / React"]
+    assert u.languages("C++20, CMake") == ["C++"]
+
+
+def test_no_time_active_wording():
+    rows = u.parse(TABLE)
+    text = " ".join([u.render_areas(rows), *u.images(rows).values()]).lower()
+    assert "days building" not in text and "since" not in text and "per day" not in text

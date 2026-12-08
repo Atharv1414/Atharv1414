@@ -4,7 +4,7 @@ Generated, between markers in README.md:
   * latest: the six newest projects
   * areas:  every project, grouped by area in collapsible sections
 
-Generated images in assets/ (light and dark): a stats strip and an activity chart.
+Generated images in assets/ (light and dark): a stats strip and charts of projects by area and language.
 
 Nothing is written if a link does not work or the table cannot be read. Files are only rewritten when their
 content changes. All dates are relative to the newest project, so the output does not change on days with no
@@ -26,7 +26,6 @@ SOURCE = f"https://raw.githubusercontent.com/{OWNER}/daily-projects/main/README.
 TREE = f"https://github.com/{OWNER}/daily-projects/tree/main/"
 START, END = "<!-- latest:start -->", "<!-- latest:end -->"
 SHOW = 6
-DAYS = 30
 
 ROW = re.compile(
     r"^\|\s*(\d{3})\s*\|\s*(\d{4}-\d{2}-\d{2})\s*\|\s*\[([^\]]+)\]\(([^)]+)\)\s*\|"
@@ -91,15 +90,12 @@ def short_stack(stack: str, limit: int = 64, items: int = 3) -> str:
 
 def stats(rows: list[dict]) -> dict:
     last = max(r["date"] for r in rows)
-    first = min(r["date"] for r in rows)
     week = [r for r in rows if r["date"] > last - timedelta(days=7)]
     return {
         "projects": len(rows),
         "areas": len({area(r["role"]) for r in rows}),
-        "days": (last - first).days + 1,
+        "languages": len({lang for r in rows for lang in languages(r["stack"])}),
         "week": len(week),
-        "first": first,
-        "last": last,
     }
 
 
@@ -138,11 +134,11 @@ def render_areas(rows: list[dict]) -> str:
             "<details>",
             f"<summary><b>{name}</b> · {len(items)} project{'s' if len(items) != 1 else ''}</summary>",
             "",
-            "| # | Project | Built with | Added |",
-            "|---|---|---|---|",
+            "| # | Project | Built with |",
+            "|---|---|---|",
         ]
         out += [
-            f"| {r['n']:03d} | [{r['title']}]({TREE}{r['folder']}) | {short_stack(r['stack'])} | {_day(r['date'])} |"
+            f"| {r['n']:03d} | [{r['title']}]({TREE}{r['folder']}) | {short_stack(r['stack'])} |"
             for r in items
         ]
         out += ["", "</details>"]
@@ -177,7 +173,7 @@ def svg_stats(s: dict, theme: str) -> str:
     cards = [
         (str(s["projects"]), "projects built and tested"),
         (str(s["areas"]), "areas of work, from analysis to C++"),
-        (str(s["days"]), f"days building, since {_day(s['first'])}"),
+        (str(s["languages"]), "languages, from Python to C++"),
         (str(s["week"]), "new in the last 7 days"),
     ]
     w, h, gap, pad = 1200, 132, 16, 20
@@ -191,68 +187,54 @@ def svg_stats(s: dict, theme: str) -> str:
             f'<text x="{x + 22:.0f}" y="{pad + 50}" font-size="34" font-weight="700" fill="{t["ink"]}">{value}</text>\n'
             f'<text x="{x + 22:.0f}" y="{pad + 76}" font-size="15" fill="{t["ink2"]}">{escape(label)}</text>\n'
         )
-    label = (f"{s['projects']} projects across {s['areas']} areas over {s['days']} days; "
+    label = (f"{s['projects']} projects across {s['areas']} areas in {s['languages']} languages; "
              f"{s['week']} in the last 7 days")
     return _svg(w, h, label, "".join(body), t)
 
 
-def svg_activity(rows: list[dict], theme: str) -> str:
-    """Left: projects per day for the last 30 days. Right: projects by area."""
-    t = THEMES[theme]
-    last = max(r["date"] for r in rows)
-    first = max(min(r["date"] for r in rows), last - timedelta(days=DAYS - 1))
-    days = [first + timedelta(days=i) for i in range((last - first).days + 1)]
-    per_day = Counter(r["date"] for r in rows)
-    by_area = Counter(area(r["role"]) for r in rows)
-    w, h = 1200, 300
-    body = []
+LANGUAGES = [
+    ("Python", ("Python",)),
+    ("SQL", ("SQL", "dbt")),
+    ("JavaScript / React", ("JavaScript", "React", "TypeScript")),
+    ("C#", ("C#",)),
+    ("C++", ("C++",)),
+]
 
-    # per-day bars
-    x0, y0, cw, ch = 40, 70, 640, 170
-    top = max(4, max(per_day[d] for d in days))
-    body.append(f'<text x="{x0}" y="44" font-size="17" font-weight="650" fill="{t["ink"]}">Projects per day</text>')
-    body.append(f'<text x="{x0 + 150}" y="44" font-size="14" fill="{t["ink2"]}">last {len(days)} days to '
-                f'{_day(last)}</text>')
-    for v in range(0, top + 1, 2 if top > 4 else 1):
-        y = y0 + ch - ch * v / top
-        body.append(f'<line x1="{x0 + 22}" x2="{x0 + cw}" y1="{y:.1f}" y2="{y:.1f}" stroke="{t["line"]}"/>')
-        body.append(f'<text x="{x0 + 12}" y="{y + 4:.1f}" font-size="12" fill="{t["ink3"]}" '
-                    f'text-anchor="end">{v}</text>')
-    step = (cw - 30) / len(days)
-    bw = max(4, min(28, step - 6))
-    for i, d in enumerate(days):
-        v = per_day[d]
-        x = x0 + 30 + i * step
-        if v:
-            bh = ch * v / top
-            body.append(
-                f'<path d="M{x:.1f} {y0 + ch:.1f} V{y0 + ch - bh + 4:.1f} q0 -4 4 -4 h{bw - 8:.1f} q4 0 4 4 '
-                f'V{y0 + ch:.1f} Z" fill="{t["accent"]}"><title>{_day(d)}: {v} project'
-                f'{"s" if v != 1 else ""}</title></path>'
-            )
-        if i % 7 == (len(days) - 1) % 7:
-            body.append(f'<text x="{x + bw / 2:.1f}" y="{y0 + ch + 22}" font-size="12" fill="{t["ink3"]}" '
-                        f'text-anchor="middle">{d.day} {d:%b}</text>')
 
-    # by-area bars
-    ax, aw = 740, 420
-    body.append(f'<text x="{ax}" y="44" font-size="17" font-weight="650" fill="{t["ink"]}">By area</text>')
-    names = [n for n, _ in AREAS] + [OTHER]
-    items = sorted(((n, by_area[n]) for n in names if by_area[n]), key=lambda kv: -kv[1])
+def languages(stack: str) -> list[str]:
+    return [name for name, words in LANGUAGES if any(w in stack for w in words)]
+
+
+def _bars(x0: int, width: int, title: str, items: list[tuple[str, int]], t: dict, h: int) -> list[str]:
+    """A titled panel of labelled horizontal bars with the count at the end."""
+    out = [f'<text x="{x0}" y="44" font-size="17" font-weight="650" fill="{t["ink"]}">{escape(title)}</text>']
     most = max(v for _, v in items)
     row = min(28, (h - 80) / len(items))
+    track = width - 230
     for i, (name, v) in enumerate(items):
         y = 64 + i * row
-        bar = (aw - 230) * v / most
-        body.append(f'<text x="{ax}" y="{y + 15:.1f}" font-size="14" fill="{t["ink2"]}">{escape(name)}</text>')
-        body.append(f'<rect x="{ax + 180}" y="{y + 4:.1f}" width="{aw - 230}" height="14" rx="4" fill="{t["track"]}"/>')
-        body.append(f'<rect x="{ax + 180}" y="{y + 4:.1f}" width="{max(bar, 6):.1f}" height="14" rx="4" '
-                    f'fill="{t["accent"]}"/>')
-        body.append(f'<text x="{ax + aw}" y="{y + 15:.1f}" font-size="14" font-weight="600" '
-                    f'fill="{t["ink"]}" text-anchor="end">{v}</text>')
+        out += [
+            f'<text x="{x0}" y="{y + 15:.1f}" font-size="14" fill="{t["ink2"]}">{escape(name)}</text>',
+            f'<rect x="{x0 + 180}" y="{y + 4:.1f}" width="{track}" height="14" rx="4" fill="{t["track"]}"/>',
+            f'<rect x="{x0 + 180}" y="{y + 4:.1f}" width="{max(track * v / most, 6):.1f}" height="14" rx="4" '
+            f'fill="{t["accent"]}"/>',
+            f'<text x="{x0 + width}" y="{y + 15:.1f}" font-size="14" font-weight="600" fill="{t["ink"]}" '
+            f'text-anchor="end">{v}</text>',
+        ]
+    return out
 
-    label = (f"Projects per day over the last {len(days)} days, and {len(rows)} projects by area: "
-             + ", ".join(f"{n} {v}" for n, v in items))
+
+def svg_activity(rows: list[dict], theme: str) -> str:
+    """Left: projects by area. Right: projects by language (a project can use several)."""
+    t = THEMES[theme]
+    w, h = 1200, 300
+    by_area = Counter(area(r["role"]) for r in rows)
+    areas = sorted(((n, by_area[n]) for n in [*(a for a, _ in AREAS), OTHER] if by_area[n]), key=lambda kv: -kv[1])
+    by_lang = Counter(lang for r in rows for lang in languages(r["stack"]))
+    langs = sorted(((n, by_lang[n]) for n, _ in LANGUAGES if by_lang[n]), key=lambda kv: -kv[1])
+    body = _bars(40, 520, "Projects by area", areas, t, h) + _bars(640, 520, "Projects by language", langs, t, h)
+    label = ("Projects by area: " + ", ".join(f"{n} {v}" for n, v in areas)
+             + ". Projects by language: " + ", ".join(f"{n} {v}" for n, v in langs))
     return _svg(w, h, label, "\n".join(body) + "\n", t)
 
 
