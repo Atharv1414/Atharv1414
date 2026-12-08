@@ -122,7 +122,7 @@ A new project most days, each with tests that run on every push. The charts belo
 | 7 Dec 2026 | [Brackenmoor Credit Union: Fair Loans and Savings Jars](https://github.com/Atharv1414/daily-projects/tree/main/brackenmoor-credit-union) | Front-End Engineer | React 19, JavaScript, SCSS |
 | 7 Dec 2026 | [EV Smart-Charging Scheduler](https://github.com/Atharv1414/daily-projects/tree/main/ev-smart-charging) | Software Engineer | C# / .NET 10, ASP.NET Core minimal APIs |
 
-63 projects so far, covering 11 roles.
+63 projects so far, covering 7 areas.
 <!-- latest:end -->
 
 ### Browse every project by area

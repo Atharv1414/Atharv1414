@@ -112,13 +112,13 @@ def _day(d: date) -> str:
 
 def render(rows: list[dict]) -> str:
     latest = list(reversed(rows))[:SHOW]
-    roles = Counter(r["role"] for r in rows)
+    n_areas = len({area(r["role"]) for r in rows})
     lines = ["| Added | Project | Role | Built with |", "|---|---|---|---|"]
     lines += [
         f"| {_day(r['date'])} | [{r['title']}]({TREE}{r['folder']}) "
         f"| {r['role']} | {short_stack(r['stack'])} |" for r in latest]
     count = f"{len(rows)} project{'s' if len(rows) != 1 else ''}"
-    areas = f"{len(roles)} role{'s' if len(roles) != 1 else ''}"
+    areas = f"{n_areas} area{'s' if n_areas != 1 else ''}"
     lines += ["", f"{count} so far, covering {areas}."]
     return "\n".join(lines)
 
