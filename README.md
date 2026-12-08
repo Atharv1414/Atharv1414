@@ -73,14 +73,14 @@ The New York, A/B test and retail projects use real public data. Other projects 
 <!-- latest:start -->
 | Added | Project | Role | Built with |
 |---|---|---|---|
+| 8 Dec 2026 | [Motor Insurance Pricing: GLM vs Gradient Boosting](https://github.com/Atharv1414/daily-projects/tree/main/motor-insurance-pricing) | Machine Learning Engineer | Python, scikit-learn, pandas |
+| 8 Dec 2026 | [Airline Delay Propagation Analysis](https://github.com/Atharv1414/daily-projects/tree/main/airline-delay-propagation) | Data Analyst | SQL, recursive delay tree and turnaround what-if replay |
+| 8 Dec 2026 | [Parcel Van Route Optimiser](https://github.com/Atharv1414/daily-projects/tree/main/van-route-optimiser) | Software Engineer | C++20, CMake, GoogleTest |
 | 7 Dec 2026 | [Revision Coach Agent with Long-Term Memory](https://github.com/Atharv1414/daily-projects/tree/main/revision-memory-agent) | Agentic AI Engineer | Python, Claude tool use, 8 validated tools |
 | 7 Dec 2026 | [Brackenmoor Credit Union: Fair Loans and Savings Jars](https://github.com/Atharv1414/daily-projects/tree/main/brackenmoor-credit-union) | Front-End Engineer | React 19, JavaScript, SCSS |
 | 7 Dec 2026 | [EV Smart-Charging Scheduler](https://github.com/Atharv1414/daily-projects/tree/main/ev-smart-charging) | Software Engineer | C# / .NET 10, ASP.NET Core minimal APIs |
-| 6 Dec 2026 | [Pharmacy CDC Replication Pipeline](https://github.com/Atharv1414/daily-projects/tree/main/pharmacy-cdc-pipeline) | Data Engineer | Python, DuckDB, SQLite trigger-based change log |
-| 6 Dec 2026 | [Recruitment ATS Database](https://github.com/Atharv1414/daily-projects/tree/main/recruitment-ats-database) | Software Engineer | SQL / PostgreSQL 17 |
-| 6 Dec 2026 | [Mobile Usage Rating Engine](https://github.com/Atharv1414/daily-projects/tree/main/mobile-usage-rating-engine) | Software Engineer | C# / .NET 10, ASP.NET Core minimal APIs |
 
-60 projects so far, covering 11 roles.
+63 projects so far, covering 11 roles.
 <!-- latest:end -->
 
 See all of them in [**daily-projects**](https://github.com/Atharv1414/daily-projects).
