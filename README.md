@@ -115,14 +115,14 @@ Every project has tests that run on every push. The charts below update themselv
 <!-- latest:start -->
 | Added | Project | Role | Built with |
 |---|---|---|---|
+| 9 Dec 2026 | [Prompt Regression Gate: LLM Evals](https://github.com/Atharv1414/daily-projects/tree/main/prompt-regression-gate) | Agentic AI Engineer | Python, Anthropic SDK, Pydantic |
 | 9 Dec 2026 | [Council Reply Autocomplete: Speculative Decoding](https://github.com/Atharv1414/daily-projects/tree/main/council-reply-autocomplete) | Machine Learning Engineer | Python, PyTorch |
 | 9 Dec 2026 | [Tallowmill Climbing Centre](https://github.com/Atharv1414/daily-projects/tree/main/tallowmill-bouldering) | Front-End Engineer | React 19, JavaScript, SCSS |
 | 9 Dec 2026 | [MRP Planning Engine](https://github.com/Atharv1414/daily-projects/tree/main/mrp-planning-engine) | Software Engineer | C# / .NET 10, ASP.NET Core minimal APIs, SQLite |
 | 8 Dec 2026 | [Motor Insurance Pricing: GLM vs Gradient Boosting](https://github.com/Atharv1414/daily-projects/tree/main/motor-insurance-pricing) | Machine Learning Engineer | Python, scikit-learn, pandas |
 | 8 Dec 2026 | [Airline Delay Propagation Analysis](https://github.com/Atharv1414/daily-projects/tree/main/airline-delay-propagation) | Data Analyst | SQL, recursive delay tree and turnaround what-if replay |
-| 8 Dec 2026 | [Parcel Van Route Optimiser](https://github.com/Atharv1414/daily-projects/tree/main/van-route-optimiser) | Software Engineer | C++20, CMake, GoogleTest |
 
-66 projects so far, covering 7 areas.
+67 projects so far, covering 7 areas.
 <!-- latest:end -->
 
 ### Browse every project by area
@@ -145,10 +145,11 @@ Click an area to open its list.
 
 </details>
 <details>
-<summary><b>AI and machine learning</b> · 12 projects</summary>
+<summary><b>AI and machine learning</b> · 13 projects</summary>
 
 | # | Project | Built with |
 |---|---|---|
+| 067 | [Prompt Regression Gate: LLM Evals](https://github.com/Atharv1414/daily-projects/tree/main/prompt-regression-gate) | Python, Anthropic SDK, Pydantic |
 | 066 | [Council Reply Autocomplete: Speculative Decoding](https://github.com/Atharv1414/daily-projects/tree/main/council-reply-autocomplete) | Python, PyTorch |
 | 063 | [Motor Insurance Pricing: GLM vs Gradient Boosting](https://github.com/Atharv1414/daily-projects/tree/main/motor-insurance-pricing) | Python, scikit-learn, pandas |
 | 060 | [Revision Coach Agent with Long-Term Memory](https://github.com/Atharv1414/daily-projects/tree/main/revision-memory-agent) | Python, Claude tool use, 8 validated tools |
