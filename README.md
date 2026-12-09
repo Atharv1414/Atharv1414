@@ -115,14 +115,14 @@ Every project has tests that run on every push. The charts below update themselv
 <!-- latest:start -->
 | Added | Project | Role | Built with |
 |---|---|---|---|
+| 9 Dec 2026 | [Council Reply Autocomplete: Speculative Decoding](https://github.com/Atharv1414/daily-projects/tree/main/council-reply-autocomplete) | Machine Learning Engineer | Python, PyTorch |
+| 9 Dec 2026 | [Tallowmill Climbing Centre](https://github.com/Atharv1414/daily-projects/tree/main/tallowmill-bouldering) | Front-End Engineer | React 19, JavaScript, SCSS |
+| 9 Dec 2026 | [MRP Planning Engine](https://github.com/Atharv1414/daily-projects/tree/main/mrp-planning-engine) | Software Engineer | C# / .NET 10, ASP.NET Core minimal APIs, SQLite |
 | 8 Dec 2026 | [Motor Insurance Pricing: GLM vs Gradient Boosting](https://github.com/Atharv1414/daily-projects/tree/main/motor-insurance-pricing) | Machine Learning Engineer | Python, scikit-learn, pandas |
 | 8 Dec 2026 | [Airline Delay Propagation Analysis](https://github.com/Atharv1414/daily-projects/tree/main/airline-delay-propagation) | Data Analyst | SQL, recursive delay tree and turnaround what-if replay |
 | 8 Dec 2026 | [Parcel Van Route Optimiser](https://github.com/Atharv1414/daily-projects/tree/main/van-route-optimiser) | Software Engineer | C++20, CMake, GoogleTest |
-| 7 Dec 2026 | [Revision Coach Agent with Long-Term Memory](https://github.com/Atharv1414/daily-projects/tree/main/revision-memory-agent) | Agentic AI Engineer | Python, Claude tool use, 8 validated tools |
-| 7 Dec 2026 | [Brackenmoor Credit Union: Fair Loans and Savings Jars](https://github.com/Atharv1414/daily-projects/tree/main/brackenmoor-credit-union) | Front-End Engineer | React 19, JavaScript, SCSS |
-| 7 Dec 2026 | [EV Smart-Charging Scheduler](https://github.com/Atharv1414/daily-projects/tree/main/ev-smart-charging) | Software Engineer | C# / .NET 10, ASP.NET Core minimal APIs |
 
-63 projects so far, covering 7 areas.
+66 projects so far, covering 7 areas.
 <!-- latest:end -->
 
 ### Browse every project by area
@@ -145,10 +145,11 @@ Click an area to open its list.
 
 </details>
 <details>
-<summary><b>AI and machine learning</b> · 11 projects</summary>
+<summary><b>AI and machine learning</b> · 12 projects</summary>
 
 | # | Project | Built with |
 |---|---|---|
+| 066 | [Council Reply Autocomplete: Speculative Decoding](https://github.com/Atharv1414/daily-projects/tree/main/council-reply-autocomplete) | Python, PyTorch |
 | 063 | [Motor Insurance Pricing: GLM vs Gradient Boosting](https://github.com/Atharv1414/daily-projects/tree/main/motor-insurance-pricing) | Python, scikit-learn, pandas |
 | 060 | [Revision Coach Agent with Long-Term Memory](https://github.com/Atharv1414/daily-projects/tree/main/revision-memory-agent) | Python, Claude tool use, 8 validated tools |
 | 054 | [Hotel Events Desk: Orchestrator-Workers Agents](https://github.com/Atharv1414/daily-projects/tree/main/events-proposal-agents) | Python, Claude tool use |
@@ -203,10 +204,11 @@ Click an area to open its list.
 
 </details>
 <details>
-<summary><b>Front-end</b> · 8 projects</summary>
+<summary><b>Front-end</b> · 9 projects</summary>
 
 | # | Project | Built with |
 |---|---|---|
+| 065 | [Tallowmill Climbing Centre](https://github.com/Atharv1414/daily-projects/tree/main/tallowmill-bouldering) | React 19, JavaScript, SCSS |
 | 059 | [Brackenmoor Credit Union: Fair Loans and Savings Jars](https://github.com/Atharv1414/daily-projects/tree/main/brackenmoor-credit-union) | React 19, JavaScript, SCSS |
 | 053 | [Ashgrove Joinery: Worktop Designer](https://github.com/Atharv1414/daily-projects/tree/main/worktop-designer) | React 19, JavaScript, SCSS |
 | 050 | [Harrowfield Lane: Self-Build Plots and Sun Study](https://github.com/Atharv1414/daily-projects/tree/main/harrowfield-self-build) | React 19, JavaScript, SCSS |
@@ -218,10 +220,11 @@ Click an area to open its list.
 
 </details>
 <details>
-<summary><b>Software engineering</b> · 18 projects</summary>
+<summary><b>Software engineering</b> · 19 projects</summary>
 
 | # | Project | Built with |
 |---|---|---|
+| 064 | [MRP Planning Engine](https://github.com/Atharv1414/daily-projects/tree/main/mrp-planning-engine) | C# / .NET 10, ASP.NET Core minimal APIs, SQLite |
 | 061 | [Parcel Van Route Optimiser](https://github.com/Atharv1414/daily-projects/tree/main/van-route-optimiser) | C++20, CMake, GoogleTest |
 | 058 | [EV Smart-Charging Scheduler](https://github.com/Atharv1414/daily-projects/tree/main/ev-smart-charging) | C# / .NET 10, ASP.NET Core minimal APIs |
 | 056 | [Recruitment ATS Database](https://github.com/Atharv1414/daily-projects/tree/main/recruitment-ats-database) | SQL / PostgreSQL 17 |
