@@ -115,14 +115,14 @@ Every project has tests that run on every push. The charts below update themselv
 <!-- latest:start -->
 | Added | Project | Role | Built with |
 |---|---|---|---|
+| 10 Dec 2026 | [IFRS 9 Credit Risk BI](https://github.com/Atharv1414/daily-projects/tree/main/ifrs9-credit-risk-bi) | BI Developer | SQL, Python, NumPy |
+| 10 Dec 2026 | [Haverseed: a Seed Lending Library](https://github.com/Atharv1414/daily-projects/tree/main/haverseed-library) | Front-End Engineer | React 19, JavaScript, SCSS |
+| 10 Dec 2026 | [Broadcast Music Monitor](https://github.com/Atharv1414/daily-projects/tree/main/broadcast-music-monitor) | Software Engineer | C++20, CMake, GoogleTest |
 | 9 Dec 2026 | [Prompt Regression Gate: LLM Evals](https://github.com/Atharv1414/daily-projects/tree/main/prompt-regression-gate) | Agentic AI Engineer | Python, Anthropic SDK, Pydantic |
 | 9 Dec 2026 | [Council Reply Autocomplete: Speculative Decoding](https://github.com/Atharv1414/daily-projects/tree/main/council-reply-autocomplete) | Machine Learning Engineer | Python, PyTorch |
 | 9 Dec 2026 | [Tallowmill Climbing Centre](https://github.com/Atharv1414/daily-projects/tree/main/tallowmill-bouldering) | Front-End Engineer | React 19, JavaScript, SCSS |
-| 9 Dec 2026 | [MRP Planning Engine](https://github.com/Atharv1414/daily-projects/tree/main/mrp-planning-engine) | Software Engineer | C# / .NET 10, ASP.NET Core minimal APIs, SQLite |
-| 8 Dec 2026 | [Motor Insurance Pricing: GLM vs Gradient Boosting](https://github.com/Atharv1414/daily-projects/tree/main/motor-insurance-pricing) | Machine Learning Engineer | Python, scikit-learn, pandas |
-| 8 Dec 2026 | [Airline Delay Propagation Analysis](https://github.com/Atharv1414/daily-projects/tree/main/airline-delay-propagation) | Data Analyst | SQL, recursive delay tree and turnaround what-if replay |
 
-67 projects so far, covering 7 areas.
+70 projects so far, covering 7 areas.
 <!-- latest:end -->
 
 ### Browse every project by area
@@ -193,10 +193,11 @@ Click an area to open its list.
 
 </details>
 <details>
-<summary><b>BI and dashboards</b> · 5 projects</summary>
+<summary><b>BI and dashboards</b> · 6 projects</summary>
 
 | # | Project | Built with |
 |---|---|---|
+| 070 | [IFRS 9 Credit Risk BI](https://github.com/Atharv1414/daily-projects/tree/main/ifrs9-credit-risk-bi) | SQL, Python, NumPy |
 | 047 | [Workforce & Gender Pay Gap BI](https://github.com/Atharv1414/daily-projects/tree/main/workforce-pay-gap-bi) | Python, DuckDB SQL |
 | 021 | [Last-Mile Delivery BI](https://github.com/Atharv1414/daily-projects/tree/main/last-mile-delivery-bi) | Python, DuckDB star schema, SQL window functions + GROUPING SETS |
 | 020 | [Multi-Academy Trust Attendance BI](https://github.com/Atharv1414/daily-projects/tree/main/trust-attendance-bi) | Python, DuckDB SQL, semantic layer with aggregate navigator |
@@ -205,10 +206,11 @@ Click an area to open its list.
 
 </details>
 <details>
-<summary><b>Front-end</b> · 9 projects</summary>
+<summary><b>Front-end</b> · 10 projects</summary>
 
 | # | Project | Built with |
 |---|---|---|
+| 069 | [Haverseed: a Seed Lending Library](https://github.com/Atharv1414/daily-projects/tree/main/haverseed-library) | React 19, JavaScript, SCSS |
 | 065 | [Tallowmill Climbing Centre](https://github.com/Atharv1414/daily-projects/tree/main/tallowmill-bouldering) | React 19, JavaScript, SCSS |
 | 059 | [Brackenmoor Credit Union: Fair Loans and Savings Jars](https://github.com/Atharv1414/daily-projects/tree/main/brackenmoor-credit-union) | React 19, JavaScript, SCSS |
 | 053 | [Ashgrove Joinery: Worktop Designer](https://github.com/Atharv1414/daily-projects/tree/main/worktop-designer) | React 19, JavaScript, SCSS |
@@ -221,10 +223,11 @@ Click an area to open its list.
 
 </details>
 <details>
-<summary><b>Software engineering</b> · 19 projects</summary>
+<summary><b>Software engineering</b> · 20 projects</summary>
 
 | # | Project | Built with |
 |---|---|---|
+| 068 | [Broadcast Music Monitor](https://github.com/Atharv1414/daily-projects/tree/main/broadcast-music-monitor) | C++20, CMake, GoogleTest |
 | 064 | [MRP Planning Engine](https://github.com/Atharv1414/daily-projects/tree/main/mrp-planning-engine) | C# / .NET 10, ASP.NET Core minimal APIs, SQLite |
 | 061 | [Parcel Van Route Optimiser](https://github.com/Atharv1414/daily-projects/tree/main/van-route-optimiser) | C++20, CMake, GoogleTest |
 | 058 | [EV Smart-Charging Scheduler](https://github.com/Atharv1414/daily-projects/tree/main/ev-smart-charging) | C# / .NET 10, ASP.NET Core minimal APIs |
