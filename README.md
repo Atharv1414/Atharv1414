@@ -115,14 +115,14 @@ Every project has tests that run on every push. The charts below update themselv
 <!-- latest:start -->
 | Added | Project | Role | Built with |
 |---|---|---|---|
+| 11 Dec 2026 | [Lettings Repair Replies: DPO on a Tiny Transformer](https://github.com/Atharv1414/daily-projects/tree/main/lettings-repair-dpo) | Machine Learning Engineer | Python, PyTorch, NumPy |
+| 11 Dec 2026 | [Fennick Paint Works: Colour Shop and Light Check](https://github.com/Atharv1414/daily-projects/tree/main/fennick-paint-shop) | Front-End Engineer | React 19, JavaScript, SCSS |
+| 11 Dec 2026 | [School Timetable Solver](https://github.com/Atharv1414/daily-projects/tree/main/school-timetable-solver) | Software Engineer | C# / .NET 10, ASP.NET Core minimal APIs |
 | 10 Dec 2026 | [Accounts Receivable Collections BI](https://github.com/Atharv1414/daily-projects/tree/main/ar-collections-bi) | BI Developer | Python, DuckDB SQL, semantic layer with RAG targets |
 | 10 Dec 2026 | [IFRS 9 Credit Risk BI](https://github.com/Atharv1414/daily-projects/tree/main/ifrs9-credit-risk-bi) | BI Developer | SQL, Python, NumPy |
 | 10 Dec 2026 | [Haverseed: a Seed Lending Library](https://github.com/Atharv1414/daily-projects/tree/main/haverseed-library) | Front-End Engineer | React 19, JavaScript, SCSS |
-| 10 Dec 2026 | [Broadcast Music Monitor](https://github.com/Atharv1414/daily-projects/tree/main/broadcast-music-monitor) | Software Engineer | C++20, CMake, GoogleTest |
-| 9 Dec 2026 | [Prompt Regression Gate: LLM Evals](https://github.com/Atharv1414/daily-projects/tree/main/prompt-regression-gate) | Agentic AI Engineer | Python, Anthropic SDK, Pydantic |
-| 9 Dec 2026 | [Council Reply Autocomplete: Speculative Decoding](https://github.com/Atharv1414/daily-projects/tree/main/council-reply-autocomplete) | Machine Learning Engineer | Python, PyTorch |
 
-71 projects so far, covering 7 areas.
+74 projects so far, covering 7 areas.
 <!-- latest:end -->
 
 ### Browse every project by area
@@ -145,10 +145,11 @@ Click an area to open its list.
 
 </details>
 <details>
-<summary><b>AI and machine learning</b> · 13 projects</summary>
+<summary><b>AI and machine learning</b> · 14 projects</summary>
 
 | # | Project | Built with |
 |---|---|---|
+| 074 | [Lettings Repair Replies: DPO on a Tiny Transformer](https://github.com/Atharv1414/daily-projects/tree/main/lettings-repair-dpo) | Python, PyTorch, NumPy |
 | 067 | [Prompt Regression Gate: LLM Evals](https://github.com/Atharv1414/daily-projects/tree/main/prompt-regression-gate) | Python, Anthropic SDK, Pydantic |
 | 066 | [Council Reply Autocomplete: Speculative Decoding](https://github.com/Atharv1414/daily-projects/tree/main/council-reply-autocomplete) | Python, PyTorch |
 | 063 | [Motor Insurance Pricing: GLM vs Gradient Boosting](https://github.com/Atharv1414/daily-projects/tree/main/motor-insurance-pricing) | Python, scikit-learn, pandas |
@@ -207,10 +208,11 @@ Click an area to open its list.
 
 </details>
 <details>
-<summary><b>Front-end</b> · 10 projects</summary>
+<summary><b>Front-end</b> · 11 projects</summary>
 
 | # | Project | Built with |
 |---|---|---|
+| 073 | [Fennick Paint Works: Colour Shop and Light Check](https://github.com/Atharv1414/daily-projects/tree/main/fennick-paint-shop) | React 19, JavaScript, SCSS |
 | 069 | [Haverseed: a Seed Lending Library](https://github.com/Atharv1414/daily-projects/tree/main/haverseed-library) | React 19, JavaScript, SCSS |
 | 065 | [Tallowmill Climbing Centre](https://github.com/Atharv1414/daily-projects/tree/main/tallowmill-bouldering) | React 19, JavaScript, SCSS |
 | 059 | [Brackenmoor Credit Union: Fair Loans and Savings Jars](https://github.com/Atharv1414/daily-projects/tree/main/brackenmoor-credit-union) | React 19, JavaScript, SCSS |
@@ -224,10 +226,11 @@ Click an area to open its list.
 
 </details>
 <details>
-<summary><b>Software engineering</b> · 20 projects</summary>
+<summary><b>Software engineering</b> · 21 projects</summary>
 
 | # | Project | Built with |
 |---|---|---|
+| 072 | [School Timetable Solver](https://github.com/Atharv1414/daily-projects/tree/main/school-timetable-solver) | C# / .NET 10, ASP.NET Core minimal APIs |
 | 068 | [Broadcast Music Monitor](https://github.com/Atharv1414/daily-projects/tree/main/broadcast-music-monitor) | C++20, CMake, GoogleTest |
 | 064 | [MRP Planning Engine](https://github.com/Atharv1414/daily-projects/tree/main/mrp-planning-engine) | C# / .NET 10, ASP.NET Core minimal APIs, SQLite |
 | 061 | [Parcel Van Route Optimiser](https://github.com/Atharv1414/daily-projects/tree/main/van-route-optimiser) | C++20, CMake, GoogleTest |
