@@ -47,10 +47,10 @@ Click a picture to open the live demo, or the project name for the code.
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://atharv1414.github.io/ai-support-desk/"><img src="https://atharv1414.github.io/shots/desk.jpg" alt="Open Desk inbox with a refund waiting for a person's decision" width="100%"></a>
-<h3><a href="https://github.com/Atharv1414/ai-support-desk">Open Desk</a></h3>
+<a href="https://atharv1414.github.io/ai-support-desk/"><img src="https://atharv1414.github.io/shots/desk.jpg" alt="Glasshouse inbox beside a refund waiting for a person, with every step the agent took" width="100%"></a>
+<h3><a href="https://github.com/Atharv1414/ai-support-desk">Glasshouse</a></h3>
 <sub>AI ENGINEERING</sub>
-<p>An AI helper for customer support that finds answers, cites its sources and asks a person before refunding. Fine-tuning lifted ticket sorting from 6.7% to <b>63.3%</b>, and the release gate still refused it because the gain was not certain enough.</p>
+<p>An AI support desk that shows every step it takes, cites its sources and asks a person before refunding. Fine-tuning lifted ticket sorting from 6.7% to <b>63.3%</b>, and the release gate still refused it because the gain was not certain enough.</p>
 <sub>React · Python · MySQL · RAG · LoRA</sub> · <a href="https://atharv1414.github.io/ai-support-desk/"><b>Live demo</b></a>
 </td>
 <td width="50%" valign="top">
@@ -63,10 +63,10 @@ Click a picture to open the live demo, or the project name for the code.
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://atharv1414.github.io/lantern-hall/"><img src="https://atharv1414.github.io/shots/lantern.jpg" alt="Lantern Hall seat map with three seats chosen" width="100%"></a>
+<a href="https://atharv1414.github.io/lantern-hall/"><img src="https://atharv1414.github.io/shots/lantern.jpg" alt="Lantern Hall seat plan with two seats chosen and the view of the stage from one of them" width="100%"></a>
 <h3><a href="https://github.com/Atharv1414/lantern-hall">Lantern Hall</a></h3>
 <sub>FULL-STACK WEBSITE</sub>
-<p>A theatre booking site where no seat can be sold twice: <b>0</b> double sales when 60 buyers race for 24 seats.</p>
+<p>A theatre booking site with a curved seat plan and the view from each seat, where no seat can be sold twice: <b>0</b> double sales when 60 buyers race for 24 seats.</p>
 <sub>React · FastAPI · MongoDB</sub> · <a href="https://atharv1414.github.io/lantern-hall/"><b>Live demo</b></a>
 </td>
 <td width="50%" valign="top">
@@ -84,7 +84,7 @@ Click a picture to open the live demo, or the project name for the code.
 
 | Project | What it does | Built with |
 |---|---|---|
-| [**Withyreach Hotel**](https://github.com/Atharv1414/withyreach-hotel) · [live](https://atharv1414.github.io/withyreach-hotel/) | A hotel website whose colours follow the real position of the sun through the day. | React, JavaScript, SCSS |
+| [**Withyreach Hotel**](https://github.com/Atharv1414/withyreach-hotel) · [live](https://atharv1414.github.io/withyreach-hotel/) | A seven-room inn on a tidal island: the site works out the tide and only offers arrivals when the causeway is clear. | React, JavaScript, SCSS |
 | [**A/B Test Study**](https://github.com/Atharv1414/ab-test-meta-analysis) | 32,487 real A/B tests: winners looked 61% better in their own test but were only 27% better when checked again. | Python, statistics |
 | [**Retail Customer Value**](https://github.com/Atharv1414/retail-customer-value) | Predicts which customers will spend most; the top-rated 20% made 76% of the next six months' spending. | SQL, dbt, Python |
 | [**Last-Mile Delivery BI**](https://github.com/Atharv1414/daily-projects/tree/main/last-mile-delivery-bi) | Showed that overloaded vans, not too few vans, made deliveries late (70% vs 86% on time). | Python, DuckDB, SQL, Plotly |
