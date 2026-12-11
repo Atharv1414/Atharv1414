@@ -115,14 +115,14 @@ Every project has tests that run on every push. The charts below update themselv
 <!-- latest:start -->
 | Added | Project | Role | Built with |
 |---|---|---|---|
+| 10 Dec 2026 | [Accounts Receivable Collections BI](https://github.com/Atharv1414/daily-projects/tree/main/ar-collections-bi) | BI Developer | Python, DuckDB SQL, semantic layer with RAG targets |
 | 10 Dec 2026 | [IFRS 9 Credit Risk BI](https://github.com/Atharv1414/daily-projects/tree/main/ifrs9-credit-risk-bi) | BI Developer | SQL, Python, NumPy |
 | 10 Dec 2026 | [Haverseed: a Seed Lending Library](https://github.com/Atharv1414/daily-projects/tree/main/haverseed-library) | Front-End Engineer | React 19, JavaScript, SCSS |
 | 10 Dec 2026 | [Broadcast Music Monitor](https://github.com/Atharv1414/daily-projects/tree/main/broadcast-music-monitor) | Software Engineer | C++20, CMake, GoogleTest |
 | 9 Dec 2026 | [Prompt Regression Gate: LLM Evals](https://github.com/Atharv1414/daily-projects/tree/main/prompt-regression-gate) | Agentic AI Engineer | Python, Anthropic SDK, Pydantic |
 | 9 Dec 2026 | [Council Reply Autocomplete: Speculative Decoding](https://github.com/Atharv1414/daily-projects/tree/main/council-reply-autocomplete) | Machine Learning Engineer | Python, PyTorch |
-| 9 Dec 2026 | [Tallowmill Climbing Centre](https://github.com/Atharv1414/daily-projects/tree/main/tallowmill-bouldering) | Front-End Engineer | React 19, JavaScript, SCSS |
 
-70 projects so far, covering 7 areas.
+71 projects so far, covering 7 areas.
 <!-- latest:end -->
 
 ### Browse every project by area
@@ -193,10 +193,11 @@ Click an area to open its list.
 
 </details>
 <details>
-<summary><b>BI and dashboards</b> · 6 projects</summary>
+<summary><b>BI and dashboards</b> · 7 projects</summary>
 
 | # | Project | Built with |
 |---|---|---|
+| 071 | [Accounts Receivable Collections BI](https://github.com/Atharv1414/daily-projects/tree/main/ar-collections-bi) | Python, DuckDB SQL, semantic layer with RAG targets |
 | 070 | [IFRS 9 Credit Risk BI](https://github.com/Atharv1414/daily-projects/tree/main/ifrs9-credit-risk-bi) | SQL, Python, NumPy |
 | 047 | [Workforce & Gender Pay Gap BI](https://github.com/Atharv1414/daily-projects/tree/main/workforce-pay-gap-bi) | Python, DuckDB SQL |
 | 021 | [Last-Mile Delivery BI](https://github.com/Atharv1414/daily-projects/tree/main/last-mile-delivery-bi) | Python, DuckDB star schema, SQL window functions + GROUPING SETS |
