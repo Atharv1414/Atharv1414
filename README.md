@@ -115,14 +115,14 @@ Every project has tests that run on every push. The charts below update themselv
 <!-- latest:start -->
 | Added | Project | Role | Built with |
 |---|---|---|---|
+| 12 Dec 2026 | [Steepside Cargo Co-op: Hill-Aware Courier Booking](https://github.com/Atharv1414/daily-projects/tree/main/cargo-bike-courier) | Front-End Engineer | React 19, JavaScript, SCSS |
+| 12 Dec 2026 | [ISP Routing Table and Forwarding Engine](https://github.com/Atharv1414/daily-projects/tree/main/isp-route-table) | Software Engineer | C++20, CMake, GoogleTest |
+| 12 Dec 2026 | [Helpdesk Ticketing API](https://github.com/Atharv1414/daily-projects/tree/main/helpdesk-ticketing-api) | Software Engineer | Python, FastAPI, SQLAlchemy 2.0 |
 | 11 Dec 2026 | [Lettings Repair Replies: DPO on a Tiny Transformer](https://github.com/Atharv1414/daily-projects/tree/main/lettings-repair-dpo) | Machine Learning Engineer | Python, PyTorch, NumPy |
 | 11 Dec 2026 | [Fennick Paint Works: Colour Shop and Light Check](https://github.com/Atharv1414/daily-projects/tree/main/fennick-paint-shop) | Front-End Engineer | React 19, JavaScript, SCSS |
 | 11 Dec 2026 | [School Timetable Solver](https://github.com/Atharv1414/daily-projects/tree/main/school-timetable-solver) | Software Engineer | C# / .NET 10, ASP.NET Core minimal APIs |
-| 10 Dec 2026 | [Accounts Receivable Collections BI](https://github.com/Atharv1414/daily-projects/tree/main/ar-collections-bi) | BI Developer | Python, DuckDB SQL, semantic layer with RAG targets |
-| 10 Dec 2026 | [IFRS 9 Credit Risk BI](https://github.com/Atharv1414/daily-projects/tree/main/ifrs9-credit-risk-bi) | BI Developer | SQL, Python, NumPy |
-| 10 Dec 2026 | [Haverseed: a Seed Lending Library](https://github.com/Atharv1414/daily-projects/tree/main/haverseed-library) | Front-End Engineer | React 19, JavaScript, SCSS |
 
-74 projects so far, covering 7 areas.
+77 projects so far, covering 7 areas.
 <!-- latest:end -->
 
 ### Browse every project by area
@@ -208,10 +208,11 @@ Click an area to open its list.
 
 </details>
 <details>
-<summary><b>Front-end</b> · 11 projects</summary>
+<summary><b>Front-end</b> · 12 projects</summary>
 
 | # | Project | Built with |
 |---|---|---|
+| 077 | [Steepside Cargo Co-op: Hill-Aware Courier Booking](https://github.com/Atharv1414/daily-projects/tree/main/cargo-bike-courier) | React 19, JavaScript, SCSS |
 | 073 | [Fennick Paint Works: Colour Shop and Light Check](https://github.com/Atharv1414/daily-projects/tree/main/fennick-paint-shop) | React 19, JavaScript, SCSS |
 | 069 | [Haverseed: a Seed Lending Library](https://github.com/Atharv1414/daily-projects/tree/main/haverseed-library) | React 19, JavaScript, SCSS |
 | 065 | [Tallowmill Climbing Centre](https://github.com/Atharv1414/daily-projects/tree/main/tallowmill-bouldering) | React 19, JavaScript, SCSS |
@@ -226,10 +227,12 @@ Click an area to open its list.
 
 </details>
 <details>
-<summary><b>Software engineering</b> · 21 projects</summary>
+<summary><b>Software engineering</b> · 23 projects</summary>
 
 | # | Project | Built with |
 |---|---|---|
+| 076 | [ISP Routing Table and Forwarding Engine](https://github.com/Atharv1414/daily-projects/tree/main/isp-route-table) | C++20, CMake, GoogleTest |
+| 075 | [Helpdesk Ticketing API](https://github.com/Atharv1414/daily-projects/tree/main/helpdesk-ticketing-api) | Python, FastAPI, SQLAlchemy 2.0 |
 | 072 | [School Timetable Solver](https://github.com/Atharv1414/daily-projects/tree/main/school-timetable-solver) | C# / .NET 10, ASP.NET Core minimal APIs |
 | 068 | [Broadcast Music Monitor](https://github.com/Atharv1414/daily-projects/tree/main/broadcast-music-monitor) | C++20, CMake, GoogleTest |
 | 064 | [MRP Planning Engine](https://github.com/Atharv1414/daily-projects/tree/main/mrp-planning-engine) | C# / .NET 10, ASP.NET Core minimal APIs, SQLite |
