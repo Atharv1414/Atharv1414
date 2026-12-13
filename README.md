@@ -116,7 +116,7 @@ Every project has tests that run on every push. The charts below update themselv
 | Added | Project | Role | Built with |
 |---|---|---|---|
 | 13 Dec 2026 | [Tidemark Market: Partition-Aware Asset Orchestrator](https://github.com/Atharv1414/daily-projects/tree/main/marketplace-asset-orchestrator) | Data Engineer | Python, DuckDB, SQLite |
-| 13 Dec 2026 | [Fellmoor Mutual: Claims Reserving Triangles](https://github.com/Atharv1414/daily-projects/tree/main/claims-reserving-triangles) | Data Analyst | SQL, as-at paid/incurred triangles from 300k messy transactions |
+| 13 Dec 2026 | [Fellmoor Mutual: Claims Reserving Triangles](https://github.com/Atharv1414/daily-projects/tree/main/claims-reserving-triangles) | Data Analyst | SQL, dbt, DuckDB |
 | 13 Dec 2026 | [Kestrelview+ Ad Decision Server](https://github.com/Atharv1414/daily-projects/tree/main/ad-decision-server) | Software Engineer | C# / .NET 10, ASP.NET Core minimal APIs |
 | 12 Dec 2026 | [Steepside Cargo Co-op: Hill-Aware Courier Booking](https://github.com/Atharv1414/daily-projects/tree/main/cargo-bike-courier) | Front-End Engineer | React 19, JavaScript, SCSS |
 | 12 Dec 2026 | [ISP Routing Table and Forwarding Engine](https://github.com/Atharv1414/daily-projects/tree/main/isp-route-table) | Software Engineer | C++20, CMake, GoogleTest |
@@ -170,7 +170,7 @@ Click an area to open its list.
 
 | # | Project | Built with |
 |---|---|---|
-| 079 | [Fellmoor Mutual: Claims Reserving Triangles](https://github.com/Atharv1414/daily-projects/tree/main/claims-reserving-triangles) | SQL, as-at paid/incurred triangles from 300k messy transactions |
+| 079 | [Fellmoor Mutual: Claims Reserving Triangles](https://github.com/Atharv1414/daily-projects/tree/main/claims-reserving-triangles) | SQL, dbt, DuckDB |
 | 062 | [Airline Delay Propagation Analysis](https://github.com/Atharv1414/daily-projects/tree/main/airline-delay-propagation) | SQL, recursive delay tree and turnaround what-if replay |
 | 044 | [Homeware Customer Segmentation & Basket Analysis](https://github.com/Atharv1414/daily-projects/tree/main/homeware-customer-segmentation) | Python, pandas, scikit-learn |
 | 040 | [Football Match Event Analytics](https://github.com/Atharv1414/daily-projects/tree/main/football-match-analytics) | SQL, xG macro, recursive CTEs |
