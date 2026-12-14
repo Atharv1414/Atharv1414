@@ -1,56 +1,56 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Projects by area: Software engineering 24, AI and machine learning 14, Front-end 12, Data analysis 8, Data engineering 8, Business analysis 7, BI and dashboards 7. Projects by language: Python 42, SQL 35, JavaScript / React 12, C# 11, C++ 9">
-<title>Projects by area: Software engineering 24, AI and machine learning 14, Front-end 12, Data analysis 8, Data engineering 8, Business analysis 7, BI and dashboards 7. Projects by language: Python 42, SQL 35, JavaScript / React 12, C# 11, C++ 9</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Projects by area: Software engineering 25, AI and machine learning 15, Front-end 13, Data analysis 8, Data engineering 8, Business analysis 7, BI and dashboards 7. Projects by language: Python 43, SQL 36, JavaScript / React 13, C# 12, C++ 9">
+<title>Projects by area: Software engineering 25, AI and machine learning 15, Front-end 13, Data analysis 8, Data engineering 8, Business analysis 7, BI and dashboards 7. Projects by language: Python 43, SQL 36, JavaScript / React 13, C# 12, C++ 9</title>
 <rect width="1200" height="300" rx="14" fill="#f3f6f9"/>
 <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
 <text x="40" y="44" font-size="17" font-weight="650" fill="#14202b">Projects by area</text>
 <text x="40" y="79.0" font-size="14" fill="#4a5a68">Software engineering</text>
 <rect x="220" y="68.0" width="290" height="14" rx="4" fill="#e6ecf1"/>
 <rect x="220" y="68.0" width="290.0" height="14" rx="4" fill="#1f5fa8"/>
-<text x="560" y="79.0" font-size="14" font-weight="600" fill="#14202b" text-anchor="end">24</text>
+<text x="560" y="79.0" font-size="14" font-weight="600" fill="#14202b" text-anchor="end">25</text>
 <text x="40" y="107.0" font-size="14" fill="#4a5a68">AI and machine learning</text>
 <rect x="220" y="96.0" width="290" height="14" rx="4" fill="#e6ecf1"/>
-<rect x="220" y="96.0" width="169.2" height="14" rx="4" fill="#1f5fa8"/>
-<text x="560" y="107.0" font-size="14" font-weight="600" fill="#14202b" text-anchor="end">14</text>
+<rect x="220" y="96.0" width="174.0" height="14" rx="4" fill="#1f5fa8"/>
+<text x="560" y="107.0" font-size="14" font-weight="600" fill="#14202b" text-anchor="end">15</text>
 <text x="40" y="135.0" font-size="14" fill="#4a5a68">Front-end</text>
 <rect x="220" y="124.0" width="290" height="14" rx="4" fill="#e6ecf1"/>
-<rect x="220" y="124.0" width="145.0" height="14" rx="4" fill="#1f5fa8"/>
-<text x="560" y="135.0" font-size="14" font-weight="600" fill="#14202b" text-anchor="end">12</text>
+<rect x="220" y="124.0" width="150.8" height="14" rx="4" fill="#1f5fa8"/>
+<text x="560" y="135.0" font-size="14" font-weight="600" fill="#14202b" text-anchor="end">13</text>
 <text x="40" y="163.0" font-size="14" fill="#4a5a68">Data analysis</text>
 <rect x="220" y="152.0" width="290" height="14" rx="4" fill="#e6ecf1"/>
-<rect x="220" y="152.0" width="96.7" height="14" rx="4" fill="#1f5fa8"/>
+<rect x="220" y="152.0" width="92.8" height="14" rx="4" fill="#1f5fa8"/>
 <text x="560" y="163.0" font-size="14" font-weight="600" fill="#14202b" text-anchor="end">8</text>
 <text x="40" y="191.0" font-size="14" fill="#4a5a68">Data engineering</text>
 <rect x="220" y="180.0" width="290" height="14" rx="4" fill="#e6ecf1"/>
-<rect x="220" y="180.0" width="96.7" height="14" rx="4" fill="#1f5fa8"/>
+<rect x="220" y="180.0" width="92.8" height="14" rx="4" fill="#1f5fa8"/>
 <text x="560" y="191.0" font-size="14" font-weight="600" fill="#14202b" text-anchor="end">8</text>
 <text x="40" y="219.0" font-size="14" fill="#4a5a68">Business analysis</text>
 <rect x="220" y="208.0" width="290" height="14" rx="4" fill="#e6ecf1"/>
-<rect x="220" y="208.0" width="84.6" height="14" rx="4" fill="#1f5fa8"/>
+<rect x="220" y="208.0" width="81.2" height="14" rx="4" fill="#1f5fa8"/>
 <text x="560" y="219.0" font-size="14" font-weight="600" fill="#14202b" text-anchor="end">7</text>
 <text x="40" y="247.0" font-size="14" fill="#4a5a68">BI and dashboards</text>
 <rect x="220" y="236.0" width="290" height="14" rx="4" fill="#e6ecf1"/>
-<rect x="220" y="236.0" width="84.6" height="14" rx="4" fill="#1f5fa8"/>
+<rect x="220" y="236.0" width="81.2" height="14" rx="4" fill="#1f5fa8"/>
 <text x="560" y="247.0" font-size="14" font-weight="600" fill="#14202b" text-anchor="end">7</text>
 <text x="640" y="44" font-size="17" font-weight="650" fill="#14202b">Projects by language</text>
 <text x="640" y="79.0" font-size="14" fill="#4a5a68">Python</text>
 <rect x="820" y="68.0" width="290" height="14" rx="4" fill="#e6ecf1"/>
 <rect x="820" y="68.0" width="290.0" height="14" rx="4" fill="#1f5fa8"/>
-<text x="1160" y="79.0" font-size="14" font-weight="600" fill="#14202b" text-anchor="end">42</text>
+<text x="1160" y="79.0" font-size="14" font-weight="600" fill="#14202b" text-anchor="end">43</text>
 <text x="640" y="107.0" font-size="14" fill="#4a5a68">SQL</text>
 <rect x="820" y="96.0" width="290" height="14" rx="4" fill="#e6ecf1"/>
-<rect x="820" y="96.0" width="241.7" height="14" rx="4" fill="#1f5fa8"/>
-<text x="1160" y="107.0" font-size="14" font-weight="600" fill="#14202b" text-anchor="end">35</text>
+<rect x="820" y="96.0" width="242.8" height="14" rx="4" fill="#1f5fa8"/>
+<text x="1160" y="107.0" font-size="14" font-weight="600" fill="#14202b" text-anchor="end">36</text>
 <text x="640" y="135.0" font-size="14" fill="#4a5a68">JavaScript / React</text>
 <rect x="820" y="124.0" width="290" height="14" rx="4" fill="#e6ecf1"/>
-<rect x="820" y="124.0" width="82.9" height="14" rx="4" fill="#1f5fa8"/>
-<text x="1160" y="135.0" font-size="14" font-weight="600" fill="#14202b" text-anchor="end">12</text>
+<rect x="820" y="124.0" width="87.7" height="14" rx="4" fill="#1f5fa8"/>
+<text x="1160" y="135.0" font-size="14" font-weight="600" fill="#14202b" text-anchor="end">13</text>
 <text x="640" y="163.0" font-size="14" fill="#4a5a68">C#</text>
 <rect x="820" y="152.0" width="290" height="14" rx="4" fill="#e6ecf1"/>
-<rect x="820" y="152.0" width="76.0" height="14" rx="4" fill="#1f5fa8"/>
-<text x="1160" y="163.0" font-size="14" font-weight="600" fill="#14202b" text-anchor="end">11</text>
+<rect x="820" y="152.0" width="80.9" height="14" rx="4" fill="#1f5fa8"/>
+<text x="1160" y="163.0" font-size="14" font-weight="600" fill="#14202b" text-anchor="end">12</text>
 <text x="640" y="191.0" font-size="14" fill="#4a5a68">C++</text>
 <rect x="820" y="180.0" width="290" height="14" rx="4" fill="#e6ecf1"/>
-<rect x="820" y="180.0" width="62.1" height="14" rx="4" fill="#1f5fa8"/>
+<rect x="820" y="180.0" width="60.7" height="14" rx="4" fill="#1f5fa8"/>
 <text x="1160" y="191.0" font-size="14" font-weight="600" fill="#14202b" text-anchor="end">9</text>
 </g>
 </svg>

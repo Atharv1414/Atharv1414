@@ -115,14 +115,14 @@ Every project has tests that run on every push. The charts below update themselv
 <!-- latest:start -->
 | Added | Project | Role | Built with |
 |---|---|---|---|
+| 14 Dec 2026 | [Service-Charge Patch Agent](https://github.com/Atharv1414/daily-projects/tree/main/service-charge-patch-agent) | Agentic AI Engineer | Python, Claude tool use |
+| 14 Dec 2026 | [Ferncliffe Moor Observatory](https://github.com/Atharv1414/daily-projects/tree/main/ferncliffe-observatory) | Front-End Engineer | React 19, JavaScript, SCSS |
+| 14 Dec 2026 | [WardWatch: NEWS2 Deterioration Alerting Service](https://github.com/Atharv1414/daily-projects/tree/main/news2-deterioration-alerts) | Software Engineer | C# / .NET 10, ASP.NET Core minimal APIs, Server-Sent Events |
 | 13 Dec 2026 | [Tidemark Market: Partition-Aware Asset Orchestrator](https://github.com/Atharv1414/daily-projects/tree/main/marketplace-asset-orchestrator) | Data Engineer | Python, DuckDB, SQLite |
 | 13 Dec 2026 | [Fellmoor Mutual: Claims Reserving Triangles](https://github.com/Atharv1414/daily-projects/tree/main/claims-reserving-triangles) | Data Analyst | SQL, dbt, DuckDB |
 | 13 Dec 2026 | [Kestrelview+ Ad Decision Server](https://github.com/Atharv1414/daily-projects/tree/main/ad-decision-server) | Software Engineer | C# / .NET 10, ASP.NET Core minimal APIs |
-| 12 Dec 2026 | [Steepside Cargo Co-op: Hill-Aware Courier Booking](https://github.com/Atharv1414/daily-projects/tree/main/cargo-bike-courier) | Front-End Engineer | React 19, JavaScript, SCSS |
-| 12 Dec 2026 | [ISP Routing Table and Forwarding Engine](https://github.com/Atharv1414/daily-projects/tree/main/isp-route-table) | Software Engineer | C++20, CMake, GoogleTest |
-| 12 Dec 2026 | [Helpdesk Ticketing API](https://github.com/Atharv1414/daily-projects/tree/main/helpdesk-ticketing-api) | Software Engineer | Python, FastAPI, SQLAlchemy 2.0 |
 
-80 projects so far, covering 7 areas.
+83 projects so far, covering 7 areas.
 <!-- latest:end -->
 
 ### Browse every project by area
@@ -145,10 +145,11 @@ Click an area to open its list.
 
 </details>
 <details>
-<summary><b>AI and machine learning</b> · 14 projects</summary>
+<summary><b>AI and machine learning</b> · 15 projects</summary>
 
 | # | Project | Built with |
 |---|---|---|
+| 083 | [Service-Charge Patch Agent](https://github.com/Atharv1414/daily-projects/tree/main/service-charge-patch-agent) | Python, Claude tool use |
 | 074 | [Lettings Repair Replies: DPO on a Tiny Transformer](https://github.com/Atharv1414/daily-projects/tree/main/lettings-repair-dpo) | Python, PyTorch, NumPy |
 | 067 | [Prompt Regression Gate: LLM Evals](https://github.com/Atharv1414/daily-projects/tree/main/prompt-regression-gate) | Python, Anthropic SDK, Pydantic |
 | 066 | [Council Reply Autocomplete: Speculative Decoding](https://github.com/Atharv1414/daily-projects/tree/main/council-reply-autocomplete) | Python, PyTorch |
@@ -210,10 +211,11 @@ Click an area to open its list.
 
 </details>
 <details>
-<summary><b>Front-end</b> · 12 projects</summary>
+<summary><b>Front-end</b> · 13 projects</summary>
 
 | # | Project | Built with |
 |---|---|---|
+| 082 | [Ferncliffe Moor Observatory](https://github.com/Atharv1414/daily-projects/tree/main/ferncliffe-observatory) | React 19, JavaScript, SCSS |
 | 077 | [Steepside Cargo Co-op: Hill-Aware Courier Booking](https://github.com/Atharv1414/daily-projects/tree/main/cargo-bike-courier) | React 19, JavaScript, SCSS |
 | 073 | [Fennick Paint Works: Colour Shop and Light Check](https://github.com/Atharv1414/daily-projects/tree/main/fennick-paint-shop) | React 19, JavaScript, SCSS |
 | 069 | [Haverseed: a Seed Lending Library](https://github.com/Atharv1414/daily-projects/tree/main/haverseed-library) | React 19, JavaScript, SCSS |
@@ -229,10 +231,11 @@ Click an area to open its list.
 
 </details>
 <details>
-<summary><b>Software engineering</b> · 24 projects</summary>
+<summary><b>Software engineering</b> · 25 projects</summary>
 
 | # | Project | Built with |
 |---|---|---|
+| 081 | [WardWatch: NEWS2 Deterioration Alerting Service](https://github.com/Atharv1414/daily-projects/tree/main/news2-deterioration-alerts) | C# / .NET 10, ASP.NET Core minimal APIs, Server-Sent Events |
 | 078 | [Kestrelview+ Ad Decision Server](https://github.com/Atharv1414/daily-projects/tree/main/ad-decision-server) | C# / .NET 10, ASP.NET Core minimal APIs |
 | 076 | [ISP Routing Table and Forwarding Engine](https://github.com/Atharv1414/daily-projects/tree/main/isp-route-table) | C++20, CMake, GoogleTest |
 | 075 | [Helpdesk Ticketing API](https://github.com/Atharv1414/daily-projects/tree/main/helpdesk-ticketing-api) | Python, FastAPI, SQLAlchemy 2.0 |
