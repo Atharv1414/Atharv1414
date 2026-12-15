@@ -115,14 +115,14 @@ Every project has tests that run on every push. The charts below update themselv
 <!-- latest:start -->
 | Added | Project | Role | Built with |
 |---|---|---|---|
+| 15 Dec 2026 | [Broadband Retention Offers: Uplift Modelling](https://github.com/Atharv1414/daily-projects/tree/main/retention-offer-uplift) | Machine Learning Engineer | Python, scikit-learn, pandas |
+| 15 Dec 2026 | [Food Batch Traceability and Recall Database](https://github.com/Atharv1414/daily-projects/tree/main/food-recall-traceability) | Data Engineer | SQL / PostgreSQL 17 |
+| 15 Dec 2026 | [Water Network Burst and Outage Simulator](https://github.com/Atharv1414/daily-projects/tree/main/water-network-simulator) | Software Engineer | C++20, CMake, GoogleTest |
 | 14 Dec 2026 | [Service-Charge Patch Agent](https://github.com/Atharv1414/daily-projects/tree/main/service-charge-patch-agent) | Agentic AI Engineer | Python, Claude tool use |
 | 14 Dec 2026 | [Ferncliffe Moor Observatory](https://github.com/Atharv1414/daily-projects/tree/main/ferncliffe-observatory) | Front-End Engineer | React 19, JavaScript, SCSS |
 | 14 Dec 2026 | [WardWatch: NEWS2 Deterioration Alerting Service](https://github.com/Atharv1414/daily-projects/tree/main/news2-deterioration-alerts) | Software Engineer | C# / .NET 10, ASP.NET Core minimal APIs, Server-Sent Events |
-| 13 Dec 2026 | [Tidemark Market: Partition-Aware Asset Orchestrator](https://github.com/Atharv1414/daily-projects/tree/main/marketplace-asset-orchestrator) | Data Engineer | Python, DuckDB, SQLite |
-| 13 Dec 2026 | [Fellmoor Mutual: Claims Reserving Triangles](https://github.com/Atharv1414/daily-projects/tree/main/claims-reserving-triangles) | Data Analyst | SQL, dbt, DuckDB |
-| 13 Dec 2026 | [Kestrelview+ Ad Decision Server](https://github.com/Atharv1414/daily-projects/tree/main/ad-decision-server) | Software Engineer | C# / .NET 10, ASP.NET Core minimal APIs |
 
-83 projects so far, covering 7 areas.
+86 projects so far, covering 7 areas.
 <!-- latest:end -->
 
 ### Browse every project by area
@@ -145,10 +145,11 @@ Click an area to open its list.
 
 </details>
 <details>
-<summary><b>AI and machine learning</b> · 15 projects</summary>
+<summary><b>AI and machine learning</b> · 16 projects</summary>
 
 | # | Project | Built with |
 |---|---|---|
+| 086 | [Broadband Retention Offers: Uplift Modelling](https://github.com/Atharv1414/daily-projects/tree/main/retention-offer-uplift) | Python, scikit-learn, pandas |
 | 083 | [Service-Charge Patch Agent](https://github.com/Atharv1414/daily-projects/tree/main/service-charge-patch-agent) | Python, Claude tool use |
 | 074 | [Lettings Repair Replies: DPO on a Tiny Transformer](https://github.com/Atharv1414/daily-projects/tree/main/lettings-repair-dpo) | Python, PyTorch, NumPy |
 | 067 | [Prompt Regression Gate: LLM Evals](https://github.com/Atharv1414/daily-projects/tree/main/prompt-regression-gate) | Python, Anthropic SDK, Pydantic |
@@ -182,10 +183,11 @@ Click an area to open its list.
 
 </details>
 <details>
-<summary><b>Data engineering</b> · 8 projects</summary>
+<summary><b>Data engineering</b> · 9 projects</summary>
 
 | # | Project | Built with |
 |---|---|---|
+| 085 | [Food Batch Traceability and Recall Database](https://github.com/Atharv1414/daily-projects/tree/main/food-recall-traceability) | SQL / PostgreSQL 17 |
 | 080 | [Tidemark Market: Partition-Aware Asset Orchestrator](https://github.com/Atharv1414/daily-projects/tree/main/marketplace-asset-orchestrator) | Python, DuckDB, SQLite |
 | 057 | [Pharmacy CDC Replication Pipeline](https://github.com/Atharv1414/daily-projects/tree/main/pharmacy-cdc-pipeline) | Python, DuckDB, SQLite trigger-based change log |
 | 045 | [CDR Columnar Query Engine](https://github.com/Atharv1414/daily-projects/tree/main/cdr-columnar-engine) | C++20, CMake, GoogleTest |
@@ -231,10 +233,11 @@ Click an area to open its list.
 
 </details>
 <details>
-<summary><b>Software engineering</b> · 25 projects</summary>
+<summary><b>Software engineering</b> · 26 projects</summary>
 
 | # | Project | Built with |
 |---|---|---|
+| 084 | [Water Network Burst and Outage Simulator](https://github.com/Atharv1414/daily-projects/tree/main/water-network-simulator) | C++20, CMake, GoogleTest |
 | 081 | [WardWatch: NEWS2 Deterioration Alerting Service](https://github.com/Atharv1414/daily-projects/tree/main/news2-deterioration-alerts) | C# / .NET 10, ASP.NET Core minimal APIs, Server-Sent Events |
 | 078 | [Kestrelview+ Ad Decision Server](https://github.com/Atharv1414/daily-projects/tree/main/ad-decision-server) | C# / .NET 10, ASP.NET Core minimal APIs |
 | 076 | [ISP Routing Table and Forwarding Engine](https://github.com/Atharv1414/daily-projects/tree/main/isp-route-table) | C++20, CMake, GoogleTest |
