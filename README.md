@@ -115,14 +115,14 @@ Every project has tests that run on every push. The charts below update themselv
 <!-- latest:start -->
 | Added | Project | Role | Built with |
 |---|---|---|---|
+| 16 Dec 2026 | [Did the Road Safety Schemes Work?](https://github.com/Atharv1414/daily-projects/tree/main/road-safety-scheme-evaluation) | Data Analyst | Python, pandas, NumPy |
+| 16 Dec 2026 | [Skerravoe Wool Shed: Fair Isle Yoke Designer](https://github.com/Atharv1414/daily-projects/tree/main/fair-isle-yoke-designer) | Front-End Engineer | React 19, JavaScript, SCSS |
+| 16 Dec 2026 | [Contract Redline Server: Live Co-Drafting](https://github.com/Atharv1414/daily-projects/tree/main/contract-redline-server) | Software Engineer | C# / .NET 10, ASP.NET Core minimal APIs, SignalR |
 | 15 Dec 2026 | [Broadband Retention Offers: Uplift Modelling](https://github.com/Atharv1414/daily-projects/tree/main/retention-offer-uplift) | Machine Learning Engineer | Python, scikit-learn, pandas |
 | 15 Dec 2026 | [Food Batch Traceability and Recall Database](https://github.com/Atharv1414/daily-projects/tree/main/food-recall-traceability) | Data Engineer | SQL / PostgreSQL 17 |
 | 15 Dec 2026 | [Water Network Burst and Outage Simulator](https://github.com/Atharv1414/daily-projects/tree/main/water-network-simulator) | Software Engineer | C++20, CMake, GoogleTest |
-| 14 Dec 2026 | [Service-Charge Patch Agent](https://github.com/Atharv1414/daily-projects/tree/main/service-charge-patch-agent) | Agentic AI Engineer | Python, Claude tool use |
-| 14 Dec 2026 | [Ferncliffe Moor Observatory](https://github.com/Atharv1414/daily-projects/tree/main/ferncliffe-observatory) | Front-End Engineer | React 19, JavaScript, SCSS |
-| 14 Dec 2026 | [WardWatch: NEWS2 Deterioration Alerting Service](https://github.com/Atharv1414/daily-projects/tree/main/news2-deterioration-alerts) | Software Engineer | C# / .NET 10, ASP.NET Core minimal APIs, Server-Sent Events |
 
-86 projects so far, covering 7 areas.
+89 projects so far, covering 7 areas.
 <!-- latest:end -->
 
 ### Browse every project by area
@@ -168,10 +168,11 @@ Click an area to open its list.
 
 </details>
 <details>
-<summary><b>Data analysis</b> · 8 projects</summary>
+<summary><b>Data analysis</b> · 9 projects</summary>
 
 | # | Project | Built with |
 |---|---|---|
+| 089 | [Did the Road Safety Schemes Work?](https://github.com/Atharv1414/daily-projects/tree/main/road-safety-scheme-evaluation) | Python, pandas, NumPy |
 | 079 | [Fellmoor Mutual: Claims Reserving Triangles](https://github.com/Atharv1414/daily-projects/tree/main/claims-reserving-triangles) | SQL, dbt, DuckDB |
 | 062 | [Airline Delay Propagation Analysis](https://github.com/Atharv1414/daily-projects/tree/main/airline-delay-propagation) | SQL, recursive delay tree and turnaround what-if replay |
 | 044 | [Homeware Customer Segmentation & Basket Analysis](https://github.com/Atharv1414/daily-projects/tree/main/homeware-customer-segmentation) | Python, pandas, scikit-learn |
@@ -213,10 +214,11 @@ Click an area to open its list.
 
 </details>
 <details>
-<summary><b>Front-end</b> · 13 projects</summary>
+<summary><b>Front-end</b> · 14 projects</summary>
 
 | # | Project | Built with |
 |---|---|---|
+| 088 | [Skerravoe Wool Shed: Fair Isle Yoke Designer](https://github.com/Atharv1414/daily-projects/tree/main/fair-isle-yoke-designer) | React 19, JavaScript, SCSS |
 | 082 | [Ferncliffe Moor Observatory](https://github.com/Atharv1414/daily-projects/tree/main/ferncliffe-observatory) | React 19, JavaScript, SCSS |
 | 077 | [Steepside Cargo Co-op: Hill-Aware Courier Booking](https://github.com/Atharv1414/daily-projects/tree/main/cargo-bike-courier) | React 19, JavaScript, SCSS |
 | 073 | [Fennick Paint Works: Colour Shop and Light Check](https://github.com/Atharv1414/daily-projects/tree/main/fennick-paint-shop) | React 19, JavaScript, SCSS |
@@ -233,10 +235,11 @@ Click an area to open its list.
 
 </details>
 <details>
-<summary><b>Software engineering</b> · 26 projects</summary>
+<summary><b>Software engineering</b> · 27 projects</summary>
 
 | # | Project | Built with |
 |---|---|---|
+| 087 | [Contract Redline Server: Live Co-Drafting](https://github.com/Atharv1414/daily-projects/tree/main/contract-redline-server) | C# / .NET 10, ASP.NET Core minimal APIs, SignalR |
 | 084 | [Water Network Burst and Outage Simulator](https://github.com/Atharv1414/daily-projects/tree/main/water-network-simulator) | C++20, CMake, GoogleTest |
 | 081 | [WardWatch: NEWS2 Deterioration Alerting Service](https://github.com/Atharv1414/daily-projects/tree/main/news2-deterioration-alerts) | C# / .NET 10, ASP.NET Core minimal APIs, Server-Sent Events |
 | 078 | [Kestrelview+ Ad Decision Server](https://github.com/Atharv1414/daily-projects/tree/main/ad-decision-server) | C# / .NET 10, ASP.NET Core minimal APIs |
