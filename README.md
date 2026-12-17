@@ -115,14 +115,14 @@ Every project has tests that run on every push. The charts below update themselv
 <!-- latest:start -->
 | Added | Project | Role | Built with |
 |---|---|---|---|
+| 17 Dec 2026 | [New Starter Onboarding: Process Mining and Business Case](https://github.com/Atharv1414/daily-projects/tree/main/new-starter-onboarding-case) | Business Analyst | Python, pandas, statsmodels |
+| 17 Dec 2026 | [Saltmarsh Press: Open Submissions and Blind Reading](https://github.com/Atharv1414/daily-projects/tree/main/saltmarsh-press-submissions) | Front-End Engineer | React 19, JavaScript, SCSS |
 | 17 Dec 2026 | [Flood Catastrophe Loss Engine](https://github.com/Atharv1414/daily-projects/tree/main/flood-cat-loss-engine) | Software Engineer | C++20, CMake, GoogleTest |
 | 16 Dec 2026 | [Did the Road Safety Schemes Work?](https://github.com/Atharv1414/daily-projects/tree/main/road-safety-scheme-evaluation) | Data Analyst | Python, pandas, NumPy |
 | 16 Dec 2026 | [Skerravoe Wool Shed: Fair Isle Yoke Designer](https://github.com/Atharv1414/daily-projects/tree/main/fair-isle-yoke-designer) | Front-End Engineer | React 19, JavaScript, SCSS |
 | 16 Dec 2026 | [Contract Redline Server: Live Co-Drafting](https://github.com/Atharv1414/daily-projects/tree/main/contract-redline-server) | Software Engineer | C# / .NET 10, ASP.NET Core minimal APIs, SignalR |
-| 15 Dec 2026 | [Broadband Retention Offers: Uplift Modelling](https://github.com/Atharv1414/daily-projects/tree/main/retention-offer-uplift) | Machine Learning Engineer | Python, scikit-learn, pandas |
-| 15 Dec 2026 | [Food Batch Traceability and Recall Database](https://github.com/Atharv1414/daily-projects/tree/main/food-recall-traceability) | Data Engineer | SQL / PostgreSQL 17 |
 
-90 projects so far, covering 7 areas.
+92 projects so far, covering 7 areas.
 <!-- latest:end -->
 
 ### Browse every project by area
@@ -131,10 +131,11 @@ Click an area to open its list.
 
 <!-- areas:start -->
 <details>
-<summary><b>Business analysis</b> · 7 projects</summary>
+<summary><b>Business analysis</b> · 8 projects</summary>
 
 | # | Project | Built with |
 |---|---|---|
+| 092 | [New Starter Onboarding: Process Mining and Business Case](https://github.com/Atharv1414/daily-projects/tree/main/new-starter-onboarding-case) | Python, pandas, statsmodels |
 | 048 | [NHS Waiting List Recovery](https://github.com/Atharv1414/daily-projects/tree/main/nhs-waiting-list-recovery) | Python, DuckDB SQL, real NHS England RTT data |
 | 043 | [GTA VI Launch Economics](https://github.com/Atharv1414/daily-projects/tree/main/gta6-launch-economics) | Python, SQL, Excel model with live formulas |
 | 030 | [Launch Forecast & Business Case](https://github.com/Atharv1414/daily-projects/tree/main/launch-forecast-business-case) | Python, NumPy, Excel model with live formulas |
@@ -214,10 +215,11 @@ Click an area to open its list.
 
 </details>
 <details>
-<summary><b>Front-end</b> · 14 projects</summary>
+<summary><b>Front-end</b> · 15 projects</summary>
 
 | # | Project | Built with |
 |---|---|---|
+| 091 | [Saltmarsh Press: Open Submissions and Blind Reading](https://github.com/Atharv1414/daily-projects/tree/main/saltmarsh-press-submissions) | React 19, JavaScript, SCSS |
 | 088 | [Skerravoe Wool Shed: Fair Isle Yoke Designer](https://github.com/Atharv1414/daily-projects/tree/main/fair-isle-yoke-designer) | React 19, JavaScript, SCSS |
 | 082 | [Ferncliffe Moor Observatory](https://github.com/Atharv1414/daily-projects/tree/main/ferncliffe-observatory) | React 19, JavaScript, SCSS |
 | 077 | [Steepside Cargo Co-op: Hill-Aware Courier Booking](https://github.com/Atharv1414/daily-projects/tree/main/cargo-bike-courier) | React 19, JavaScript, SCSS |
