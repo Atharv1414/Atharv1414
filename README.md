@@ -115,14 +115,14 @@ Every project has tests that run on every push. The charts below update themselv
 <!-- latest:start -->
 | Added | Project | Role | Built with |
 |---|---|---|---|
+| 17 Dec 2026 | [Flood Catastrophe Loss Engine](https://github.com/Atharv1414/daily-projects/tree/main/flood-cat-loss-engine) | Software Engineer | C++20, CMake, GoogleTest |
 | 16 Dec 2026 | [Did the Road Safety Schemes Work?](https://github.com/Atharv1414/daily-projects/tree/main/road-safety-scheme-evaluation) | Data Analyst | Python, pandas, NumPy |
 | 16 Dec 2026 | [Skerravoe Wool Shed: Fair Isle Yoke Designer](https://github.com/Atharv1414/daily-projects/tree/main/fair-isle-yoke-designer) | Front-End Engineer | React 19, JavaScript, SCSS |
 | 16 Dec 2026 | [Contract Redline Server: Live Co-Drafting](https://github.com/Atharv1414/daily-projects/tree/main/contract-redline-server) | Software Engineer | C# / .NET 10, ASP.NET Core minimal APIs, SignalR |
 | 15 Dec 2026 | [Broadband Retention Offers: Uplift Modelling](https://github.com/Atharv1414/daily-projects/tree/main/retention-offer-uplift) | Machine Learning Engineer | Python, scikit-learn, pandas |
 | 15 Dec 2026 | [Food Batch Traceability and Recall Database](https://github.com/Atharv1414/daily-projects/tree/main/food-recall-traceability) | Data Engineer | SQL / PostgreSQL 17 |
-| 15 Dec 2026 | [Water Network Burst and Outage Simulator](https://github.com/Atharv1414/daily-projects/tree/main/water-network-simulator) | Software Engineer | C++20, CMake, GoogleTest |
 
-89 projects so far, covering 7 areas.
+90 projects so far, covering 7 areas.
 <!-- latest:end -->
 
 ### Browse every project by area
@@ -235,10 +235,11 @@ Click an area to open its list.
 
 </details>
 <details>
-<summary><b>Software engineering</b> · 27 projects</summary>
+<summary><b>Software engineering</b> · 28 projects</summary>
 
 | # | Project | Built with |
 |---|---|---|
+| 090 | [Flood Catastrophe Loss Engine](https://github.com/Atharv1414/daily-projects/tree/main/flood-cat-loss-engine) | C++20, CMake, GoogleTest |
 | 087 | [Contract Redline Server: Live Co-Drafting](https://github.com/Atharv1414/daily-projects/tree/main/contract-redline-server) | C# / .NET 10, ASP.NET Core minimal APIs, SignalR |
 | 084 | [Water Network Burst and Outage Simulator](https://github.com/Atharv1414/daily-projects/tree/main/water-network-simulator) | C++20, CMake, GoogleTest |
 | 081 | [WardWatch: NEWS2 Deterioration Alerting Service](https://github.com/Atharv1414/daily-projects/tree/main/news2-deterioration-alerts) | C# / .NET 10, ASP.NET Core minimal APIs, Server-Sent Events |
