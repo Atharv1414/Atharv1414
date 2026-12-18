@@ -115,14 +115,14 @@ Every project has tests that run on every push. The charts below update themselv
 <!-- latest:start -->
 | Added | Project | Role | Built with |
 |---|---|---|---|
+| 18 Dec 2026 | [Course Handbook GraphRAG](https://github.com/Atharv1414/daily-projects/tree/main/course-handbook-graphrag) | Machine Learning Engineer | Python, NumPy, knowledge graph extracted from handbook prose |
+| 18 Dec 2026 | [Calderbrook Community Hydro](https://github.com/Atharv1414/daily-projects/tree/main/calderbrook-hydro) | Front-End Engineer | React 19, JavaScript, SCSS |
+| 18 Dec 2026 | [Order Fulfilment Saga Orchestrator](https://github.com/Atharv1414/daily-projects/tree/main/order-saga-orchestrator) | Software Engineer | C# / .NET 10, ASP.NET Core minimal APIs, SQLite |
 | 17 Dec 2026 | [New Starter Onboarding: Process Mining and Business Case](https://github.com/Atharv1414/daily-projects/tree/main/new-starter-onboarding-case) | Business Analyst | Python, pandas, statsmodels |
 | 17 Dec 2026 | [Saltmarsh Press: Open Submissions and Blind Reading](https://github.com/Atharv1414/daily-projects/tree/main/saltmarsh-press-submissions) | Front-End Engineer | React 19, JavaScript, SCSS |
 | 17 Dec 2026 | [Flood Catastrophe Loss Engine](https://github.com/Atharv1414/daily-projects/tree/main/flood-cat-loss-engine) | Software Engineer | C++20, CMake, GoogleTest |
-| 16 Dec 2026 | [Did the Road Safety Schemes Work?](https://github.com/Atharv1414/daily-projects/tree/main/road-safety-scheme-evaluation) | Data Analyst | Python, pandas, NumPy |
-| 16 Dec 2026 | [Skerravoe Wool Shed: Fair Isle Yoke Designer](https://github.com/Atharv1414/daily-projects/tree/main/fair-isle-yoke-designer) | Front-End Engineer | React 19, JavaScript, SCSS |
-| 16 Dec 2026 | [Contract Redline Server: Live Co-Drafting](https://github.com/Atharv1414/daily-projects/tree/main/contract-redline-server) | Software Engineer | C# / .NET 10, ASP.NET Core minimal APIs, SignalR |
 
-92 projects so far, covering 7 areas.
+95 projects so far, covering 7 areas.
 <!-- latest:end -->
 
 ### Browse every project by area
@@ -146,10 +146,11 @@ Click an area to open its list.
 
 </details>
 <details>
-<summary><b>AI and machine learning</b> · 16 projects</summary>
+<summary><b>AI and machine learning</b> · 17 projects</summary>
 
 | # | Project | Built with |
 |---|---|---|
+| 095 | [Course Handbook GraphRAG](https://github.com/Atharv1414/daily-projects/tree/main/course-handbook-graphrag) | Python, NumPy, knowledge graph extracted from handbook prose |
 | 086 | [Broadband Retention Offers: Uplift Modelling](https://github.com/Atharv1414/daily-projects/tree/main/retention-offer-uplift) | Python, scikit-learn, pandas |
 | 083 | [Service-Charge Patch Agent](https://github.com/Atharv1414/daily-projects/tree/main/service-charge-patch-agent) | Python, Claude tool use |
 | 074 | [Lettings Repair Replies: DPO on a Tiny Transformer](https://github.com/Atharv1414/daily-projects/tree/main/lettings-repair-dpo) | Python, PyTorch, NumPy |
@@ -215,10 +216,11 @@ Click an area to open its list.
 
 </details>
 <details>
-<summary><b>Front-end</b> · 15 projects</summary>
+<summary><b>Front-end</b> · 16 projects</summary>
 
 | # | Project | Built with |
 |---|---|---|
+| 094 | [Calderbrook Community Hydro](https://github.com/Atharv1414/daily-projects/tree/main/calderbrook-hydro) | React 19, JavaScript, SCSS |
 | 091 | [Saltmarsh Press: Open Submissions and Blind Reading](https://github.com/Atharv1414/daily-projects/tree/main/saltmarsh-press-submissions) | React 19, JavaScript, SCSS |
 | 088 | [Skerravoe Wool Shed: Fair Isle Yoke Designer](https://github.com/Atharv1414/daily-projects/tree/main/fair-isle-yoke-designer) | React 19, JavaScript, SCSS |
 | 082 | [Ferncliffe Moor Observatory](https://github.com/Atharv1414/daily-projects/tree/main/ferncliffe-observatory) | React 19, JavaScript, SCSS |
@@ -237,10 +239,11 @@ Click an area to open its list.
 
 </details>
 <details>
-<summary><b>Software engineering</b> · 28 projects</summary>
+<summary><b>Software engineering</b> · 29 projects</summary>
 
 | # | Project | Built with |
 |---|---|---|
+| 093 | [Order Fulfilment Saga Orchestrator](https://github.com/Atharv1414/daily-projects/tree/main/order-saga-orchestrator) | C# / .NET 10, ASP.NET Core minimal APIs, SQLite |
 | 090 | [Flood Catastrophe Loss Engine](https://github.com/Atharv1414/daily-projects/tree/main/flood-cat-loss-engine) | C++20, CMake, GoogleTest |
 | 087 | [Contract Redline Server: Live Co-Drafting](https://github.com/Atharv1414/daily-projects/tree/main/contract-redline-server) | C# / .NET 10, ASP.NET Core minimal APIs, SignalR |
 | 084 | [Water Network Burst and Outage Simulator](https://github.com/Atharv1414/daily-projects/tree/main/water-network-simulator) | C++20, CMake, GoogleTest |
