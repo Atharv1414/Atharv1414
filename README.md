@@ -115,14 +115,14 @@ Every project has tests that run on every push. The charts below update themselv
 <!-- latest:start -->
 | Added | Project | Role | Built with |
 |---|---|---|---|
+| 20 Dec 2026 | [Loyalty Data Erasure](https://github.com/Atharv1414/daily-projects/tree/main/loyalty-data-erasure) | Data Engineer | Python, PyArrow/Parquet, DuckDB |
+| 20 Dec 2026 | [Bottling Line OEE](https://github.com/Atharv1414/daily-projects/tree/main/bottling-line-oee) | BI Developer | SQL, dbt, DuckDB |
+| 20 Dec 2026 | [Council Election STV Count](https://github.com/Atharv1414/daily-projects/tree/main/council-stv-count) | Software Engineer | C# / .NET 10, ASP.NET Core minimal APIs, SQLite |
 | 19 Dec 2026 | [SaaS Subscription Billing API](https://github.com/Atharv1414/daily-projects/tree/main/subscription-billing-api) | Software Engineer | Python, FastAPI, SQLAlchemy 2.0 + SQLite |
 | 19 Dec 2026 | [Brindlecombe Fibre: Street-by-Street Pledge Register](https://github.com/Atharv1414/daily-projects/tree/main/brindlecombe-fibre) | Front-End Engineer | React 19, JavaScript, Vite |
 | 19 Dec 2026 | [Trailer Load Planner](https://github.com/Atharv1414/daily-projects/tree/main/trailer-load-planner) | Software Engineer | C++20, CMake, GoogleTest |
-| 18 Dec 2026 | [Saladoux: Salad Bar Website for Paris Street, Exeter](https://github.com/Atharv1414/daily-projects/tree/main/saladoux-website) | Front-End Engineer | React 19, JavaScript, Vite |
-| 17 Dec 2026 | [Restaurant Group Menu Engineering BI](https://github.com/Atharv1414/daily-projects/tree/main/restaurant-menu-engineering-bi) | BI Developer | Python, DuckDB SQL, governed metrics layer |
-| 18 Dec 2026 | [Course Handbook GraphRAG](https://github.com/Atharv1414/daily-projects/tree/main/course-handbook-graphrag) | Machine Learning Engineer | Python, NumPy, knowledge graph extracted from handbook prose |
 
-100 projects so far, covering 7 areas.
+103 projects so far, covering 7 areas.
 <!-- latest:end -->
 
 ### Browse every project by area
@@ -186,10 +186,11 @@ Click an area to open its list.
 
 </details>
 <details>
-<summary><b>Data engineering</b> · 9 projects</summary>
+<summary><b>Data engineering</b> · 10 projects</summary>
 
 | # | Project | Built with |
 |---|---|---|
+| 103 | [Loyalty Data Erasure](https://github.com/Atharv1414/daily-projects/tree/main/loyalty-data-erasure) | Python, PyArrow/Parquet, DuckDB |
 | 085 | [Food Batch Traceability and Recall Database](https://github.com/Atharv1414/daily-projects/tree/main/food-recall-traceability) | SQL / PostgreSQL 17 |
 | 080 | [Tidemark Market: Partition-Aware Asset Orchestrator](https://github.com/Atharv1414/daily-projects/tree/main/marketplace-asset-orchestrator) | Python, DuckDB, SQLite |
 | 057 | [Pharmacy CDC Replication Pipeline](https://github.com/Atharv1414/daily-projects/tree/main/pharmacy-cdc-pipeline) | Python, DuckDB, SQLite trigger-based change log |
@@ -202,10 +203,11 @@ Click an area to open its list.
 
 </details>
 <details>
-<summary><b>BI and dashboards</b> · 8 projects</summary>
+<summary><b>BI and dashboards</b> · 9 projects</summary>
 
 | # | Project | Built with |
 |---|---|---|
+| 102 | [Bottling Line OEE](https://github.com/Atharv1414/daily-projects/tree/main/bottling-line-oee) | SQL, dbt, DuckDB |
 | 096 | [Restaurant Group Menu Engineering BI](https://github.com/Atharv1414/daily-projects/tree/main/restaurant-menu-engineering-bi) | Python, DuckDB SQL, governed metrics layer |
 | 071 | [Accounts Receivable Collections BI](https://github.com/Atharv1414/daily-projects/tree/main/ar-collections-bi) | Python, DuckDB SQL, semantic layer with RAG targets |
 | 070 | [IFRS 9 Credit Risk BI](https://github.com/Atharv1414/daily-projects/tree/main/ifrs9-credit-risk-bi) | SQL, Python, NumPy |
@@ -242,10 +244,11 @@ Click an area to open its list.
 
 </details>
 <details>
-<summary><b>Software engineering</b> · 31 projects</summary>
+<summary><b>Software engineering</b> · 32 projects</summary>
 
 | # | Project | Built with |
 |---|---|---|
+| 101 | [Council Election STV Count](https://github.com/Atharv1414/daily-projects/tree/main/council-stv-count) | C# / .NET 10, ASP.NET Core minimal APIs, SQLite |
 | 100 | [SaaS Subscription Billing API](https://github.com/Atharv1414/daily-projects/tree/main/subscription-billing-api) | Python, FastAPI, SQLAlchemy 2.0 + SQLite |
 | 098 | [Trailer Load Planner](https://github.com/Atharv1414/daily-projects/tree/main/trailer-load-planner) | C++20, CMake, GoogleTest |
 | 093 | [Order Fulfilment Saga Orchestrator](https://github.com/Atharv1414/daily-projects/tree/main/order-saga-orchestrator) | C# / .NET 10, ASP.NET Core minimal APIs, SQLite |
