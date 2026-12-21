@@ -115,14 +115,14 @@ Every project has tests that run on every push. The charts below update themselv
 <!-- latest:start -->
 | Added | Project | Role | Built with |
 |---|---|---|---|
+| 21 Dec 2026 | [Completion Desk Agent](https://github.com/Atharv1414/daily-projects/tree/main/completion-desk-agent) | Agentic AI Engineer | Python, Anthropic SDK, Pydantic |
+| 21 Dec 2026 | [Quoin Street Type School](https://github.com/Atharv1414/daily-projects/tree/main/quoin-street-type-school) | Front-End Engineer | React 19, JavaScript, SCSS |
+| 21 Dec 2026 | [Safeguarding Reconciliation](https://github.com/Atharv1414/daily-projects/tree/main/safeguarding-reconciliation) | Software Engineer | C# / .NET 10, ASP.NET Core minimal APIs, SQLite |
 | 20 Dec 2026 | [Loyalty Data Erasure](https://github.com/Atharv1414/daily-projects/tree/main/loyalty-data-erasure) | Data Engineer | Python, PyArrow/Parquet, DuckDB |
 | 20 Dec 2026 | [Bottling Line OEE](https://github.com/Atharv1414/daily-projects/tree/main/bottling-line-oee) | BI Developer | SQL, dbt, DuckDB |
 | 20 Dec 2026 | [Council Election STV Count](https://github.com/Atharv1414/daily-projects/tree/main/council-stv-count) | Software Engineer | C# / .NET 10, ASP.NET Core minimal APIs, SQLite |
-| 19 Dec 2026 | [SaaS Subscription Billing API](https://github.com/Atharv1414/daily-projects/tree/main/subscription-billing-api) | Software Engineer | Python, FastAPI, SQLAlchemy 2.0 + SQLite |
-| 19 Dec 2026 | [Brindlecombe Fibre: Street-by-Street Pledge Register](https://github.com/Atharv1414/daily-projects/tree/main/brindlecombe-fibre) | Front-End Engineer | React 19, JavaScript, Vite |
-| 19 Dec 2026 | [Trailer Load Planner](https://github.com/Atharv1414/daily-projects/tree/main/trailer-load-planner) | Software Engineer | C++20, CMake, GoogleTest |
 
-103 projects so far, covering 7 areas.
+106 projects so far, covering 7 areas.
 <!-- latest:end -->
 
 ### Browse every project by area
@@ -146,10 +146,11 @@ Click an area to open its list.
 
 </details>
 <details>
-<summary><b>AI and machine learning</b> · 17 projects</summary>
+<summary><b>AI and machine learning</b> · 18 projects</summary>
 
 | # | Project | Built with |
 |---|---|---|
+| 106 | [Completion Desk Agent](https://github.com/Atharv1414/daily-projects/tree/main/completion-desk-agent) | Python, Anthropic SDK, Pydantic |
 | 095 | [Course Handbook GraphRAG](https://github.com/Atharv1414/daily-projects/tree/main/course-handbook-graphrag) | Python, NumPy, knowledge graph extracted from handbook prose |
 | 086 | [Broadband Retention Offers: Uplift Modelling](https://github.com/Atharv1414/daily-projects/tree/main/retention-offer-uplift) | Python, scikit-learn, pandas |
 | 083 | [Service-Charge Patch Agent](https://github.com/Atharv1414/daily-projects/tree/main/service-charge-patch-agent) | Python, Claude tool use |
@@ -219,10 +220,11 @@ Click an area to open its list.
 
 </details>
 <details>
-<summary><b>Front-end</b> · 18 projects</summary>
+<summary><b>Front-end</b> · 19 projects</summary>
 
 | # | Project | Built with |
 |---|---|---|
+| 105 | [Quoin Street Type School](https://github.com/Atharv1414/daily-projects/tree/main/quoin-street-type-school) | React 19, JavaScript, SCSS |
 | 099 | [Brindlecombe Fibre: Street-by-Street Pledge Register](https://github.com/Atharv1414/daily-projects/tree/main/brindlecombe-fibre) | React 19, JavaScript, Vite |
 | 097 | [Saladoux: Salad Bar Website for Paris Street, Exeter](https://github.com/Atharv1414/daily-projects/tree/main/saladoux-website) | React 19, JavaScript, Vite |
 | 094 | [Calderbrook Community Hydro](https://github.com/Atharv1414/daily-projects/tree/main/calderbrook-hydro) | React 19, JavaScript, SCSS |
@@ -244,10 +246,11 @@ Click an area to open its list.
 
 </details>
 <details>
-<summary><b>Software engineering</b> · 32 projects</summary>
+<summary><b>Software engineering</b> · 33 projects</summary>
 
 | # | Project | Built with |
 |---|---|---|
+| 104 | [Safeguarding Reconciliation](https://github.com/Atharv1414/daily-projects/tree/main/safeguarding-reconciliation) | C# / .NET 10, ASP.NET Core minimal APIs, SQLite |
 | 101 | [Council Election STV Count](https://github.com/Atharv1414/daily-projects/tree/main/council-stv-count) | C# / .NET 10, ASP.NET Core minimal APIs, SQLite |
 | 100 | [SaaS Subscription Billing API](https://github.com/Atharv1414/daily-projects/tree/main/subscription-billing-api) | Python, FastAPI, SQLAlchemy 2.0 + SQLite |
 | 098 | [Trailer Load Planner](https://github.com/Atharv1414/daily-projects/tree/main/trailer-load-planner) | C++20, CMake, GoogleTest |
