@@ -122,7 +122,7 @@ Every project has tests that run on every push. The charts below update themselv
 | 21 Dec 2026 | [Completion Desk Agent](https://github.com/Atharv1414/daily-projects/tree/main/completion-desk-agent) | Agentic AI Engineer | Python, Anthropic SDK, Pydantic |
 | 21 Dec 2026 | [Quoin Street Type School](https://github.com/Atharv1414/daily-projects/tree/main/quoin-street-type-school) | Front-End Engineer | React 19, JavaScript, SCSS |
 
-110 projects so far, covering 7 areas.
+110 projects so far, covering 8 areas.
 <!-- latest:end -->
 
 ### Browse every project by area
@@ -223,13 +223,12 @@ Click an area to open its list.
 
 </details>
 <details>
-<summary><b>Front-end</b> · 19 projects</summary>
+<summary><b>Front-end</b> · 18 projects</summary>
 
 | # | Project | Built with |
 |---|---|---|
 | 105 | [Quoin Street Type School](https://github.com/Atharv1414/daily-projects/tree/main/quoin-street-type-school) | React 19, JavaScript, SCSS |
 | 099 | [Brindlecombe Fibre: Street-by-Street Pledge Register](https://github.com/Atharv1414/daily-projects/tree/main/brindlecombe-fibre) | React 19, JavaScript, Vite |
-| 097 | [Saladoux: Salad Bar Website for Paris Street, Exeter](https://github.com/Atharv1414/daily-projects/tree/main/saladoux-website) | React 19, JavaScript, Vite |
 | 094 | [Calderbrook Community Hydro](https://github.com/Atharv1414/daily-projects/tree/main/calderbrook-hydro) | React 19, JavaScript, SCSS |
 | 091 | [Saltmarsh Press: Open Submissions and Blind Reading](https://github.com/Atharv1414/daily-projects/tree/main/saltmarsh-press-submissions) | React 19, JavaScript, SCSS |
 | 088 | [Skerravoe Wool Shed: Fair Isle Yoke Designer](https://github.com/Atharv1414/daily-projects/tree/main/fair-isle-yoke-designer) | React 19, JavaScript, SCSS |
@@ -287,6 +286,14 @@ Click an area to open its list.
 | 015 | [Contactless Fare Engine](https://github.com/Atharv1414/daily-projects/tree/main/contactless-fare-engine) | C# / .NET 10, ASP.NET Core minimal APIs, EF Core + SQLite |
 | 008 | [Warehouse Stock Reservation API](https://github.com/Atharv1414/daily-projects/tree/main/warehouse-stock-reservation-api) | C# / .NET 10, ASP.NET Core minimal APIs, EF Core + SQLite |
 | 001 | [Expense Tracker](https://github.com/Atharv1414/daily-projects/tree/main/expense-tracker-cli) | Python, SQLite, pytest + Hypothesis |
+
+</details>
+<details>
+<summary><b>Other</b> · 1 project</summary>
+
+| # | Project | Built with |
+|---|---|---|
+| 097 | [Saladoux: Online Ordering for a Salad Bar on Paris Street, Exeter](https://github.com/Atharv1414/daily-projects/tree/main/saladoux-website) | React 19, JavaScript, Hono |
 
 </details>
 <!-- areas:end -->
