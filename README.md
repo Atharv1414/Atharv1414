@@ -115,14 +115,14 @@ Every project has tests that run on every push. The charts below update themselv
 <!-- latest:start -->
 | Added | Project | Role | Built with |
 |---|---|---|---|
+| 22 Dec 2026 | [Federated Readmission Model](https://github.com/Atharv1414/daily-projects/tree/main/federated-readmission-model) | Machine Learning Engineer | Python, NumPy |
+| 22 Dec 2026 | [Screen Rights Availability](https://github.com/Atharv1414/daily-projects/tree/main/screen-rights-availability) | Data Engineer | SQL / PostgreSQL 17, film and TV licensing with date multiranges |
+| 22 Dec 2026 | [Bus Ticket Sales ELT Pipeline](https://github.com/Atharv1414/daily-projects/tree/main/bus-ticket-elt-pipeline) | Data Engineer | Python, pandas, DuckDB star schema |
+| 22 Dec 2026 | [Product Vector Search](https://github.com/Atharv1414/daily-projects/tree/main/product-vector-search) | Software Engineer | C++20, CMake, GoogleTest |
 | 21 Dec 2026 | [Completion Desk Agent](https://github.com/Atharv1414/daily-projects/tree/main/completion-desk-agent) | Agentic AI Engineer | Python, Anthropic SDK, Pydantic |
 | 21 Dec 2026 | [Quoin Street Type School](https://github.com/Atharv1414/daily-projects/tree/main/quoin-street-type-school) | Front-End Engineer | React 19, JavaScript, SCSS |
-| 21 Dec 2026 | [Safeguarding Reconciliation](https://github.com/Atharv1414/daily-projects/tree/main/safeguarding-reconciliation) | Software Engineer | C# / .NET 10, ASP.NET Core minimal APIs, SQLite |
-| 20 Dec 2026 | [Loyalty Data Erasure](https://github.com/Atharv1414/daily-projects/tree/main/loyalty-data-erasure) | Data Engineer | Python, PyArrow/Parquet, DuckDB |
-| 20 Dec 2026 | [Bottling Line OEE](https://github.com/Atharv1414/daily-projects/tree/main/bottling-line-oee) | BI Developer | SQL, dbt, DuckDB |
-| 20 Dec 2026 | [Council Election STV Count](https://github.com/Atharv1414/daily-projects/tree/main/council-stv-count) | Software Engineer | C# / .NET 10, ASP.NET Core minimal APIs, SQLite |
 
-106 projects so far, covering 7 areas.
+110 projects so far, covering 7 areas.
 <!-- latest:end -->
 
 ### Browse every project by area
@@ -146,10 +146,11 @@ Click an area to open its list.
 
 </details>
 <details>
-<summary><b>AI and machine learning</b> · 18 projects</summary>
+<summary><b>AI and machine learning</b> · 19 projects</summary>
 
 | # | Project | Built with |
 |---|---|---|
+| 110 | [Federated Readmission Model](https://github.com/Atharv1414/daily-projects/tree/main/federated-readmission-model) | Python, NumPy |
 | 106 | [Completion Desk Agent](https://github.com/Atharv1414/daily-projects/tree/main/completion-desk-agent) | Python, Anthropic SDK, Pydantic |
 | 095 | [Course Handbook GraphRAG](https://github.com/Atharv1414/daily-projects/tree/main/course-handbook-graphrag) | Python, NumPy, knowledge graph extracted from handbook prose |
 | 086 | [Broadband Retention Offers: Uplift Modelling](https://github.com/Atharv1414/daily-projects/tree/main/retention-offer-uplift) | Python, scikit-learn, pandas |
@@ -187,10 +188,12 @@ Click an area to open its list.
 
 </details>
 <details>
-<summary><b>Data engineering</b> · 10 projects</summary>
+<summary><b>Data engineering</b> · 12 projects</summary>
 
 | # | Project | Built with |
 |---|---|---|
+| 109 | [Screen Rights Availability](https://github.com/Atharv1414/daily-projects/tree/main/screen-rights-availability) | SQL / PostgreSQL 17, film and TV licensing with date multiranges |
+| 108 | [Bus Ticket Sales ELT Pipeline](https://github.com/Atharv1414/daily-projects/tree/main/bus-ticket-elt-pipeline) | Python, pandas, DuckDB star schema |
 | 103 | [Loyalty Data Erasure](https://github.com/Atharv1414/daily-projects/tree/main/loyalty-data-erasure) | Python, PyArrow/Parquet, DuckDB |
 | 085 | [Food Batch Traceability and Recall Database](https://github.com/Atharv1414/daily-projects/tree/main/food-recall-traceability) | SQL / PostgreSQL 17 |
 | 080 | [Tidemark Market: Partition-Aware Asset Orchestrator](https://github.com/Atharv1414/daily-projects/tree/main/marketplace-asset-orchestrator) | Python, DuckDB, SQLite |
@@ -246,10 +249,11 @@ Click an area to open its list.
 
 </details>
 <details>
-<summary><b>Software engineering</b> · 33 projects</summary>
+<summary><b>Software engineering</b> · 34 projects</summary>
 
 | # | Project | Built with |
 |---|---|---|
+| 107 | [Product Vector Search](https://github.com/Atharv1414/daily-projects/tree/main/product-vector-search) | C++20, CMake, GoogleTest |
 | 104 | [Safeguarding Reconciliation](https://github.com/Atharv1414/daily-projects/tree/main/safeguarding-reconciliation) | C# / .NET 10, ASP.NET Core minimal APIs, SQLite |
 | 101 | [Council Election STV Count](https://github.com/Atharv1414/daily-projects/tree/main/council-stv-count) | C# / .NET 10, ASP.NET Core minimal APIs, SQLite |
 | 100 | [SaaS Subscription Billing API](https://github.com/Atharv1414/daily-projects/tree/main/subscription-billing-api) | Python, FastAPI, SQLAlchemy 2.0 + SQLite |
