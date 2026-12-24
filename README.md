@@ -115,14 +115,14 @@ Every project has tests that run on every push. The charts below update themselv
 <!-- latest:start -->
 | Added | Project | Role | Built with |
 |---|---|---|---|
+| 24 Dec 2026 | [Energy Failure Demand Business Case](https://github.com/Atharv1414/daily-projects/tree/main/energy-failure-demand-case) | Business Analyst | Python, pandas, SciPy |
+| 24 Dec 2026 | [Patchwell Repair Café](https://github.com/Atharv1414/daily-projects/tree/main/patchwell-repair-cafe) | Front-End Engineer | React 19, JavaScript, SCSS |
+| 24 Dec 2026 | [Pharma Sales Performance BI Dashboard](https://github.com/Atharv1414/daily-projects/tree/main/pharma-sales-performance-bi) | BI Developer | Python, DuckDB star schema |
+| 24 Dec 2026 | [Swap Book Risk](https://github.com/Atharv1414/daily-projects/tree/main/swap-book-risk) | Software Engineer | C++20, CMake, GoogleTest |
 | 22 Dec 2026 | [Federated Readmission Model](https://github.com/Atharv1414/daily-projects/tree/main/federated-readmission-model) | Machine Learning Engineer | Python, NumPy |
 | 22 Dec 2026 | [Screen Rights Availability](https://github.com/Atharv1414/daily-projects/tree/main/screen-rights-availability) | Data Engineer | SQL / PostgreSQL 17, film and TV licensing with date multiranges |
-| 22 Dec 2026 | [Bus Ticket Sales ELT Pipeline](https://github.com/Atharv1414/daily-projects/tree/main/bus-ticket-elt-pipeline) | Data Engineer | Python, pandas, DuckDB star schema |
-| 22 Dec 2026 | [Product Vector Search](https://github.com/Atharv1414/daily-projects/tree/main/product-vector-search) | Software Engineer | C++20, CMake, GoogleTest |
-| 21 Dec 2026 | [Completion Desk Agent](https://github.com/Atharv1414/daily-projects/tree/main/completion-desk-agent) | Agentic AI Engineer | Python, Anthropic SDK, Pydantic |
-| 21 Dec 2026 | [Quoin Street Type School](https://github.com/Atharv1414/daily-projects/tree/main/quoin-street-type-school) | Front-End Engineer | React 19, JavaScript, SCSS |
 
-110 projects so far, covering 8 areas.
+114 projects so far, covering 8 areas.
 <!-- latest:end -->
 
 ### Browse every project by area
@@ -131,10 +131,11 @@ Click an area to open its list.
 
 <!-- areas:start -->
 <details>
-<summary><b>Business analysis</b> · 8 projects</summary>
+<summary><b>Business analysis</b> · 9 projects</summary>
 
 | # | Project | Built with |
 |---|---|---|
+| 114 | [Energy Failure Demand Business Case](https://github.com/Atharv1414/daily-projects/tree/main/energy-failure-demand-case) | Python, pandas, SciPy |
 | 092 | [New Starter Onboarding: Process Mining and Business Case](https://github.com/Atharv1414/daily-projects/tree/main/new-starter-onboarding-case) | Python, pandas, statsmodels |
 | 048 | [NHS Waiting List Recovery](https://github.com/Atharv1414/daily-projects/tree/main/nhs-waiting-list-recovery) | Python, DuckDB SQL, real NHS England RTT data |
 | 043 | [GTA VI Launch Economics](https://github.com/Atharv1414/daily-projects/tree/main/gta6-launch-economics) | Python, SQL, Excel model with live formulas |
@@ -207,10 +208,11 @@ Click an area to open its list.
 
 </details>
 <details>
-<summary><b>BI and dashboards</b> · 9 projects</summary>
+<summary><b>BI and dashboards</b> · 10 projects</summary>
 
 | # | Project | Built with |
 |---|---|---|
+| 112 | [Pharma Sales Performance BI Dashboard](https://github.com/Atharv1414/daily-projects/tree/main/pharma-sales-performance-bi) | Python, DuckDB star schema |
 | 102 | [Bottling Line OEE](https://github.com/Atharv1414/daily-projects/tree/main/bottling-line-oee) | SQL, dbt, DuckDB |
 | 096 | [Restaurant Group Menu Engineering BI](https://github.com/Atharv1414/daily-projects/tree/main/restaurant-menu-engineering-bi) | Python, DuckDB SQL, governed metrics layer |
 | 071 | [Accounts Receivable Collections BI](https://github.com/Atharv1414/daily-projects/tree/main/ar-collections-bi) | Python, DuckDB SQL, semantic layer with RAG targets |
@@ -223,10 +225,11 @@ Click an area to open its list.
 
 </details>
 <details>
-<summary><b>Front-end</b> · 18 projects</summary>
+<summary><b>Front-end</b> · 19 projects</summary>
 
 | # | Project | Built with |
 |---|---|---|
+| 113 | [Patchwell Repair Café](https://github.com/Atharv1414/daily-projects/tree/main/patchwell-repair-cafe) | React 19, JavaScript, SCSS |
 | 105 | [Quoin Street Type School](https://github.com/Atharv1414/daily-projects/tree/main/quoin-street-type-school) | React 19, JavaScript, SCSS |
 | 099 | [Brindlecombe Fibre: Street-by-Street Pledge Register](https://github.com/Atharv1414/daily-projects/tree/main/brindlecombe-fibre) | React 19, JavaScript, Vite |
 | 094 | [Calderbrook Community Hydro](https://github.com/Atharv1414/daily-projects/tree/main/calderbrook-hydro) | React 19, JavaScript, SCSS |
@@ -248,10 +251,11 @@ Click an area to open its list.
 
 </details>
 <details>
-<summary><b>Software engineering</b> · 34 projects</summary>
+<summary><b>Software engineering</b> · 35 projects</summary>
 
 | # | Project | Built with |
 |---|---|---|
+| 111 | [Swap Book Risk](https://github.com/Atharv1414/daily-projects/tree/main/swap-book-risk) | C++20, CMake, GoogleTest |
 | 107 | [Product Vector Search](https://github.com/Atharv1414/daily-projects/tree/main/product-vector-search) | C++20, CMake, GoogleTest |
 | 104 | [Safeguarding Reconciliation](https://github.com/Atharv1414/daily-projects/tree/main/safeguarding-reconciliation) | C# / .NET 10, ASP.NET Core minimal APIs, SQLite |
 | 101 | [Council Election STV Count](https://github.com/Atharv1414/daily-projects/tree/main/council-stv-count) | C# / .NET 10, ASP.NET Core minimal APIs, SQLite |
