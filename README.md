@@ -115,14 +115,14 @@ Every project has tests that run on every push. The charts below update themselv
 <!-- latest:start -->
 | Added | Project | Role | Built with |
 |---|---|---|---|
+| 25 Dec 2026 | [Customs Model Quantisation](https://github.com/Atharv1414/daily-projects/tree/main/customs-model-quantisation) | Machine Learning Engineer | Python, NumPy, PyTorch |
+| 25 Dec 2026 | [Turnagain Maze](https://github.com/Atharv1414/daily-projects/tree/main/turnagain-maze) | Front-End Engineer | React 19, JavaScript, SCSS |
+| 25 Dec 2026 | [Leisure Centre Membership Pricing Review](https://github.com/Atharv1414/daily-projects/tree/main/leisure-membership-pricing) | Business Analyst | Python, pandas, NumPy |
+| 25 Dec 2026 | [Basket Promotions Engine](https://github.com/Atharv1414/daily-projects/tree/main/basket-promotions-engine) | Software Engineer | C# / .NET 10, ASP.NET Core minimal APIs, SQLite |
 | 24 Dec 2026 | [Energy Failure Demand Business Case](https://github.com/Atharv1414/daily-projects/tree/main/energy-failure-demand-case) | Business Analyst | Python, pandas, SciPy |
 | 24 Dec 2026 | [Patchwell Repair Café](https://github.com/Atharv1414/daily-projects/tree/main/patchwell-repair-cafe) | Front-End Engineer | React 19, JavaScript, SCSS |
-| 24 Dec 2026 | [Pharma Sales Performance BI Dashboard](https://github.com/Atharv1414/daily-projects/tree/main/pharma-sales-performance-bi) | BI Developer | Python, DuckDB star schema |
-| 24 Dec 2026 | [Swap Book Risk](https://github.com/Atharv1414/daily-projects/tree/main/swap-book-risk) | Software Engineer | C++20, CMake, GoogleTest |
-| 22 Dec 2026 | [Federated Readmission Model](https://github.com/Atharv1414/daily-projects/tree/main/federated-readmission-model) | Machine Learning Engineer | Python, NumPy |
-| 22 Dec 2026 | [Screen Rights Availability](https://github.com/Atharv1414/daily-projects/tree/main/screen-rights-availability) | Data Engineer | SQL / PostgreSQL 17, film and TV licensing with date multiranges |
 
-114 projects so far, covering 8 areas.
+118 projects so far, covering 8 areas.
 <!-- latest:end -->
 
 ### Browse every project by area
@@ -131,10 +131,11 @@ Click an area to open its list.
 
 <!-- areas:start -->
 <details>
-<summary><b>Business analysis</b> · 9 projects</summary>
+<summary><b>Business analysis</b> · 10 projects</summary>
 
 | # | Project | Built with |
 |---|---|---|
+| 116 | [Leisure Centre Membership Pricing Review](https://github.com/Atharv1414/daily-projects/tree/main/leisure-membership-pricing) | Python, pandas, NumPy |
 | 114 | [Energy Failure Demand Business Case](https://github.com/Atharv1414/daily-projects/tree/main/energy-failure-demand-case) | Python, pandas, SciPy |
 | 092 | [New Starter Onboarding: Process Mining and Business Case](https://github.com/Atharv1414/daily-projects/tree/main/new-starter-onboarding-case) | Python, pandas, statsmodels |
 | 048 | [NHS Waiting List Recovery](https://github.com/Atharv1414/daily-projects/tree/main/nhs-waiting-list-recovery) | Python, DuckDB SQL, real NHS England RTT data |
@@ -147,10 +148,11 @@ Click an area to open its list.
 
 </details>
 <details>
-<summary><b>AI and machine learning</b> · 19 projects</summary>
+<summary><b>AI and machine learning</b> · 20 projects</summary>
 
 | # | Project | Built with |
 |---|---|---|
+| 118 | [Customs Model Quantisation](https://github.com/Atharv1414/daily-projects/tree/main/customs-model-quantisation) | Python, NumPy, PyTorch |
 | 110 | [Federated Readmission Model](https://github.com/Atharv1414/daily-projects/tree/main/federated-readmission-model) | Python, NumPy |
 | 106 | [Completion Desk Agent](https://github.com/Atharv1414/daily-projects/tree/main/completion-desk-agent) | Python, Anthropic SDK, Pydantic |
 | 095 | [Course Handbook GraphRAG](https://github.com/Atharv1414/daily-projects/tree/main/course-handbook-graphrag) | Python, NumPy, knowledge graph extracted from handbook prose |
@@ -225,10 +227,11 @@ Click an area to open its list.
 
 </details>
 <details>
-<summary><b>Front-end</b> · 19 projects</summary>
+<summary><b>Front-end</b> · 20 projects</summary>
 
 | # | Project | Built with |
 |---|---|---|
+| 117 | [Turnagain Maze](https://github.com/Atharv1414/daily-projects/tree/main/turnagain-maze) | React 19, JavaScript, SCSS |
 | 113 | [Patchwell Repair Café](https://github.com/Atharv1414/daily-projects/tree/main/patchwell-repair-cafe) | React 19, JavaScript, SCSS |
 | 105 | [Quoin Street Type School](https://github.com/Atharv1414/daily-projects/tree/main/quoin-street-type-school) | React 19, JavaScript, SCSS |
 | 099 | [Brindlecombe Fibre: Street-by-Street Pledge Register](https://github.com/Atharv1414/daily-projects/tree/main/brindlecombe-fibre) | React 19, JavaScript, Vite |
@@ -251,10 +254,11 @@ Click an area to open its list.
 
 </details>
 <details>
-<summary><b>Software engineering</b> · 35 projects</summary>
+<summary><b>Software engineering</b> · 36 projects</summary>
 
 | # | Project | Built with |
 |---|---|---|
+| 115 | [Basket Promotions Engine](https://github.com/Atharv1414/daily-projects/tree/main/basket-promotions-engine) | C# / .NET 10, ASP.NET Core minimal APIs, SQLite |
 | 111 | [Swap Book Risk](https://github.com/Atharv1414/daily-projects/tree/main/swap-book-risk) | C++20, CMake, GoogleTest |
 | 107 | [Product Vector Search](https://github.com/Atharv1414/daily-projects/tree/main/product-vector-search) | C++20, CMake, GoogleTest |
 | 104 | [Safeguarding Reconciliation](https://github.com/Atharv1414/daily-projects/tree/main/safeguarding-reconciliation) | C# / .NET 10, ASP.NET Core minimal APIs, SQLite |
