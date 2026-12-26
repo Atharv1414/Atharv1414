@@ -115,14 +115,14 @@ Every project has tests that run on every push. The charts below update themselv
 <!-- latest:start -->
 | Added | Project | Role | Built with |
 |---|---|---|---|
+| 26 Dec 2026 | [Annual Leave Booking API](https://github.com/Atharv1414/daily-projects/tree/main/annual-leave-booking-api) | Software Engineer | Python, FastAPI, SQLAlchemy 2.0 + SQLite |
 | 26 Dec 2026 | [Probate Case Agent](https://github.com/Atharv1414/daily-projects/tree/main/probate-case-agent) | Agentic AI Engineer | Python, Claude tool use, Pydantic |
 | 26 Dec 2026 | [Wrenfield Hearing](https://github.com/Atharv1414/daily-projects/tree/main/wrenfield-hearing) | Front-End Engineer | React 19, JavaScript, SCSS |
 | 26 Dec 2026 | [Vehicle Build Rulebook](https://github.com/Atharv1414/daily-projects/tree/main/vehicle-build-rulebook) | Software Engineer | C++20, CMake, GoogleTest |
 | 25 Dec 2026 | [Customs Model Quantisation](https://github.com/Atharv1414/daily-projects/tree/main/customs-model-quantisation) | Machine Learning Engineer | Python, NumPy, PyTorch |
 | 25 Dec 2026 | [Turnagain Maze](https://github.com/Atharv1414/daily-projects/tree/main/turnagain-maze) | Front-End Engineer | React 19, JavaScript, SCSS |
-| 25 Dec 2026 | [Leisure Centre Membership Pricing Review](https://github.com/Atharv1414/daily-projects/tree/main/leisure-membership-pricing) | Business Analyst | Python, pandas, NumPy |
 
-121 projects so far, covering 8 areas.
+122 projects so far, covering 8 areas.
 <!-- latest:end -->
 
 ### Browse every project by area
@@ -256,10 +256,11 @@ Click an area to open its list.
 
 </details>
 <details>
-<summary><b>Software engineering</b> · 37 projects</summary>
+<summary><b>Software engineering</b> · 38 projects</summary>
 
 | # | Project | Built with |
 |---|---|---|
+| 122 | [Annual Leave Booking API](https://github.com/Atharv1414/daily-projects/tree/main/annual-leave-booking-api) | Python, FastAPI, SQLAlchemy 2.0 + SQLite |
 | 119 | [Vehicle Build Rulebook](https://github.com/Atharv1414/daily-projects/tree/main/vehicle-build-rulebook) | C++20, CMake, GoogleTest |
 | 115 | [Basket Promotions Engine](https://github.com/Atharv1414/daily-projects/tree/main/basket-promotions-engine) | C# / .NET 10, ASP.NET Core minimal APIs, SQLite |
 | 111 | [Swap Book Risk](https://github.com/Atharv1414/daily-projects/tree/main/swap-book-risk) | C++20, CMake, GoogleTest |
