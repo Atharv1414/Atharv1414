@@ -115,14 +115,14 @@ Every project has tests that run on every push. The charts below update themselv
 <!-- latest:start -->
 | Added | Project | Role | Built with |
 |---|---|---|---|
+| 26 Dec 2026 | [Probate Case Agent](https://github.com/Atharv1414/daily-projects/tree/main/probate-case-agent) | Agentic AI Engineer | Python, Claude tool use, Pydantic |
+| 26 Dec 2026 | [Wrenfield Hearing](https://github.com/Atharv1414/daily-projects/tree/main/wrenfield-hearing) | Front-End Engineer | React 19, JavaScript, SCSS |
+| 26 Dec 2026 | [Vehicle Build Rulebook](https://github.com/Atharv1414/daily-projects/tree/main/vehicle-build-rulebook) | Software Engineer | C++20, CMake, GoogleTest |
 | 25 Dec 2026 | [Customs Model Quantisation](https://github.com/Atharv1414/daily-projects/tree/main/customs-model-quantisation) | Machine Learning Engineer | Python, NumPy, PyTorch |
 | 25 Dec 2026 | [Turnagain Maze](https://github.com/Atharv1414/daily-projects/tree/main/turnagain-maze) | Front-End Engineer | React 19, JavaScript, SCSS |
 | 25 Dec 2026 | [Leisure Centre Membership Pricing Review](https://github.com/Atharv1414/daily-projects/tree/main/leisure-membership-pricing) | Business Analyst | Python, pandas, NumPy |
-| 25 Dec 2026 | [Basket Promotions Engine](https://github.com/Atharv1414/daily-projects/tree/main/basket-promotions-engine) | Software Engineer | C# / .NET 10, ASP.NET Core minimal APIs, SQLite |
-| 24 Dec 2026 | [Energy Failure Demand Business Case](https://github.com/Atharv1414/daily-projects/tree/main/energy-failure-demand-case) | Business Analyst | Python, pandas, SciPy |
-| 24 Dec 2026 | [Patchwell Repair Café](https://github.com/Atharv1414/daily-projects/tree/main/patchwell-repair-cafe) | Front-End Engineer | React 19, JavaScript, SCSS |
 
-118 projects so far, covering 8 areas.
+121 projects so far, covering 8 areas.
 <!-- latest:end -->
 
 ### Browse every project by area
@@ -148,10 +148,11 @@ Click an area to open its list.
 
 </details>
 <details>
-<summary><b>AI and machine learning</b> · 20 projects</summary>
+<summary><b>AI and machine learning</b> · 21 projects</summary>
 
 | # | Project | Built with |
 |---|---|---|
+| 121 | [Probate Case Agent](https://github.com/Atharv1414/daily-projects/tree/main/probate-case-agent) | Python, Claude tool use, Pydantic |
 | 118 | [Customs Model Quantisation](https://github.com/Atharv1414/daily-projects/tree/main/customs-model-quantisation) | Python, NumPy, PyTorch |
 | 110 | [Federated Readmission Model](https://github.com/Atharv1414/daily-projects/tree/main/federated-readmission-model) | Python, NumPy |
 | 106 | [Completion Desk Agent](https://github.com/Atharv1414/daily-projects/tree/main/completion-desk-agent) | Python, Anthropic SDK, Pydantic |
@@ -227,10 +228,11 @@ Click an area to open its list.
 
 </details>
 <details>
-<summary><b>Front-end</b> · 20 projects</summary>
+<summary><b>Front-end</b> · 21 projects</summary>
 
 | # | Project | Built with |
 |---|---|---|
+| 120 | [Wrenfield Hearing](https://github.com/Atharv1414/daily-projects/tree/main/wrenfield-hearing) | React 19, JavaScript, SCSS |
 | 117 | [Turnagain Maze](https://github.com/Atharv1414/daily-projects/tree/main/turnagain-maze) | React 19, JavaScript, SCSS |
 | 113 | [Patchwell Repair Café](https://github.com/Atharv1414/daily-projects/tree/main/patchwell-repair-cafe) | React 19, JavaScript, SCSS |
 | 105 | [Quoin Street Type School](https://github.com/Atharv1414/daily-projects/tree/main/quoin-street-type-school) | React 19, JavaScript, SCSS |
@@ -254,10 +256,11 @@ Click an area to open its list.
 
 </details>
 <details>
-<summary><b>Software engineering</b> · 36 projects</summary>
+<summary><b>Software engineering</b> · 37 projects</summary>
 
 | # | Project | Built with |
 |---|---|---|
+| 119 | [Vehicle Build Rulebook](https://github.com/Atharv1414/daily-projects/tree/main/vehicle-build-rulebook) | C++20, CMake, GoogleTest |
 | 115 | [Basket Promotions Engine](https://github.com/Atharv1414/daily-projects/tree/main/basket-promotions-engine) | C# / .NET 10, ASP.NET Core minimal APIs, SQLite |
 | 111 | [Swap Book Risk](https://github.com/Atharv1414/daily-projects/tree/main/swap-book-risk) | C++20, CMake, GoogleTest |
 | 107 | [Product Vector Search](https://github.com/Atharv1414/daily-projects/tree/main/product-vector-search) | C++20, CMake, GoogleTest |
