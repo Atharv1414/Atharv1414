@@ -115,14 +115,14 @@ Every project has tests that run on every push. The charts below update themselv
 <!-- latest:start -->
 | Added | Project | Role | Built with |
 |---|---|---|---|
+| 27 Dec 2026 | [Live Marketplace Views](https://github.com/Atharv1414/daily-projects/tree/main/live-marketplace-views) | Data Engineer | Python, SQLite, DuckDB as the check |
+| 27 Dec 2026 | [Shadow Electricity Settlement](https://github.com/Atharv1414/daily-projects/tree/main/shadow-electricity-settlement) | Data Analyst | SQL, dbt, DuckDB |
+| 27 Dec 2026 | [Student Record Permissions](https://github.com/Atharv1414/daily-projects/tree/main/student-record-permissions) | Software Engineer | C# / .NET 10, ASP.NET Core minimal APIs, SQLite |
 | 26 Dec 2026 | [Annual Leave Booking API](https://github.com/Atharv1414/daily-projects/tree/main/annual-leave-booking-api) | Software Engineer | Python, FastAPI, SQLAlchemy 2.0 + SQLite |
 | 26 Dec 2026 | [Probate Case Agent](https://github.com/Atharv1414/daily-projects/tree/main/probate-case-agent) | Agentic AI Engineer | Python, Claude tool use, Pydantic |
 | 26 Dec 2026 | [Wrenfield Hearing](https://github.com/Atharv1414/daily-projects/tree/main/wrenfield-hearing) | Front-End Engineer | React 19, JavaScript, SCSS |
-| 26 Dec 2026 | [Vehicle Build Rulebook](https://github.com/Atharv1414/daily-projects/tree/main/vehicle-build-rulebook) | Software Engineer | C++20, CMake, GoogleTest |
-| 25 Dec 2026 | [Customs Model Quantisation](https://github.com/Atharv1414/daily-projects/tree/main/customs-model-quantisation) | Machine Learning Engineer | Python, NumPy, PyTorch |
-| 25 Dec 2026 | [Turnagain Maze](https://github.com/Atharv1414/daily-projects/tree/main/turnagain-maze) | Front-End Engineer | React 19, JavaScript, SCSS |
 
-122 projects so far, covering 8 areas.
+125 projects so far, covering 8 areas.
 <!-- latest:end -->
 
 ### Browse every project by area
@@ -176,10 +176,11 @@ Click an area to open its list.
 
 </details>
 <details>
-<summary><b>Data analysis</b> · 9 projects</summary>
+<summary><b>Data analysis</b> · 10 projects</summary>
 
 | # | Project | Built with |
 |---|---|---|
+| 124 | [Shadow Electricity Settlement](https://github.com/Atharv1414/daily-projects/tree/main/shadow-electricity-settlement) | SQL, dbt, DuckDB |
 | 089 | [Did the Road Safety Schemes Work?](https://github.com/Atharv1414/daily-projects/tree/main/road-safety-scheme-evaluation) | Python, pandas, NumPy |
 | 079 | [Fellmoor Mutual: Claims Reserving Triangles](https://github.com/Atharv1414/daily-projects/tree/main/claims-reserving-triangles) | SQL, dbt, DuckDB |
 | 062 | [Airline Delay Propagation Analysis](https://github.com/Atharv1414/daily-projects/tree/main/airline-delay-propagation) | SQL, recursive delay tree and turnaround what-if replay |
@@ -192,10 +193,11 @@ Click an area to open its list.
 
 </details>
 <details>
-<summary><b>Data engineering</b> · 12 projects</summary>
+<summary><b>Data engineering</b> · 13 projects</summary>
 
 | # | Project | Built with |
 |---|---|---|
+| 125 | [Live Marketplace Views](https://github.com/Atharv1414/daily-projects/tree/main/live-marketplace-views) | Python, SQLite, DuckDB as the check |
 | 109 | [Screen Rights Availability](https://github.com/Atharv1414/daily-projects/tree/main/screen-rights-availability) | SQL / PostgreSQL 17, film and TV licensing with date multiranges |
 | 108 | [Bus Ticket Sales ELT Pipeline](https://github.com/Atharv1414/daily-projects/tree/main/bus-ticket-elt-pipeline) | Python, pandas, DuckDB star schema |
 | 103 | [Loyalty Data Erasure](https://github.com/Atharv1414/daily-projects/tree/main/loyalty-data-erasure) | Python, PyArrow/Parquet, DuckDB |
@@ -256,10 +258,11 @@ Click an area to open its list.
 
 </details>
 <details>
-<summary><b>Software engineering</b> · 38 projects</summary>
+<summary><b>Software engineering</b> · 39 projects</summary>
 
 | # | Project | Built with |
 |---|---|---|
+| 123 | [Student Record Permissions](https://github.com/Atharv1414/daily-projects/tree/main/student-record-permissions) | C# / .NET 10, ASP.NET Core minimal APIs, SQLite |
 | 122 | [Annual Leave Booking API](https://github.com/Atharv1414/daily-projects/tree/main/annual-leave-booking-api) | Python, FastAPI, SQLAlchemy 2.0 + SQLite |
 | 119 | [Vehicle Build Rulebook](https://github.com/Atharv1414/daily-projects/tree/main/vehicle-build-rulebook) | C++20, CMake, GoogleTest |
 | 115 | [Basket Promotions Engine](https://github.com/Atharv1414/daily-projects/tree/main/basket-promotions-engine) | C# / .NET 10, ASP.NET Core minimal APIs, SQLite |
