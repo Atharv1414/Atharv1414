@@ -115,14 +115,14 @@ Every project has tests that run on every push. The charts below update themselv
 <!-- latest:start -->
 | Added | Project | Role | Built with |
 |---|---|---|---|
+| 28 Dec 2026 | [Fault Desk Agent](https://github.com/Atharv1414/daily-projects/tree/main/fault-desk-agent) | Agentic AI Engineer | Python, Claude tool use, Pydantic |
+| 28 Dec 2026 | [Loose Boards Ceilidh Band](https://github.com/Atharv1414/daily-projects/tree/main/loose-boards-ceilidh) | Front-End Engineer | React 19, JavaScript, SCSS |
+| 28 Dec 2026 | [Port Gate Booking](https://github.com/Atharv1414/daily-projects/tree/main/port-gate-booking) | Software Engineer | C# / .NET 10, ASP.NET Core minimal APIs |
 | 27 Dec 2026 | [Live Marketplace Views](https://github.com/Atharv1414/daily-projects/tree/main/live-marketplace-views) | Data Engineer | Python, SQLite, DuckDB as the check |
 | 27 Dec 2026 | [Shadow Electricity Settlement](https://github.com/Atharv1414/daily-projects/tree/main/shadow-electricity-settlement) | Data Analyst | SQL, dbt, DuckDB |
 | 27 Dec 2026 | [Student Record Permissions](https://github.com/Atharv1414/daily-projects/tree/main/student-record-permissions) | Software Engineer | C# / .NET 10, ASP.NET Core minimal APIs, SQLite |
-| 26 Dec 2026 | [Annual Leave Booking API](https://github.com/Atharv1414/daily-projects/tree/main/annual-leave-booking-api) | Software Engineer | Python, FastAPI, SQLAlchemy 2.0 + SQLite |
-| 26 Dec 2026 | [Probate Case Agent](https://github.com/Atharv1414/daily-projects/tree/main/probate-case-agent) | Agentic AI Engineer | Python, Claude tool use, Pydantic |
-| 26 Dec 2026 | [Wrenfield Hearing](https://github.com/Atharv1414/daily-projects/tree/main/wrenfield-hearing) | Front-End Engineer | React 19, JavaScript, SCSS |
 
-125 projects so far, covering 8 areas.
+128 projects so far, covering 8 areas.
 <!-- latest:end -->
 
 ### Browse every project by area
@@ -148,10 +148,11 @@ Click an area to open its list.
 
 </details>
 <details>
-<summary><b>AI and machine learning</b> · 21 projects</summary>
+<summary><b>AI and machine learning</b> · 22 projects</summary>
 
 | # | Project | Built with |
 |---|---|---|
+| 128 | [Fault Desk Agent](https://github.com/Atharv1414/daily-projects/tree/main/fault-desk-agent) | Python, Claude tool use, Pydantic |
 | 121 | [Probate Case Agent](https://github.com/Atharv1414/daily-projects/tree/main/probate-case-agent) | Python, Claude tool use, Pydantic |
 | 118 | [Customs Model Quantisation](https://github.com/Atharv1414/daily-projects/tree/main/customs-model-quantisation) | Python, NumPy, PyTorch |
 | 110 | [Federated Readmission Model](https://github.com/Atharv1414/daily-projects/tree/main/federated-readmission-model) | Python, NumPy |
@@ -230,10 +231,11 @@ Click an area to open its list.
 
 </details>
 <details>
-<summary><b>Front-end</b> · 21 projects</summary>
+<summary><b>Front-end</b> · 22 projects</summary>
 
 | # | Project | Built with |
 |---|---|---|
+| 127 | [Loose Boards Ceilidh Band](https://github.com/Atharv1414/daily-projects/tree/main/loose-boards-ceilidh) | React 19, JavaScript, SCSS |
 | 120 | [Wrenfield Hearing](https://github.com/Atharv1414/daily-projects/tree/main/wrenfield-hearing) | React 19, JavaScript, SCSS |
 | 117 | [Turnagain Maze](https://github.com/Atharv1414/daily-projects/tree/main/turnagain-maze) | React 19, JavaScript, SCSS |
 | 113 | [Patchwell Repair Café](https://github.com/Atharv1414/daily-projects/tree/main/patchwell-repair-cafe) | React 19, JavaScript, SCSS |
@@ -258,10 +260,11 @@ Click an area to open its list.
 
 </details>
 <details>
-<summary><b>Software engineering</b> · 39 projects</summary>
+<summary><b>Software engineering</b> · 40 projects</summary>
 
 | # | Project | Built with |
 |---|---|---|
+| 126 | [Port Gate Booking](https://github.com/Atharv1414/daily-projects/tree/main/port-gate-booking) | C# / .NET 10, ASP.NET Core minimal APIs |
 | 123 | [Student Record Permissions](https://github.com/Atharv1414/daily-projects/tree/main/student-record-permissions) | C# / .NET 10, ASP.NET Core minimal APIs, SQLite |
 | 122 | [Annual Leave Booking API](https://github.com/Atharv1414/daily-projects/tree/main/annual-leave-booking-api) | Python, FastAPI, SQLAlchemy 2.0 + SQLite |
 | 119 | [Vehicle Build Rulebook](https://github.com/Atharv1414/daily-projects/tree/main/vehicle-build-rulebook) | C++20, CMake, GoogleTest |
