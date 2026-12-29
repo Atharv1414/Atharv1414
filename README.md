@@ -115,14 +115,14 @@ Every project has tests that run on every push. The charts below update themselv
 <!-- latest:start -->
 | Added | Project | Role | Built with |
 |---|---|---|---|
+| 29 Dec 2026 | [Weld Inspection Triage](https://github.com/Atharv1414/daily-projects/tree/main/weld-inspection-triage) | Machine Learning Engineer | Python, scikit-learn, NumPy |
+| 29 Dec 2026 | [Holiday Park Booking Pace and Yield](https://github.com/Atharv1414/daily-projects/tree/main/holiday-park-yield) | BI Developer | SQL, a four-park holiday group's revenue marts rebuilt from 50 |
+| 29 Dec 2026 | [Race Timing Engine](https://github.com/Atharv1414/daily-projects/tree/main/race-timing-engine) | Software Engineer | C++20, CMake, GoogleTest |
 | 28 Dec 2026 | [Fault Desk Agent](https://github.com/Atharv1414/daily-projects/tree/main/fault-desk-agent) | Agentic AI Engineer | Python, Claude tool use, Pydantic |
 | 28 Dec 2026 | [Loose Boards Ceilidh Band](https://github.com/Atharv1414/daily-projects/tree/main/loose-boards-ceilidh) | Front-End Engineer | React 19, JavaScript, SCSS |
 | 28 Dec 2026 | [Port Gate Booking](https://github.com/Atharv1414/daily-projects/tree/main/port-gate-booking) | Software Engineer | C# / .NET 10, ASP.NET Core minimal APIs |
-| 27 Dec 2026 | [Live Marketplace Views](https://github.com/Atharv1414/daily-projects/tree/main/live-marketplace-views) | Data Engineer | Python, SQLite, DuckDB as the check |
-| 27 Dec 2026 | [Shadow Electricity Settlement](https://github.com/Atharv1414/daily-projects/tree/main/shadow-electricity-settlement) | Data Analyst | SQL, dbt, DuckDB |
-| 27 Dec 2026 | [Student Record Permissions](https://github.com/Atharv1414/daily-projects/tree/main/student-record-permissions) | Software Engineer | C# / .NET 10, ASP.NET Core minimal APIs, SQLite |
 
-128 projects so far, covering 8 areas.
+131 projects so far, covering 8 areas.
 <!-- latest:end -->
 
 ### Browse every project by area
@@ -148,10 +148,11 @@ Click an area to open its list.
 
 </details>
 <details>
-<summary><b>AI and machine learning</b> · 22 projects</summary>
+<summary><b>AI and machine learning</b> · 23 projects</summary>
 
 | # | Project | Built with |
 |---|---|---|
+| 131 | [Weld Inspection Triage](https://github.com/Atharv1414/daily-projects/tree/main/weld-inspection-triage) | Python, scikit-learn, NumPy |
 | 128 | [Fault Desk Agent](https://github.com/Atharv1414/daily-projects/tree/main/fault-desk-agent) | Python, Claude tool use, Pydantic |
 | 121 | [Probate Case Agent](https://github.com/Atharv1414/daily-projects/tree/main/probate-case-agent) | Python, Claude tool use, Pydantic |
 | 118 | [Customs Model Quantisation](https://github.com/Atharv1414/daily-projects/tree/main/customs-model-quantisation) | Python, NumPy, PyTorch |
@@ -214,10 +215,11 @@ Click an area to open its list.
 
 </details>
 <details>
-<summary><b>BI and dashboards</b> · 10 projects</summary>
+<summary><b>BI and dashboards</b> · 11 projects</summary>
 
 | # | Project | Built with |
 |---|---|---|
+| 130 | [Holiday Park Booking Pace and Yield](https://github.com/Atharv1414/daily-projects/tree/main/holiday-park-yield) | SQL, a four-park holiday group's revenue marts rebuilt from 50 |
 | 112 | [Pharma Sales Performance BI Dashboard](https://github.com/Atharv1414/daily-projects/tree/main/pharma-sales-performance-bi) | Python, DuckDB star schema |
 | 102 | [Bottling Line OEE](https://github.com/Atharv1414/daily-projects/tree/main/bottling-line-oee) | SQL, dbt, DuckDB |
 | 096 | [Restaurant Group Menu Engineering BI](https://github.com/Atharv1414/daily-projects/tree/main/restaurant-menu-engineering-bi) | Python, DuckDB SQL, governed metrics layer |
@@ -260,10 +262,11 @@ Click an area to open its list.
 
 </details>
 <details>
-<summary><b>Software engineering</b> · 40 projects</summary>
+<summary><b>Software engineering</b> · 41 projects</summary>
 
 | # | Project | Built with |
 |---|---|---|
+| 129 | [Race Timing Engine](https://github.com/Atharv1414/daily-projects/tree/main/race-timing-engine) | C++20, CMake, GoogleTest |
 | 126 | [Port Gate Booking](https://github.com/Atharv1414/daily-projects/tree/main/port-gate-booking) | C# / .NET 10, ASP.NET Core minimal APIs |
 | 123 | [Student Record Permissions](https://github.com/Atharv1414/daily-projects/tree/main/student-record-permissions) | C# / .NET 10, ASP.NET Core minimal APIs, SQLite |
 | 122 | [Annual Leave Booking API](https://github.com/Atharv1414/daily-projects/tree/main/annual-leave-booking-api) | Python, FastAPI, SQLAlchemy 2.0 + SQLite |
