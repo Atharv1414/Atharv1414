@@ -115,14 +115,14 @@ Every project has tests that run on every push. The charts below update themselv
 <!-- latest:start -->
 | Added | Project | Role | Built with |
 |---|---|---|---|
+| 30 Dec 2026 | [Did Tenant Satisfaction Really Fall?](https://github.com/Atharv1414/daily-projects/tree/main/tenant-satisfaction-survey) | Data Analyst | Python, pandas, NumPy |
+| 30 Dec 2026 | [Ashlode Junction Signal Box](https://github.com/Atharv1414/daily-projects/tree/main/ashlode-signal-box) | Front-End Engineer | React 19, JavaScript, SCSS |
+| 30 Dec 2026 | [Share Disposal Tax Engine](https://github.com/Atharv1414/daily-projects/tree/main/share-disposal-tax-engine) | Software Engineer | C# / .NET 10, ASP.NET Core minimal APIs, SQLite |
 | 29 Dec 2026 | [Weld Inspection Triage](https://github.com/Atharv1414/daily-projects/tree/main/weld-inspection-triage) | Machine Learning Engineer | Python, scikit-learn, NumPy |
 | 29 Dec 2026 | [Holiday Park Booking Pace and Yield](https://github.com/Atharv1414/daily-projects/tree/main/holiday-park-yield) | BI Developer | SQL, a four-park holiday group's revenue marts rebuilt from 50 |
 | 29 Dec 2026 | [Race Timing Engine](https://github.com/Atharv1414/daily-projects/tree/main/race-timing-engine) | Software Engineer | C++20, CMake, GoogleTest |
-| 28 Dec 2026 | [Fault Desk Agent](https://github.com/Atharv1414/daily-projects/tree/main/fault-desk-agent) | Agentic AI Engineer | Python, Claude tool use, Pydantic |
-| 28 Dec 2026 | [Loose Boards Ceilidh Band](https://github.com/Atharv1414/daily-projects/tree/main/loose-boards-ceilidh) | Front-End Engineer | React 19, JavaScript, SCSS |
-| 28 Dec 2026 | [Port Gate Booking](https://github.com/Atharv1414/daily-projects/tree/main/port-gate-booking) | Software Engineer | C# / .NET 10, ASP.NET Core minimal APIs |
 
-131 projects so far, covering 8 areas.
+134 projects so far, covering 8 areas.
 <!-- latest:end -->
 
 ### Browse every project by area
@@ -178,10 +178,11 @@ Click an area to open its list.
 
 </details>
 <details>
-<summary><b>Data analysis</b> · 10 projects</summary>
+<summary><b>Data analysis</b> · 11 projects</summary>
 
 | # | Project | Built with |
 |---|---|---|
+| 134 | [Did Tenant Satisfaction Really Fall?](https://github.com/Atharv1414/daily-projects/tree/main/tenant-satisfaction-survey) | Python, pandas, NumPy |
 | 124 | [Shadow Electricity Settlement](https://github.com/Atharv1414/daily-projects/tree/main/shadow-electricity-settlement) | SQL, dbt, DuckDB |
 | 089 | [Did the Road Safety Schemes Work?](https://github.com/Atharv1414/daily-projects/tree/main/road-safety-scheme-evaluation) | Python, pandas, NumPy |
 | 079 | [Fellmoor Mutual: Claims Reserving Triangles](https://github.com/Atharv1414/daily-projects/tree/main/claims-reserving-triangles) | SQL, dbt, DuckDB |
@@ -233,10 +234,11 @@ Click an area to open its list.
 
 </details>
 <details>
-<summary><b>Front-end</b> · 22 projects</summary>
+<summary><b>Front-end</b> · 23 projects</summary>
 
 | # | Project | Built with |
 |---|---|---|
+| 133 | [Ashlode Junction Signal Box](https://github.com/Atharv1414/daily-projects/tree/main/ashlode-signal-box) | React 19, JavaScript, SCSS |
 | 127 | [Loose Boards Ceilidh Band](https://github.com/Atharv1414/daily-projects/tree/main/loose-boards-ceilidh) | React 19, JavaScript, SCSS |
 | 120 | [Wrenfield Hearing](https://github.com/Atharv1414/daily-projects/tree/main/wrenfield-hearing) | React 19, JavaScript, SCSS |
 | 117 | [Turnagain Maze](https://github.com/Atharv1414/daily-projects/tree/main/turnagain-maze) | React 19, JavaScript, SCSS |
@@ -262,10 +264,11 @@ Click an area to open its list.
 
 </details>
 <details>
-<summary><b>Software engineering</b> · 41 projects</summary>
+<summary><b>Software engineering</b> · 42 projects</summary>
 
 | # | Project | Built with |
 |---|---|---|
+| 132 | [Share Disposal Tax Engine](https://github.com/Atharv1414/daily-projects/tree/main/share-disposal-tax-engine) | C# / .NET 10, ASP.NET Core minimal APIs, SQLite |
 | 129 | [Race Timing Engine](https://github.com/Atharv1414/daily-projects/tree/main/race-timing-engine) | C++20, CMake, GoogleTest |
 | 126 | [Port Gate Booking](https://github.com/Atharv1414/daily-projects/tree/main/port-gate-booking) | C# / .NET 10, ASP.NET Core minimal APIs |
 | 123 | [Student Record Permissions](https://github.com/Atharv1414/daily-projects/tree/main/student-record-permissions) | C# / .NET 10, ASP.NET Core minimal APIs, SQLite |
