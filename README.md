@@ -115,14 +115,14 @@ Every project has tests that run on every push. The charts below update themselv
 <!-- latest:start -->
 | Added | Project | Role | Built with |
 |---|---|---|---|
+| 31 Dec 2026 | [Westmoor Trust: Grant Pipeline and Restricted Fund Allocation](https://github.com/Atharv1414/daily-projects/tree/main/westmoor-grants-case) | Business Analyst | Python, pandas, NumPy |
+| 31 Dec 2026 | [Stillwater Pottery: Kiln Diary and Glaze Wall](https://github.com/Atharv1414/daily-projects/tree/main/stillwater-pottery) | Front-End Engineer | React 19, JavaScript, SCSS |
+| 31 Dec 2026 | [Riverside Archive: Erasure-Coded Media Vault](https://github.com/Atharv1414/daily-projects/tree/main/media-archive-vault) | Software Engineer | C++20, CMake, GoogleTest |
 | 30 Dec 2026 | [Did Tenant Satisfaction Really Fall?](https://github.com/Atharv1414/daily-projects/tree/main/tenant-satisfaction-survey) | Data Analyst | Python, pandas, NumPy |
 | 30 Dec 2026 | [Ashlode Junction Signal Box](https://github.com/Atharv1414/daily-projects/tree/main/ashlode-signal-box) | Front-End Engineer | React 19, JavaScript, SCSS |
 | 30 Dec 2026 | [Share Disposal Tax Engine](https://github.com/Atharv1414/daily-projects/tree/main/share-disposal-tax-engine) | Software Engineer | C# / .NET 10, ASP.NET Core minimal APIs, SQLite |
-| 29 Dec 2026 | [Weld Inspection Triage](https://github.com/Atharv1414/daily-projects/tree/main/weld-inspection-triage) | Machine Learning Engineer | Python, scikit-learn, NumPy |
-| 29 Dec 2026 | [Holiday Park Booking Pace and Yield](https://github.com/Atharv1414/daily-projects/tree/main/holiday-park-yield) | BI Developer | SQL, a four-park holiday group's revenue marts rebuilt from 50 |
-| 29 Dec 2026 | [Race Timing Engine](https://github.com/Atharv1414/daily-projects/tree/main/race-timing-engine) | Software Engineer | C++20, CMake, GoogleTest |
 
-134 projects so far, covering 8 areas.
+137 projects so far, covering 8 areas.
 <!-- latest:end -->
 
 ### Browse every project by area
@@ -131,10 +131,11 @@ Click an area to open its list.
 
 <!-- areas:start -->
 <details>
-<summary><b>Business analysis</b> · 10 projects</summary>
+<summary><b>Business analysis</b> · 11 projects</summary>
 
 | # | Project | Built with |
 |---|---|---|
+| 137 | [Westmoor Trust: Grant Pipeline and Restricted Fund Allocation](https://github.com/Atharv1414/daily-projects/tree/main/westmoor-grants-case) | Python, pandas, NumPy |
 | 116 | [Leisure Centre Membership Pricing Review](https://github.com/Atharv1414/daily-projects/tree/main/leisure-membership-pricing) | Python, pandas, NumPy |
 | 114 | [Energy Failure Demand Business Case](https://github.com/Atharv1414/daily-projects/tree/main/energy-failure-demand-case) | Python, pandas, SciPy |
 | 092 | [New Starter Onboarding: Process Mining and Business Case](https://github.com/Atharv1414/daily-projects/tree/main/new-starter-onboarding-case) | Python, pandas, statsmodels |
@@ -234,10 +235,11 @@ Click an area to open its list.
 
 </details>
 <details>
-<summary><b>Front-end</b> · 23 projects</summary>
+<summary><b>Front-end</b> · 24 projects</summary>
 
 | # | Project | Built with |
 |---|---|---|
+| 136 | [Stillwater Pottery: Kiln Diary and Glaze Wall](https://github.com/Atharv1414/daily-projects/tree/main/stillwater-pottery) | React 19, JavaScript, SCSS |
 | 133 | [Ashlode Junction Signal Box](https://github.com/Atharv1414/daily-projects/tree/main/ashlode-signal-box) | React 19, JavaScript, SCSS |
 | 127 | [Loose Boards Ceilidh Band](https://github.com/Atharv1414/daily-projects/tree/main/loose-boards-ceilidh) | React 19, JavaScript, SCSS |
 | 120 | [Wrenfield Hearing](https://github.com/Atharv1414/daily-projects/tree/main/wrenfield-hearing) | React 19, JavaScript, SCSS |
@@ -264,10 +266,11 @@ Click an area to open its list.
 
 </details>
 <details>
-<summary><b>Software engineering</b> · 42 projects</summary>
+<summary><b>Software engineering</b> · 43 projects</summary>
 
 | # | Project | Built with |
 |---|---|---|
+| 135 | [Riverside Archive: Erasure-Coded Media Vault](https://github.com/Atharv1414/daily-projects/tree/main/media-archive-vault) | C++20, CMake, GoogleTest |
 | 132 | [Share Disposal Tax Engine](https://github.com/Atharv1414/daily-projects/tree/main/share-disposal-tax-engine) | C# / .NET 10, ASP.NET Core minimal APIs, SQLite |
 | 129 | [Race Timing Engine](https://github.com/Atharv1414/daily-projects/tree/main/race-timing-engine) | C++20, CMake, GoogleTest |
 | 126 | [Port Gate Booking](https://github.com/Atharv1414/daily-projects/tree/main/port-gate-booking) | C# / .NET 10, ASP.NET Core minimal APIs |
